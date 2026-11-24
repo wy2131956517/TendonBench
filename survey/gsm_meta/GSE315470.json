@@ -1,0 +1,20 @@
+{
+ "GSM9429206": {
+  "title": "Xenium In Situ Spatial Gene Expression: Human Achilles Tendon Rep2",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Xenium In Situ spatial transcriptomic profiling of Human Achilles Tendon. | Xenium_20250825_Region3.zip"
+ },
+ "GSM9429207": {
+  "title": "Xenium In Situ Spatial Gene Expression: Human Achilles Tendon Rep3",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Xenium In Situ spatial transcriptomic profiling of Human Achilles Tendon. | Xenium_20251003_Region2.zip"
+ },
+ "GSM9429208": {
+  "title": "",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Xenium In Situ spatial transcriptomic profiling of Human Achilles Tendon. | Xenium_20251003_Region3.zip"
+ }
+}

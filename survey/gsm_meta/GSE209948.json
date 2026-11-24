@@ -1,0 +1,32 @@
+{
+ "GSM6410958": {
+  "title": "h9W",
+  "characteristics": [],
+  "source": "whole knee joint",
+  "description": "single-cell transcriptomics on the knee joints of a human embryonic sample"
+ },
+ "GSM6410959": {
+  "title": "h12WB",
+  "characteristics": [],
+  "source": "whole knee joint",
+  "description": "single-cell transcriptomics on the knee joints of a human embryonic sample"
+ },
+ "GSM6410960": {
+  "title": "h18WKJ",
+  "characteristics": [],
+  "source": "whole knee joint",
+  "description": "single-cell transcriptomics on the knee joints of a human embryonic sample"
+ },
+ "GSM6410961": {
+  "title": "h18WMC",
+  "characteristics": [],
+  "source": "whole knee joint",
+  "description": "single-cell transcriptomics on the knee joints of a human embryonic sample"
+ },
+ "GSM6410962": {
+  "title": "",
+  "characteristics": [],
+  "source": "meniscus",
+  "description": "single-cell transcriptomics on the menisci of a human embryonic sample"
+ }
+}

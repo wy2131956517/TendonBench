@@ -1,0 +1,22 @@
+[
+ {
+  "url": "https://datasets.cellxgene.cziscience.com/9fbe9e66-2649-4bc7-b729-f89e37423552.h5ad",
+  "dest": "raw/cellxgene/cellxgene_hamstring_healthy.h5ad",
+  "size": 89867908
+ },
+ {
+  "url": "https://datasets.cellxgene.cziscience.com/2df978a2-4a88-4880-8a7c-cf495bf250d9.h5ad",
+  "dest": "raw/cellxgene/cellxgene_quadriceps_rupture.h5ad",
+  "size": 316728611
+ },
+ {
+  "url": "https://datasets.cellxgene.cziscience.com/3c78889f-cedf-4dc7-9a94-a496e8443355.h5ad",
+  "dest": "raw/cellxgene/cellxgene_foetal.h5ad",
+  "size": 799189342
+ },
+ {
+  "url": "https://datasets.cellxgene.cziscience.com/accd7d2e-d67d-4b91-9ea1-f2d1eee78ebf.h5ad",
+  "dest": "raw/cellxgene/cellxgene_achilles_healthy.h5ad",
+  "size": 1124490595
+ }
+]

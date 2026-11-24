@@ -1,0 +1,86 @@
+[
+ {
+  "acc": "GSE108933",
+  "file": "GSE108933_mRNA_Expression_Profiling.xlsx",
+  "status": "OK",
+  "size": "9013364"
+ },
+ {
+  "acc": "GSE236746",
+  "file": "GSE236746_mRNA.FPKM.txt.gz",
+  "status": "OK",
+  "size": "2896801"
+ },
+ {
+  "acc": "GSE293788",
+  "file": "GSE293788_TENDONseq_counts.tsv.gz",
+  "status": "OK",
+  "size": "1004069"
+ },
+ {
+  "acc": "GSE246391",
+  "file": "GSE246391_deSeq2_NormCounts_091622.txt.gz",
+  "status": "OK",
+  "size": "665891"
+ },
+ {
+  "acc": "GSE347153",
+  "file": "GSE347153_MnTyr_gene_TPM.tsv.gz",
+  "status": "OK",
+  "size": "567329"
+ },
+ {
+  "acc": "GSE347153",
+  "file": "GSE347153_MnTyr_gene_expected_counts.tsv.gz",
+  "status": "OK",
+  "size": "543607"
+ },
+ {
+  "acc": "GSE293949",
+  "file": "GSE293949_Gene_Counts_Organized.xlsx",
+  "status": "OK",
+  "size": "4417592"
+ },
+ {
+  "acc": "GSE298211",
+  "file": "GSE298211_norm_counts.txt.gz",
+  "status": "OK",
+  "size": "7686298"
+ },
+ {
+  "acc": "GSE244543",
+  "file": "GSE244543_deSeq2_NormCounts_011023.txt.gz",
+  "status": "OK",
+  "size": "3033395"
+ },
+ {
+  "acc": "GSE244543",
+  "file": "GSE244543_deSeq2_NormCounts_102722.txt.gz",
+  "status": "OK",
+  "size": "1401425"
+ },
+ {
+  "acc": "GSE273566",
+  "file": "GSE273566_Original_data.txt.gz",
+  "status": "OK",
+  "size": "6081460"
+ },
+ {
+  "acc": "GSE289694",
+  "file": "GSE289694_human_hypertrophic_LF_salmon.merged.gene_counts.tsv.gz",
+  "status": "OK",
+  "size": "1142533"
+ },
+ {
+  "acc": "GSE106292",
+  "file": "GSE106292_Human_Matrix_final.xlsx",
+  "status": "OK",
+  "size": "4783668"
+ },
+ {
+  "acc": "GSE291860",
+  "file": "GSE291860_read_counts.csv.gz",
+  "status": "OK",
+  "size": "1102903"
+ }
+]

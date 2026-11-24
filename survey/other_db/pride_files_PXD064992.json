@@ -1,0 +1,122 @@
+[
+ {
+  "name": "MQ_Search.zip",
+  "size_mb": 43.57,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000408",
+   "name": "Search engine output file URI",
+   "value": "SEARCH"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/MQ_Search.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/MQ_Search.zip"
+  ]
+ },
+ {
+  "name": "22-Prot-0771_GA5_1_9673.d.rar",
+  "size_mb": 1145.02,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/22-Prot-0771_GA5_1_9673.d.rar",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/22-Prot-0771_GA5_1_9673.d.rar"
+  ]
+ },
+ {
+  "name": "MQ_Peak.zip",
+  "size_mb": 209.01,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000409",
+   "name": "Peak list file URI",
+   "value": "PEAK"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/MQ_Peak.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/MQ_Peak.zip"
+  ]
+ },
+ {
+  "name": "22-Prot-0769_GA3_1_9675.d.rar",
+  "size_mb": 1181.24,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/22-Prot-0769_GA3_1_9675.d.rar",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/22-Prot-0769_GA3_1_9675.d.rar"
+  ]
+ },
+ {
+  "name": "22-Prot-0771_GA5_1_9677.d.rar",
+  "size_mb": 1041.75,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/22-Prot-0771_GA5_1_9677.d.rar",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/22-Prot-0771_GA5_1_9677.d.rar"
+  ]
+ },
+ {
+  "name": "22-Prot-0770_GA4_1_9672.d.rar",
+  "size_mb": 1072.3,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/22-Prot-0770_GA4_1_9672.d.rar",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/22-Prot-0770_GA4_1_9672.d.rar"
+  ]
+ },
+ {
+  "name": "22-Prot-0770_GA4_1_9676.d.rar",
+  "size_mb": 1059.19,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/22-Prot-0770_GA4_1_9676.d.rar",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/22-Prot-0770_GA4_1_9676.d.rar"
+  ]
+ },
+ {
+  "name": "22-Prot-0769_GA3_1_9671.d.rar",
+  "size_mb": 1063.28,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/11/PXD064992/22-Prot-0769_GA3_1_9671.d.rar",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/11/PXD064992/22-Prot-0769_GA3_1_9671.d.rar"
+  ]
+ }
+]

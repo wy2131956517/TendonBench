@@ -1,0 +1,21 @@
+﻿lb_id,display_name,group,format,metric,units,N,tokens_mean,tokens_median,tokens_p90,tokens_max,tokens_total,source
+TB-0001,Tendon Lesional Status / Binary,Tendon State,binary,accuracy,,42,535,535,535,535,22470,GSE26051
+TB-0002,Tendon State / Pairwise (within-donor),Tendon State,pairwise,accuracy,,23,989,989,989,989,22747,GSE26051
+TB-0003,Rotator Cuff Tear / Binary,Rotator Cuff,binary,accuracy,,31,538,538,538,538,16678,GSE180836
+TB-0004,Tendinopathy / Binary,Tendinopathy,binary,accuracy,,20,514,514,514,514,10280,GSE293788
+TB-0005,Symptom Status / Binary,Symptom Status,binary,accuracy,,13,533,533,533,533,6929,GSE298211
+TB-0006,Tendon Age Difference / Regression,Tendon Age,regression,mae,years,900,958,958,958,958,862200,GSE180836
+TB-0007,Tendon Age / Ternary,Tendon Age,ternary,accuracy,years,438,1003,1003,1003,1003,439314,GSE180836
+TB-0008,Developmental Stage / Binary,Developmental Stage,binary,accuracy,,24,516,516,516,516,12384,GSE291185
+TB-0009,Loading Regimen / Multiclass,Loading Regimen,multiclass,accuracy,,18,571,571,571,572,10279,GSE273566
+TB-0010,Scaffold Alignment / Binary,Scaffold,binary,accuracy,,48,533,533,533,533,25584,GSE190085
+TB-0011,Scaffold Pore Size / Binary,Scaffold,binary,accuracy,um,48,552,552,552,552,26496,GSE190085
+TB-0012,Tissue Identity / Multiclass,Tissue Identity,multiclass,accuracy,,26,543,543,543,543,14118,GSE106292
+TB-0013,Spatial Compartment / Multiclass,Spatial,multiclass,accuracy,,2322,569,569,569,569,1321218,Zenodo Visium
+TB-0014,Enthesis / Binary,Spatial,binary,accuracy,,1158,544,544,544,544,629952,Zenodo Visium
+TB-0015,Tendon vs Paratenon / Pairwise,Spatial,pairwise,accuracy,,515,1018,1018,1018,1018,524270,Zenodo Visium
+TB-0016,Marker Gene Generation / Generation,Generation,generation,jaccard,,10,85,84,92,92,852,GSE293788
+TB-0017,Tendon Age / Pairwise,Tendon Age,pairwise,accuracy,years,900,957,957,957,957,861300,GSE180836
+TB-0018,Tendon-on-Chip Treatment / Multiclass,Tendon-on-Chip,multiclass,accuracy,,24,560,560,560,560,13439,GSE244543
+TB-0019,Endothelial Co-culture / Binary,Tendon-on-Chip,binary,accuracy,,24,544,544,544,544,13056,GSE244543
+TB-0021,Tendon State (snRNA) / Multiclass,Tendon State,multiclass,accuracy,,23,511,511,511,511,11753,cellxgene_achilles_healthy

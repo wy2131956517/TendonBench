@@ -1,0 +1,110 @@
+{
+ "GSM8830508": {
+  "title": "adult teno, Tmedia, rep2",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.1"
+ },
+ "GSM8830509": {
+  "title": "adult teno, Tmedia, rep3",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.2"
+ },
+ "GSM8830510": {
+  "title": "adult teno, adultsn, rep1",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.3"
+ },
+ "GSM8830511": {
+  "title": "adult teno, adultsn, rep2",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.4"
+ },
+ "GSM8830512": {
+  "title": "adult teno, adultsn, rep3",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.5"
+ },
+ "GSM8830513": {
+  "title": "adult teno, neosn, rep1",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.6"
+ },
+ "GSM8830514": {
+  "title": "adult teno, neosn, rep2",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.7"
+ },
+ "GSM8830515": {
+  "title": "adult teno, neosn, rep3",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.8"
+ },
+ "GSM8830516": {
+  "title": "neo teno, Tmedia, rep1",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: adult.9"
+ },
+ "GSM8830517": {
+  "title": "neo teno, Tmedia, rep2",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.1"
+ },
+ "GSM8830518": {
+  "title": "neo teno, Tmedia, rep3",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.2"
+ },
+ "GSM8830519": {
+  "title": "neo teno, adultsn, rep1",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.3"
+ },
+ "GSM8830520": {
+  "title": "neo teno, adultsn, rep2",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.4"
+ },
+ "GSM8830521": {
+  "title": "neo teno, adultsn, rep3",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.5"
+ },
+ "GSM8830522": {
+  "title": "neo teno, neosn, rep1",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.6"
+ },
+ "GSM8830523": {
+  "title": "neo teno, neosn, rep2",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.7"
+ },
+ "GSM8830524": {
+  "title": "neo teno, neosn, rep3",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.8"
+ },
+ "GSM8830525": {
+  "title": "",
+  "characteristics": [],
+  "source": "primary cells",
+  "description": "Library name: neo.9"
+ }
+}

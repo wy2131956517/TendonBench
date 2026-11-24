@@ -1,0 +1,38 @@
+{
+ "GSM10046768": {
+  "title": "Human TSPCs, Mn-Tyr, sample 2",
+  "characteristics": [],
+  "source": "Primary cells",
+  "description": "Library name: Mn_Tyr1"
+ },
+ "GSM10046769": {
+  "title": "Human TSPCs, Mn-Tyr, sample 3",
+  "characteristics": [],
+  "source": "Primary cells",
+  "description": "Library name: Mn_Tyr2"
+ },
+ "GSM10046770": {
+  "title": "Human TSPCs, control, sample 1",
+  "characteristics": [],
+  "source": "Primary cells",
+  "description": "Library name: Mn_Tyr3"
+ },
+ "GSM10046771": {
+  "title": "Human TSPCs, control, sample 2",
+  "characteristics": [],
+  "source": "Primary cells",
+  "description": "Library name: Con1"
+ },
+ "GSM10046772": {
+  "title": "Human TSPCs, control, sample 3",
+  "characteristics": [],
+  "source": "Primary cells",
+  "description": "Library name: Con2"
+ },
+ "GSM10046773": {
+  "title": "",
+  "characteristics": [],
+  "source": "Primary cells",
+  "description": "Library name: Con3"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "GSM8895062": {
+  "title": "SQ adipose biopsy - RC16 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc_16_rca | gene counts"
+ },
+ "GSM8895063": {
+  "title": "RCA adipose biopsy - RC08 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc_16_sq | gene counts"
+ },
+ "GSM8895064": {
+  "title": "SQ adipose biopsy - RC08 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc08_rca | gene counts"
+ },
+ "GSM8895065": {
+  "title": "RCA adipose biopsy - RC09 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc08_sq | gene counts"
+ },
+ "GSM8895066": {
+  "title": "SQ adipose biopsy - RC09 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc09_rca | gene counts"
+ },
+ "GSM8895067": {
+  "title": "RCA adipose biopsy - RC10 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc09_sq | gene counts"
+ },
+ "GSM8895068": {
+  "title": "SQ adipose biopsy - RC10 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc10_rca | gene counts"
+ },
+ "GSM8895069": {
+  "title": "RCA adipose biopsy - RC12 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc10_sq | gene counts"
+ },
+ "GSM8895070": {
+  "title": "SQ adipose biopsy - RC12 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc12_rca | gene counts"
+ },
+ "GSM8895071": {
+  "title": "RCA adipose biopsy - RC14 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc12_sq | gene counts"
+ },
+ "GSM8895072": {
+  "title": "SQ adipose biopsy - RC14 is identifier of sample",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc14_rca | gene counts"
+ },
+ "GSM8895073": {
+  "title": "",
+  "characteristics": [],
+  "source": "Adipose Tissue",
+  "description": "Library name: rc14_sq | gene counts"
+ }
+}

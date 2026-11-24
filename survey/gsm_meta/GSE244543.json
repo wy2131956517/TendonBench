@@ -1,0 +1,158 @@
+{
+ "GSM7818883": {
+  "title": "RAPA_2_QUAD_PLUS_TGF_24HR_TRT_09_02_22",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 1: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818884": {
+  "title": "24HR_CTRL_1_QUAD_PLUS_TGF_24HR_TRT_09_02_22",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 1: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818885": {
+  "title": "24HR_CTRL_2_QUAD_PLUS_TGF_24HR_TRT_09_02_22",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 1: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818886": {
+  "title": "EC_RAPA1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 1: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818887": {
+  "title": "EC_RAPA2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818888": {
+  "title": "EC24hrCTRL1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818889": {
+  "title": "EC24hrCTRL2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818890": {
+  "title": "EC24hrCTRL3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818891": {
+  "title": "RAPA1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818892": {
+  "title": "RAPA2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818893": {
+  "title": "RAPA3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818894": {
+  "title": "Tiss24hrctrI1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818895": {
+  "title": "Tiss24hrctrI2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818896": {
+  "title": "CTRL_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 2: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818897": {
+  "title": "CTRL_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818898": {
+  "title": "CTRL_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818899": {
+  "title": "EC_CTRL_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818900": {
+  "title": "EC_CTRL_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818901": {
+  "title": "EC_CTRL_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818902": {
+  "title": "EC_RAPA_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818915": {
+  "title": "EC_RAPA_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818916": {
+  "title": "EC_RAPA_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818917": {
+  "title": "RAPA_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818918": {
+  "title": "RAPA_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818919": {
+  "title": "RAPA_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818920": {
+  "title": "",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Donor 3: collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ }
+}

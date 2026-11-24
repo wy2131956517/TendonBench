@@ -1,0 +1,21 @@
+﻿lb_id,pool,display_name,display_group,format,metric,units,n
+TB-0001,tendon_lesional_status_binary,Tendon Lesional Status / Binary,Tendon State,binary,accuracy,,42
+TB-0002,tendon_state_within_donor_pairwise,Tendon State / Pairwise (within-donor),Tendon State,pairwise,accuracy,,23
+TB-0003,rotator_cuff_tear_binary,Rotator Cuff Tear / Binary,Rotator Cuff,binary,accuracy,,31
+TB-0004,tendinopathy_healthy_binary,Tendinopathy / Binary,Tendinopathy,binary,accuracy,,20
+TB-0005,tendon_symptom_status_binary,Symptom Status / Binary,Symptom Status,binary,accuracy,,13
+TB-0006,tendon_age_difference_regression,Tendon Age Difference / Regression,Tendon Age,regression,mae,years,900
+TB-0007,tendon_age_ternary,Tendon Age / Ternary,Tendon Age,ternary,accuracy,years,438
+TB-0008,tendon_developmental_stage_binary,Developmental Stage / Binary,Developmental Stage,binary,accuracy,,24
+TB-0009,tendon_loading_regimen_multiclass,Loading Regimen / Multiclass,Loading Regimen,multiclass,accuracy,,18
+TB-0010,scaffold_alignment_binary,Scaffold Alignment / Binary,Scaffold,binary,accuracy,,48
+TB-0011,scaffold_pore_size_binary,Scaffold Pore Size / Binary,Scaffold,binary,accuracy,um,48
+TB-0012,musculoskeletal_tissue_identity_multiclass,Tissue Identity / Multiclass,Tissue Identity,multiclass,accuracy,,26
+TB-0013,visium_compartment_multiclass,Spatial Compartment / Multiclass,Spatial,multiclass,accuracy,,2322
+TB-0014,visium_enthesis_binary,Enthesis / Binary,Spatial,binary,accuracy,,1158
+TB-0015,visium_tendon_vs_paratenon_pairwise,Tendon vs Paratenon / Pairwise,Spatial,pairwise,accuracy,,515
+TB-0016,tendon_marker_gene_generation,Marker Gene Generation / Generation,Generation,generation,jaccard,,10
+TB-0017,tendon_age_pairwise,Tendon Age / Pairwise,Tendon Age,pairwise,accuracy,years,900
+TB-0018,tendon_chip_treatment_multiclass,Tendon-on-Chip Treatment / Multiclass,Tendon-on-Chip,multiclass,accuracy,,24
+TB-0019,tendon_chip_endothelium_binary,Endothelial Co-culture / Binary,Tendon-on-Chip,binary,accuracy,,24
+TB-0021,tendon_state_cellxgene_multiclass,Tendon State (snRNA) / Multiclass,Tendon State,multiclass,accuracy,,23

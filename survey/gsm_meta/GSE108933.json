@@ -1,0 +1,38 @@
+{
+ "GSM2916169": {
+  "title": "peritendinous fibrosis 2",
+  "characteristics": [],
+  "source": "tendon tissues",
+  "description": "2-3 weeks after innitial tendon injury | WLN"
+ },
+ "GSM2916170": {
+  "title": "peritendinous fibrosis 3",
+  "characteristics": [],
+  "source": "tendon tissues",
+  "description": "2-3 weeks after innitial tendon injury | XJB"
+ },
+ "GSM2916171": {
+  "title": "control 1",
+  "characteristics": [],
+  "source": "tendon tissues",
+  "description": "2-3 weeks after innitial tendon injury | 210"
+ },
+ "GSM2916172": {
+  "title": "control 2",
+  "characteristics": [],
+  "source": "tendon tissues",
+  "description": "normal tendon tissues | C1-1"
+ },
+ "GSM2916173": {
+  "title": "control 3",
+  "characteristics": [],
+  "source": "tendon tissues",
+  "description": "normal tendon tissues | C2"
+ },
+ "GSM2916174": {
+  "title": "",
+  "characteristics": [],
+  "source": "tendon tissues",
+  "description": "normal tendon tissues | 3"
+ }
+}

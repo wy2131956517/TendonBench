@@ -1,0 +1,74 @@
+{
+ "GSM5277991": {
+  "title": "neonatal-tendon-treg-2",
+  "characteristics": [],
+  "source": "tendon",
+  "description": ""
+ },
+ "GSM5277992": {
+  "title": "neonatal-tendon-treg-3",
+  "characteristics": [],
+  "source": "tendon",
+  "description": ""
+ },
+ "GSM5277993": {
+  "title": "neonatal-spleen-treg-1",
+  "characteristics": [],
+  "source": "tendon",
+  "description": ""
+ },
+ "GSM5277994": {
+  "title": "neonatal-spleen-treg-2",
+  "characteristics": [],
+  "source": "spleen",
+  "description": ""
+ },
+ "GSM5277995": {
+  "title": "neonatal-spleen-treg-3",
+  "characteristics": [],
+  "source": "spleen",
+  "description": ""
+ },
+ "GSM5277996": {
+  "title": "adult-tendon-treg-1",
+  "characteristics": [],
+  "source": "spleen",
+  "description": ""
+ },
+ "GSM5277997": {
+  "title": "adult-tendon-treg-2",
+  "characteristics": [],
+  "source": "tendon",
+  "description": ""
+ },
+ "GSM5277998": {
+  "title": "adult-tendon-treg-3",
+  "characteristics": [],
+  "source": "tendon",
+  "description": ""
+ },
+ "GSM5277999": {
+  "title": "adult-spleen-treg-1",
+  "characteristics": [],
+  "source": "tendon",
+  "description": ""
+ },
+ "GSM5278000": {
+  "title": "adult-spleen-treg-2",
+  "characteristics": [],
+  "source": "spleen",
+  "description": ""
+ },
+ "GSM5278001": {
+  "title": "adult-spleen-treg-3",
+  "characteristics": [],
+  "source": "spleen",
+  "description": ""
+ },
+ "GSM5278002": {
+  "title": "",
+  "characteristics": [],
+  "source": "spleen",
+  "description": ""
+ }
+}

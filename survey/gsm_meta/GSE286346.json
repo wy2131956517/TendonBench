@@ -1,0 +1,26 @@
+{
+ "GSM8724139": {
+  "title": "Neonate",
+  "characteristics": [],
+  "source": "Tendon cell",
+  "description": "Library name: sample 2 | Achilles tendon from 6-8weeks old mouse without injury"
+ },
+ "GSM9259539": {
+  "title": "INJN",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: sample 1_neonate | Achilles tendon from P3 mouse without injury"
+ },
+ "GSM9259540": {
+  "title": "INJA",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: sample 3 | Achilles tendon from P3 mouse with tendon injury"
+ },
+ "GSM9259541": {
+  "title": "",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: sample 4 | Achilles tendon from 6-8weeks old mouse with tendon injury"
+ }
+}

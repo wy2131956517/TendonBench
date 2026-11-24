@@ -1,0 +1,509 @@
+{
+  "project": "TendonBench",
+  "updated": "2026-11-24 22:30",
+  "goal": "Publishable tendon-state benchmark mirroring LongevityBench (Cell 2026); target CNS sub-journal / orthopedics",
+  "user": {
+    "name": "王誉",
+    "role": "浙大海宁-爱丁堡联培生物医学博二",
+    "field": "肌腱再生"
+  },
+  "hard_constraints": [
+    "先立题后跑分（用户两次强调，当前不跑基线分数）",
+    "题型严格学官方benchmark",
+    "判断量=肌腱四态: Neonatal/Mature-healthy/Aged/Pathological",
+    "单一核心问题，反对杂题",
+    "不微调，用现成LLM当主Agent",
+    "交付: 结构化表格+原始出处溯源+术语精准",
+    "LLM评测缺API key",
+    "多数据库调研优先人源；一个数据库=一个模块",
+    "软件装E盘指定目录（本机无D盘），不乱装根目录"
+  ],
+  "current_version": "v0.2 (5 modules / 18 tasks / 447 questions)",
+  "modules_v1": {
+    "builder": "src/build_modules.py",
+    "output": "output/tendonbench_modules.parquet",
+    "built": [
+      {
+        "pool": "geotendon_bulk_fibrosis_pairwise",
+        "id": "TB-0004",
+        "n": 9,
+        "source": "GSE108933"
+      },
+      {
+        "pool": "geotendon_bulk_fibrosis_binary",
+        "id": "TB-0005",
+        "n": 6,
+        "source": "GSE108933"
+      },
+      {
+        "pool": "geotendon_bulk_neonatal_pairwise",
+        "id": "TB-0006",
+        "n": 9,
+        "source": "GSE291185"
+      },
+      {
+        "pool": "geotendon_bulk_neonatal_binary",
+        "id": "TB-0007",
+        "n": 18,
+        "source": "GSE291185"
+      },
+      {
+        "pool": "geotendon_scrna_state_multiclass",
+        "id": "TB-0008",
+        "n": 23,
+        "source": "CELLxGENE: foetal+achilles+hamstring+quadriceps"
+      },
+      {
+        "pool": "geotendon_scrna_neonatal_binary",
+        "id": "TB-0009",
+        "n": 18,
+        "source": "CELLxGENE foetal vs adult"
+      },
+      {
+        "pool": "geotendon_scrna_neonatal_pairwise",
+        "id": "TB-0010",
+        "n": 8,
+        "source": "CELLxGENE"
+      },
+      {
+        "pool": "geotendon_scrna_rupture_binary",
+        "id": "TB-0011",
+        "n": 6,
+        "source": "CELLxGENE quadriceps rupture"
+      },
+      {
+        "pool": "geotendon_scrna_rupture_pairwise",
+        "id": "TB-0012",
+        "n": 9,
+        "source": "CELLxGENE quadriceps rupture"
+      },
+      {
+        "pool": "geotendon_scrna_aged_pairwise",
+        "id": "TB-0013",
+        "n": 6,
+        "source": "CELLxGENE achilles 74/76y vs 45/51/58y"
+      },
+      {
+        "pool": "spatial_compartment",
+        "id": "TB-0014",
+        "n": 48,
+        "source": "Zenodo Visium DEV16126 (3 sections)"
+      },
+      {
+        "pool": "spatial_enthesis",
+        "id": "TB-0015",
+        "n": 50,
+        "source": "Zenodo Visium DEV16126"
+      },
+      {
+        "pool": "spatial_tendon_vs_paratenon",
+        "id": "TB-0016",
+        "n": 30,
+        "source": "Zenodo Visium DEV16126"
+      },
+      {
+        "pool": "geotendon_scaffold_alignment",
+        "id": "TB-0017",
+        "n": 48,
+        "source": "GSE190085 (aligned vs random, 48 samples)"
+      },
+      {
+        "pool": "geotendon_scaffold_diameter",
+        "id": "TB-0018",
+        "n": 48,
+        "source": "GSE190085 (300/1000/2000/4000 nm)"
+      }
+    ],
+    "n_questions_built": 332,
+    "total_with_core": 447,
+    "pending_modules": [
+      {
+        "module": "M5-xenium",
+        "source": "GSE315470 (Hu L. et al., Cell 2026, DOI 10.1016/j.cell.2026.08.018, HSS)",
+        "size_mb": 23691,
+        "content": "3 张 FFPE 人胎跟腱切片 Xenium（Rep1/2/3），预设计 multi-tissue panel + 自定义 100 基因 panel",
+        "status": "RUNNING via scheduled task TendonBench-GSE315470 (8 workers / 2MB / resume, 30min self-restart)",
+        "note": "无镜像（ENA 0 run，GSM supplementary=NONE）；NCBI 限速导致 ETA 6.5-170h 不确定；不阻塞主线；落盘只解 cell_feature_matrix + experiment.xenium + features.tsv.gz"
+      },
+      {
+        "module": "M7",
+        "source": "MTBLS10869",
+        "status": "401 not public"
+      },
+      {
+        "module": "M8",
+        "source": "HRA001687/HRA006534",
+        "status": "controlled access"
+      },
+      {
+        "module": "GSE317327",
+        "source": "GEO 3.34GB h5ad",
+        "status": "EXCLUDED — 15 样本 library_strategy 全为 RNA-Seq，无 spatial；且与 CELLxGENE 胎儿图谱同一研究（其 RAW_DATA 外链即此 GSE），下载纯重复"
+      }
+    ],
+    "output_multi": "output/tendonbench_multimodule.parquet",
+    "n_tasks": 18,
+    "n_modules": 5
+  },
+  "official_reference": {
+    "citation": "Zhavoronkov et al., Cell 189(19):5980-5994.e8, 2026",
+    "doi": "10.1016/j.cell.2026.08.026",
+    "n_questions": 25457,
+    "n_tasks_main": 17,
+    "n_sources": 6,
+    "sources": [
+      "NHANES",
+      "Olink",
+      "GTEx",
+      "GEO DNAm",
+      "OpenGenes",
+      "SynergyAge"
+    ]
+  },
+  "datasets_downloaded": [
+    "GSE26051",
+    "GSE272888",
+    "GSE190085",
+    "GSE108933",
+    "GSE236746",
+    "GSE293788",
+    "GSE246391",
+    "GSE347153",
+    "GSE293949",
+    "GSE298211",
+    "GSE244543",
+    "GSE273566",
+    "GSE289694",
+    "GSE106292",
+    "GSE291860",
+    "GSE291185",
+    "GSE209948",
+    "GSE213803",
+    "GSE173770",
+    "CELLxGENE:foetal",
+    "CELLxGENE:achilles_healthy",
+    "CELLxGENE:hamstring_healthy",
+    "CELLxGENE:quadriceps_rupture"
+  ],
+  "datasets_partial": {
+    "GSE317327": "3.3GB h5ad, chunk-resume downloader src/dl_resume.py, ~30KB/s off-peak blocker"
+  },
+  "survey": {
+    "geo_total_series": 345,
+    "tendon_relevant": 243,
+    "human_relevant": 91,
+    "catalog": "survey/gse_relevant.csv",
+    "cellxgene_fullscan": {
+      "date": "2026-11-23",
+      "collections": 408,
+      "datasets": 2299,
+      "distinct_tissue_labels": 732,
+      "tendon_datasets_human": 4,
+      "tendon_collections": 4,
+      "spatial_datasets_total": 664,
+      "spatial_datasets_tendon": 0,
+      "conclusion": "人源肌腱 snRNA 恰好 4 个，无第 5/6 个；spatial 里 0 个肌腱",
+      "script": "src/survey_cellxgene_full.py",
+      "report": "survey/CELLXGENE_AUDIT.md",
+      "artifacts": [
+        "survey/cellxgene/raw_collections.json",
+        "survey/cellxgene/raw_datasets.json",
+        "survey/cellxgene/tendon_datasets.csv",
+        "survey/cellxgene/spatial_all.csv"
+      ]
+    },
+    "spatial_decision": {
+      "report": "survey/SPATIAL_PLAN.md",
+      "chosen": "Zenodo Visium 594.7MB (10.5281/zenodo.18403632)",
+      "rejected": {
+        "GSE317327": "全 RNA-Seq 无 spatial，且与 CELLxGENE 胎儿图谱同源重复",
+        "GSE315470": "人源 Xenium 但仅胎儿 + 23.7GB 单包，列为备选",
+        "hamstring HCA": "仅 fastq 14.4GB，需自跑 Space Ranger"
+      },
+      "rationale": "公开人源肌腱空转无多状态覆盖；M4 定位=空间分区（compartment）模块，不做四态"
+    },
+    "pride_human_projects": 73,
+    "other_dbs": [
+      "ArrayExpress/BioStudies",
+      "PRIDE",
+      "MetaboLights",
+      "SingleCellPortal",
+      "ENCODE",
+      "NGDC-GSA"
+    ],
+    "negative_findings": [
+      "no human tendon methylation anywhere public",
+      "only one human tendon metabolomics study (MTBLS10869, not public)",
+      "PRIDE human tendon proteomics mostly identification-only mzTab/mzid",
+      "ENCODE / SCP have zero tendon datasets"
+    ]
+  },
+  "key_paths": {
+    "state_benchmark": "output/tendonbench_state.parquet",
+    "modules_benchmark": "output/tendonbench_modules.parquet",
+    "triage": "survey/DATA_TRIAGE.md",
+    "module_design": "survey/MODULE_DESIGN.md",
+    "context_doc": "PROJECT_CONTEXT.md"
+  },
+  "environments": {
+    "venv": {
+      "path": "E:\\software\\anacoda3\\envs\\tendonbench",
+      "python": "3.13.5",
+      "libs": [
+        "pandas",
+        "pyarrow",
+        "sklearn",
+        "numpy",
+        "matplotlib",
+        "openpyxl",
+        "requests",
+        "anndata",
+        "scanpy"
+      ]
+    },
+    "note": "机器只有 C/E 盘，无 D 盘；所有依赖装在 E:\\software\\anacoda3\\envs\\tendonbench"
+  },
+  "download_note": "NCBI ftp 直读会卡死；必须 requests + Range 分块；2026-11-23 夜间国际链路被限到 ~30KB/s，大文件需断点续传(src/dl_resume.py)分多次/错峰下载",
+  "learned_2026_11_23": [
+    "NCBI ftp 在晚高峰被限到 ~30KB/s；CELLxGENE CDN 1.9MB/s（60x）",
+    "CELLxGENE 有 4 个人肌腱 snRNA 数据集，覆盖四态；这是 M3 的正确入口",
+    "人肌腱甲基化公开库不存在；代谢组仅 MTBLS10869 未公开；PRIDE 多为鉴定型"
+  ],
+  "release": {
+    "parquet": "output/tendonbench_multimodule.parquet",
+    "mini": "output/tendonbench_multimodule_mini.parquet",
+    "manuscript": "output/TendonBench_manuscript_v0.2.md",
+    "qa": "survey/BENCHMARK_QA.md",
+    "validator": "src/validate_benchmark.py",
+    "n_prompts": 447,
+    "n_tasks": 18,
+    "n_modules": 5,
+    "format_mix": {
+      "binary": 188,
+      "multiclass": 169,
+      "pairwise": 90
+    },
+    "species_mix": {
+      "human": 412,
+      "mouse": 35
+    },
+    "qa_status": "0 hard / 0 soft"
+  },
+  "data_expansion_2026_11_24": {
+    "script": "src/process_extra_bulk.py",
+    "parsed_datasets": 10,
+    "parsed_sample_columns": 189,
+    "labelled": 144,
+    "usable_panel_ge_52": {
+      "datasets": 8,
+      "samples": 170,
+      "tendon_only": {
+        "datasets": 7,
+        "samples": 146
+      }
+    },
+    "new_contrasts": [
+      "mechanical unloading (GSE291860)",
+      "tendon-on-chip inflammation (GSE244543/246391)",
+      "loading regimen (GSE273566)",
+      "symptomatic vs asymptomatic (GSE298211, labels missing)",
+      "diabetic RCT (GSE236746, ENST ids)",
+      "multi-tissue (GSE106292)"
+    ],
+    "blocked": {
+      "GSE315470": "23.7GB tar incomplete: 112/11297 chunks, gzip -t fails",
+      "GSE317327": "3.3GB h5ad incomplete: h5py file signature not found",
+      "GSE180836": "GEO serves reCAPTCHA; series matrix has metadata only"
+    },
+    "ncbi_status": "reCAPTCHA challenge on this host -> no new GEO downloads",
+    "wasted_disk_gb": 27,
+    "inventory": "survey/DATA_INVENTORY.md"
+  },
+  "reset_2026_11_24": {
+    "action": "deleted all question outputs per user instruction; questions to be redesigned following LongevityBench methodology",
+    "deleted_outputs": "output/*.parquet, composition_*.csv, ml_baseline_*.csv (manuscripts/pngs kept)",
+    "deleted_corrupt_archives": [
+      "raw/geo/GSE315470_data_files.tar.gz (23.7GB, gzip corrupt)",
+      "raw/GSE317327_foetal_tendon.h5ad (3.3GB, h5py signature missing)"
+    ],
+    "removed_scheduled_task": "TendonBench-GSE315470",
+    "benchmark_status": "NO questions exist; scripts in src/ retained for rebuild",
+    "paper_data_scale_note": "see survey/DATA_INVENTORY.md; paper formats multiply: Olink 93 donors -> 2329 questions, NHANES 4206 -> ~21k"
+  },
+  "data_round2_2026_11_24": {
+    "key_finding": "NCBI FTP + eutils accessible; only www GEO pages give reCAPTCHA",
+    "new_downloads": [
+      "GSE180836_RAW.tar (122MB, 31 human tendon)",
+      "GSE167226_RAW.tar (39MB, 19 CEL, needs RMA)",
+      "GSE193097_RAW.tar (7MB, iPSC vs MSC, low priority)",
+      "3 series matrices with labels"
+    ],
+    "new_processed": [
+      "GSE180836 (31 samples, 53/53 panel, Degenerative vs Traumatic)",
+      "GSE293788 (14 samples, 53/53 panel, Healthy vs Pathological)",
+      "GSE298211 (13 samples, 52/53 panel, symptomatic vs asymptomatic)"
+    ],
+    "usable_samples": "215 in processed/extra (panel>=52), up from 170",
+    "scripts": [
+      "src/survey_new_sources.py",
+      "src/process_new_datasets.py"
+    ],
+    "report": "survey/NEW_DATA_ROUND2.md",
+    "benchmark_status": "NO questions, NO scoring (per user instruction)"
+  },
+  "data_round2_correction": {
+    "trigger": "user asked why datasets were excluded",
+    "rescued": [
+      "GSE108933 (6 samples, 51/53 panel, fibrosis vs normal)",
+      "GSE347153 (6 samples, 53/53 panel, human Achilles TSPC Mn-Tyr vs control)"
+    ],
+    "cause": "wrong filename guess (_RAW.tar vs actual xlsx) and species misread (MnTyr mistaken for mouse)",
+    "usable_samples": "221 (was 215 earlier this round, 170 before)",
+    "genuine_exclusions": [
+      "GSE167226/GSE55027/GSE70853: CEL needs RMA, no R installed",
+      "GSE80356: FTP 403 on suppl dir",
+      "GSE156753: 1.2GB low priority",
+      "GSE193097: iPSC vs MSC not tendon",
+      "GSE223748: cross-species methylation",
+      "GSE42948: breast cancer not tendon"
+    ],
+    "report": "survey/NEW_DATA_ROUND2.md"
+  },
+  "status_review_2026_11_24": {
+    "report": "survey/STATUS_VS_PAPER_AND_NEXT.md",
+    "conclusion": "data layer complete (221 samples + 6273 spots); gap is question compilation per paper method",
+    "paper_arithmetic_verified": "25457 = 1500+1800+19972+1801+332+52",
+    "next": "rebuild questions with 6 formats using promptfmt.py; needs user decision on age-regression axis"
+  },
+  "version": "v0.3",
+  "benchmark_v3": {
+    "file": "output/tendonbench_v3.parquet",
+    "rows": 6607,
+    "tasks": 20,
+    "groups": 12,
+    "formats": 6,
+    "format_breakdown": {
+      "multiclass": 2413,
+      "pairwise": 1438,
+      "binary": 1408,
+      "regression": 900,
+      "ternary": 438,
+      "generation": 10
+    },
+    "species": {
+      "Human": 6583,
+      "Mouse": 24
+    },
+    "validation": "0 hard / 0 soft (survey/BENCHMARK_QA.md)",
+    "builder": "src/build_v3.py",
+    "renderer": "src/promptfmt.py",
+    "validator": "src/validate_benchmark.py",
+    "manuscript": "output/TendonBench_manuscript_v0.3.md",
+    "scoring": "NOT RUN (per user instruction)",
+    "note": "expanded from 1059 to 5736 by using all Visium spots, all pairs, and adding TB-0017 age pairwise",
+    "fixed_issues": [
+      "TB-0009 pseudo-replication (count/fpkm double columns) -> 18 unique samples, 5 regimens",
+      "TB-0002/0015/0017 content-position leak -> alternating sample slots, 50/50 labels",
+      "TB-0007 ternary third option never correct -> decade-based, 146x3",
+      "within-task gene count mismatch -> task_genes() intersection"
+    ],
+    "paper_comparison": "25457 total; non-NHANES 5485; ours 5790 = 106%",
+    "mini_rows": 371,
+    "total_tokens": 4845319,
+    "macro_tasks": 19,
+    "new_tasks": {
+      "TB-0018": "tendon-on-chip treatment 4-way (GSE244543)",
+      "TB-0019": "endothelial co-culture binary (GSE244543)",
+      "TB-0020": "diabetes status binary (GSE236746, ENST mapped)"
+    },
+    "sha256_prefix": "b008650d9684d12e",
+    "signal_gate": "19/19 tasks pass (11 strong, 7 moderate, 1 regression r=0.84)",
+    "signal_fixes": {
+      "TB-0001": "platform confound -> split into GSE26051 lesional binary (42) + TB-0021 cellxgene 4-state (23)",
+      "TB-0006": "absolute age unpredictable -> paired age-difference regression (900)",
+      "TB-0011": "4-way diameter indistinguishable -> small vs large binary (48)",
+      "TB-0020": "6 items at chance -> dropped (data mapped, kept on disk)"
+    }
+  },
+  "benchmark_status": "v0.3 built (1059 questions, 16 tasks, 6 formats), no scoring",
+  "deliverables_v3": {
+    "full": "output/tendonbench_v3.parquet (5736 rows / 17 tasks)",
+    "mini": "output/tendonbench_v3_mini.parquet (313 rows / 17 tasks, deterministic stratified)",
+    "table1": "output/Table1_v3.md + table1_v3.csv (cl100k token stats per task)",
+    "validation": "survey/BENCHMARK_QA.md (0 hard / 0 soft)",
+    "protocol": "survey/EVAL_PROTOCOL.md (macro-average over 15 tasks; spatial = 69.6% of rows)",
+    "manuscript": "output/TendonBench_manuscript_v0.3.md",
+    "scripts": [
+      "src/build_v3.py",
+      "src/validate_benchmark.py",
+      "src/make_mini.py",
+      "src/make_table1.py"
+    ]
+  },
+  "next_steps_candidates": [
+    "proceed to A: freeze this version and use it (no scoring per user instruction)",
+    "optional: full-transcriptome prompt variant to match paper token budget"
+  ],
+  "status": "frozen v0.3",
+  "frozen": {
+    "rows": 6607,
+    "tasks": 20,
+    "sha256_prefix": "b008650d9684d12e",
+    "deterministic": true,
+    "validated": "0 hard / 0 soft",
+    "scoring": "NOT RUN"
+  },
+  "alignment_audit": {
+    "report": "survey/ALIGNMENT_AUDIT.md",
+    "fixed": [
+      "metadata missing follow_up (official has it on every row) -> auto-generated per row",
+      "metadata missing provenance triple source_config/source_lb_id/source_index -> added",
+      "validator task==pool too strict -> relaxed to equal-or-variant (official 2/17 use suffix)"
+    ],
+    "confirmed_ok": [
+      "11-col schema",
+      "6 formats",
+      "metric/units",
+      "system message",
+      "single Options line",
+      "bare-letter/number answers",
+      "answer rotation"
+    ],
+    "declared_limits": [
+      "domain=transcriptomics only (5 domains in paper)",
+      "prompt 4.2x shorter",
+      "ternary/generation placed in one volume vs official extra config",
+      "volume 6607 vs 25457 (NHANES cohort gap)"
+    ],
+    "license": "CC-BY-NC-4.0 for text+code, underlying data retain own licenses"
+  },
+  "proteomics_review": {
+    "report": "survey/PROTEOMICS_REVIEW.md",
+    "correction": "earlier claim \"no public tendon proteomics\" was WRONG",
+    "downloaded": {
+      "PXD029202": "Achilles rupture healing vs contralateral, 27 pairs, MaxQuant Intensity (raw, not LFQ)",
+      "PXD071372": "patellar tendinopathy symptomatic vs contralateral, 28 pairs, DIA (paper: no diff)",
+      "PXD018212": "Achilles IFM vs fascicle, files corrupted",
+      "PXD064992": "plasma, not tissue"
+    },
+    "signal_check": {
+      "PXD029202": "bacc 0.436/0.407 -> no cross-patient signal from raw intensity; needs LFQ supplementary",
+      "PXD071372": "negative by design (paper says no diff)"
+    },
+    "methylation_recheck": "no human tendon DNAm in 11 catalog candidates (mouse/rat/cross-species only) -> \"不存在\"结论成立",
+    "next": [
+      "download PXD029202 LFQ supplementary table (Front Immunol 2023 / Cell Mol Life Sci 2023)",
+      "re-download PXD018212 mztab",
+      "PXD071372 symptom-duration axis needs SDRF"
+    ]
+  },
+  "handoff": {
+    "entry": "HANDOFF.md (self-contained: history, pitfalls, next steps)",
+    "reading_order": [
+      "HANDOFF.md",
+      "PROJECT_CONTEXT.md",
+      "survey/*.md"
+    ],
+    "note": "user asked to consolidate data + chat context for the next agent"
+  }
+}

@@ -1,0 +1,80 @@
+{
+ "raw/GSE291185_CPM.xlsx": {
+  "ok": true,
+  "note": "cached",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE291nnn/GSE291185/suppl/GSE291185_CPM.xlsx",
+  "time": "2026-11-23 17:56:15"
+ },
+ "raw/GSE173770_TPM.csv.gz": {
+  "ok": true,
+  "note": "cached",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173770/suppl/GSE173770_TPM.csv.gz",
+  "time": "2026-11-23 17:56:15"
+ },
+ "raw/GSE315470_data_files.tar.gz": {
+  "ok": false,
+  "note": "no-size",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315470/suppl/GSE315470_data_files.tar.gz",
+  "time": "2026-11-23 17:50:01"
+ },
+ "raw/GSE285276_processed_data_files.tar.gz": {
+  "ok": false,
+  "note": "chunk-fail",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE285nnn/GSE285276/suppl/GSE285276_processed_data_files.tar.gz",
+  "time": "2026-11-23 18:14:45"
+ },
+ "raw/GSE213803_RAW.tar": {
+  "ok": true,
+  "note": "streamed",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213803/suppl/GSE213803_RAW.tar",
+  "time": "2026-11-23 18:15:28"
+ },
+ "raw/GSE209948_RAW.tar": {
+  "ok": false,
+  "note": "no-size",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE209nnn/GSE209948/suppl/GSE209948_RAW.tar",
+  "time": "2026-11-23 17:51:03"
+ },
+ "raw/GSE150482_RAW.tar": {
+  "ok": false,
+  "note": "no-size",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE150nnn/GSE150482/suppl/GSE150482_RAW.tar",
+  "time": "2026-11-23 17:51:24"
+ },
+ "raw/GSE286346_RAW.tar": {
+  "ok": false,
+  "note": "no-size",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286346/suppl/GSE286346_RAW.tar",
+  "time": "2026-11-23 17:51:46"
+ },
+ "raw/GSE139558_RAW.tar": {
+  "ok": false,
+  "note": "no-size",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE139nnn/GSE139558/suppl/GSE139558_RAW.tar",
+  "time": "2026-11-23 17:52:07"
+ },
+ "raw/GSE317327_foetal_tendon.h5ad": {
+  "ok": false,
+  "note": "no-size",
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE317nnn/GSE317327/suppl/GSE317327_foetal_tendon.h5ad",
+  "time": "2026-11-23 17:52:28"
+ },
+ "raw/pride/PXD071372/TTP0545_MSQ1858_20231010_Tendon_Peptides.txt": {
+  "ok": true,
+  "note": "cached",
+  "url": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_Peptides.txt",
+  "time": "2026-11-23 20:08:33"
+ },
+ "raw/pride/PXD071372/TTP0545_MSQ1858_20231010_Tendon_ProteinGroups.txt": {
+  "ok": true,
+  "note": "cached",
+  "url": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_ProteinGroups.txt",
+  "time": "2026-11-23 20:08:35"
+ },
+ "raw/pride/PXD029202/proteinGroups.txt": {
+  "ok": true,
+  "note": "cached",
+  "url": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/05/PXD029202/proteinGroups.txt",
+  "time": "2026-11-23 20:08:37"
+ }
+}

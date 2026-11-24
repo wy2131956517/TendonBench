@@ -1,0 +1,49 @@
+# -*- coding: utf-8 -*-
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+import matplotlib.font_manager as fm
+OUT="/home/user/Doubao/chats/38452692470645506/tendonbench/output"
+MAROON="#7B1E2B"; LIGHT="#F4EEEE"; GRAY="#E7E2E2"; INK="#222222"
+serif=fm.FontProperties(family="DejaVu Serif")
+rows=[
+ ("TB-0001","Degeneration / Binary","GSE26051","Human","46"),
+ ("TB-0002","Degeneration / Pairwise","GSE26051","Human","23"),
+ ("TB-0003","Degeneration / Binary","GSE190085","Human","48"),
+ ("TB-0004","Degeneration / Pairwise","GSE190085","Human","24"),
+ ("TB-0005","Developmental-Stage / Multiclass","GSE272888","Mouse","43"),
+]
+headers=["Task ID","Question format","Source","Species","N prompts"]
+xb=[0.0,0.10,0.42,0.62,0.78,1.0]
+fig=plt.figure(figsize=(12,4.7),dpi=200); ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,1); ax.set_ylim(0,1); ax.axis("off")
+title_h=0.115; sub_h=0.07; head_h=0.09; BOTTOM=0.085
+top=1.0-title_h
+ax.add_patch(Rectangle((0,top),1,title_h,facecolor=MAROON,edgecolor="none"))
+ax.text(0.018,top+title_h/2,"Table 1 | TendonBench v0.3 — composition",va="center",ha="left",color="white",fontproperties=serif,fontsize=14,fontweight="bold")
+sy=top-sub_h
+ax.add_patch(Rectangle((0,sy),1,sub_h,facecolor="#9C3A47",edgecolor="none"))
+ax.text(0.018,sy+sub_h/2,"One theme — tendon biological state — in 3 formats (binary / pairwise / multiclass), mirroring LongevityBench's age question",
+        va="center",ha="left",color="white",fontproperties=serif,fontsize=9.0,style="italic")
+hy=sy-head_h
+ax.add_patch(Rectangle((0,hy),1,head_h,facecolor=GRAY,edgecolor="none"))
+for j,h in enumerate(headers):
+    cx=(xb[j]+xb[j+1])/2; ha="center"
+    if j in (1,2): ha="left"; cx=xb[j]+0.01
+    ax.text(cx,hy+head_h/2,h,va="center",ha=ha,color=INK,fontproperties=serif,fontsize=10.5,fontweight="bold")
+n=len(rows)+1; row_h=(hy-BOTTOM)/n; y=hy
+for i,r in enumerate(rows):
+    y-=row_h; bg="white" if i%2==0 else LIGHT
+    ax.add_patch(Rectangle((0,y),1,row_h,facecolor=bg,edgecolor="none"))
+    for j,val in enumerate(r):
+        cx=(xb[j]+xb[j+1])/2; ha="center"
+        if j in (1,2): ha="left"; cx=xb[j]+0.01
+        fw="bold" if j==0 else "normal"
+        ax.text(cx,y+row_h/2,val,va="center",ha=ha,color=INK,fontproperties=serif,fontsize=9.6,fontweight=fw)
+y-=row_h
+ax.add_patch(Rectangle((0,y),1,row_h,facecolor=MAROON,edgecolor="none",alpha=0.92))
+ax.text(xb[1]+0.01,y+row_h/2,"Total — 3 formats, 3 sources",va="center",ha="left",color="white",fontproperties=serif,fontsize=10,fontweight="bold")
+ax.text((xb[4]+xb[5])/2,y+row_h/2,"184",va="center",ha="center",color="white",fontproperties=serif,fontsize=10.5,fontweight="bold")
+ax.plot([0,1],[BOTTOM,BOTTOM],color=MAROON,lw=1.2)
+fig.text(0.018,0.026,"Degeneration axis (human, healthy vs pathological) + developmental-stage axis (mouse, P0→P35). Aging axis pending human data (see limitations).",
+         fontproperties=serif,fontsize=8.0,color="#555555")
+fig.savefig(f"{OUT}/TendonBench_v0.3_Table1.png",dpi=200,facecolor="white"); print("saved v0.3 table")

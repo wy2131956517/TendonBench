@@ -1,0 +1,137 @@
+[
+ {
+  "name": "308629_RCT.raw",
+  "size_mb": 1621.21,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/308629_RCT.raw",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/308629_RCT.raw"
+  ]
+ },
+ {
+  "name": "793421_RCT.raw",
+  "size_mb": 1680.79,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/793421_RCT.raw",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/793421_RCT.raw"
+  ]
+ },
+ {
+  "name": "allPeptides.txt",
+  "size_mb": 717.99,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000408",
+   "name": "Search engine output file URI",
+   "value": "SEARCH"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/allPeptides.txt",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/allPeptides.txt"
+  ]
+ },
+ {
+  "name": "852b_Gracilis.raw",
+  "size_mb": 1713.04,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/852b_Gracilis.raw",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/852b_Gracilis.raw"
+  ]
+ },
+ {
+  "name": "853a_Gracilis.raw",
+  "size_mb": 1654.21,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/853a_Gracilis.raw",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/853a_Gracilis.raw"
+  ]
+ },
+ {
+  "name": "750464_RCT.raw",
+  "size_mb": 1712.35,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/750464_RCT.raw",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/750464_RCT.raw"
+  ]
+ },
+ {
+  "name": "736110_RCT.raw",
+  "size_mb": 1582.95,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/736110_RCT.raw",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/736110_RCT.raw"
+  ]
+ },
+ {
+  "name": "284a_Gracilis.raw",
+  "size_mb": 1673.96,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/284a_Gracilis.raw",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/284a_Gracilis.raw"
+  ]
+ },
+ {
+  "name": "297b_Gracilis.raw",
+  "size_mb": 1684.88,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2025/11/PXD069113/297b_Gracilis.raw",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2025/11/PXD069113/297b_Gracilis.raw"
+  ]
+ }
+]

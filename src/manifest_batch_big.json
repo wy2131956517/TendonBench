@@ -1,0 +1,4 @@
+[
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE317nnn/GSE317327/suppl/GSE317327_foetal_tendon.h5ad", "dest": "raw/GSE317327_foetal_tendon.h5ad"},
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315470/suppl/GSE315470_data_files.tar.gz", "dest": "raw/GSE315470_data_files.tar.gz"}
+]

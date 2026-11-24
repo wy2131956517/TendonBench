@@ -1,0 +1,14 @@
+{
+ "GSM4143693": {
+  "title": "7-day old mutant tendon",
+  "characteristics": [],
+  "source": "Mouse tendon cells",
+  "description": "IK99(P7)-Het"
+ },
+ "GSM4143694": {
+  "title": "",
+  "characteristics": [],
+  "source": "Mouse tendon cells",
+  "description": "IK99(P7)-CKO"
+ }
+}

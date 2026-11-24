@@ -1,0 +1,86 @@
+{
+ "GSM8890059": {
+  "title": "S2912",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 10S | Column name in TENDONseq__counts.tsv: S3527"
+ },
+ "GSM8890060": {
+  "title": "S2892",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 13S | Column name in TENDONseq__counts.tsv: S2912"
+ },
+ "GSM8890061": {
+  "title": "S2929",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 14S | Column name in TENDONseq__counts.tsv: S2892"
+ },
+ "GSM8890062": {
+  "title": "S0864",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 15S | Column name in TENDONseq__counts.tsv: S2929"
+ },
+ "GSM8890063": {
+  "title": "T1435",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 16S | Column name in TENDONseq__counts.tsv: S0864"
+ },
+ "GSM8890064": {
+  "title": "T3074",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 1T | Column name in TENDONseq__counts.tsv: T1435"
+ },
+ "GSM8890065": {
+  "title": "T0887",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 2T | Column name in TENDONseq__counts.tsv: T3674"
+ },
+ "GSM8890066": {
+  "title": "T3095",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 3S | Column name in TENDONseq__counts.tsv: S0889"
+ },
+ "GSM8890067": {
+  "title": "T3094",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 3T | Column name in TENDONseq__counts.tsv: T3095"
+ },
+ "GSM8890068": {
+  "title": "T3078",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 4T | Column name in TENDONseq__counts.tsv: T3094"
+ },
+ "GSM8890069": {
+  "title": "T3704",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 5T | Column name in TENDONseq__counts.tsv: T3078"
+ },
+ "GSM8890070": {
+  "title": "T2697",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 6T | Column name in TENDONseq__counts.tsv: T3704"
+ },
+ "GSM8890071": {
+  "title": "S3026",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 7T | Column name in TENDONseq__counts.tsv: T2697"
+ },
+ "GSM8890072": {
+  "title": "",
+  "characteristics": [],
+  "source": "Tendon",
+  "description": "Library name: 9S | Column name in TENDONseq__counts.tsv: S3526"
+ }
+}

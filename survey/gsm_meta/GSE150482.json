@@ -1,0 +1,38 @@
+{
+ "GSM4551237": {
+  "title": "Resting Disease TPCs",
+  "characteristics": [],
+  "source": "Tendon progenitor cells",
+  "description": "No mechanical stimulus applied"
+ },
+ "GSM4551238": {
+  "title": "Stretched Normal TPCs",
+  "characteristics": [],
+  "source": "Tendon progenitor cells",
+  "description": "No mechanical stimulus applied"
+ },
+ "GSM4551239": {
+  "title": "Stretched Disease TPCs",
+  "characteristics": [],
+  "source": "Tendon progenitor cells",
+  "description": "Mechanical stimulus applied"
+ },
+ "GSM4551240": {
+  "title": "Normal Stretched TPC Hashes",
+  "characteristics": [],
+  "source": "Tendon progenitor cells",
+  "description": "Mechanical stimulus applied"
+ },
+ "GSM4551241": {
+  "title": "Disease Stretched TPC Hashes",
+  "characteristics": [],
+  "source": "Antibody coupled oligo",
+  "description": "Cell Hashing file"
+ },
+ "GSM4551242": {
+  "title": "",
+  "characteristics": [],
+  "source": "Antibody coupled oligo",
+  "description": "Cell Hashing file"
+ }
+}

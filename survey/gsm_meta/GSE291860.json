@@ -1,0 +1,110 @@
+{
+ "GSM8843396": {
+  "title": "Achilles tendon_lunar_2",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 1 | Column name in read_counts.csv: Achilles tendon_lunar_1"
+ },
+ "GSM8843397": {
+  "title": "Achilles tendon_lunar_3",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 2 | Column name in read_counts.csv: Achilles tendon_lunar_2"
+ },
+ "GSM8843398": {
+  "title": "Achilles tendon_earth_1",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 3 | Column name in read_counts.csv: Achilles tendon_lunar_3"
+ },
+ "GSM8843399": {
+  "title": "Achilles tendon_earth_2",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 4 | Column name in read_counts.csv: Achilles tendon_earth_1"
+ },
+ "GSM8843400": {
+  "title": "Achilles tendon_earth_3",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 5 | Column name in read_counts.csv: Achilles tendon_earth_2"
+ },
+ "GSM8843401": {
+  "title": "Quadriceps muscle_lunar_1",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 6 | Column name in read_counts.csv: Achilles tendon_earth_3"
+ },
+ "GSM8843402": {
+  "title": "Quadriceps muscle_lunar_2",
+  "characteristics": [],
+  "source": "Quadriceps muscle",
+  "description": "Library name: Sample 7 | Column name in read_counts.csv: Quadriceps muscle_lunar_1"
+ },
+ "GSM8843403": {
+  "title": "Quadriceps muscle_lunar_3",
+  "characteristics": [],
+  "source": "Quadriceps muscle",
+  "description": "Library name: Sample 8 | Column name in read_counts.csv: Quadriceps muscle_lunar_2"
+ },
+ "GSM8843404": {
+  "title": "Quadriceps muscle_earth_1",
+  "characteristics": [],
+  "source": "Quadriceps muscle",
+  "description": "Library name: Sample 9 | Column name in read_counts.csv: Quadriceps muscle_lunar_3"
+ },
+ "GSM8843405": {
+  "title": "Quadriceps muscle_earth_2",
+  "characteristics": [],
+  "source": "Quadriceps muscle",
+  "description": "Library name: Sample 10 | Column name in read_counts.csv: Quadriceps muscle_earth_1"
+ },
+ "GSM8843406": {
+  "title": "Quadriceps muscle_earth_3",
+  "characteristics": [],
+  "source": "Quadriceps muscle",
+  "description": "Library name: Sample 11 | Column name in read_counts.csv: Quadriceps muscle_earth_2"
+ },
+ "GSM8843407": {
+  "title": "Brown adipose tissue_lunar_1",
+  "characteristics": [],
+  "source": "Quadriceps muscle",
+  "description": "Library name: Sample 12 | Column name in read_counts.csv: Quadriceps muscle_earth_3"
+ },
+ "GSM8843408": {
+  "title": "Brown adipose tissue_lunar_2",
+  "characteristics": [],
+  "source": "Brown adipose tissue",
+  "description": "Library name: Sample 13 | Column name in read_counts.csv: Brown adipose tissue_lunar_1"
+ },
+ "GSM8843409": {
+  "title": "Brown adipose tissue_lunar_3",
+  "characteristics": [],
+  "source": "Brown adipose tissue",
+  "description": "Library name: Sample 14 | Column name in read_counts.csv: Brown adipose tissue_lunar_2"
+ },
+ "GSM8843410": {
+  "title": "Brown adipose tissue_earth_1",
+  "characteristics": [],
+  "source": "Brown adipose tissue",
+  "description": "Library name: Sample 15 | Column name in read_counts.csv: Brown adipose tissue_lunar_3"
+ },
+ "GSM8843411": {
+  "title": "Brown adipose tissue_earth_2",
+  "characteristics": [],
+  "source": "Brown adipose tissue",
+  "description": "Library name: Sample 16 | Column name in read_counts.csv: Brown adipose tissue_earth_1"
+ },
+ "GSM8843412": {
+  "title": "Brown adipose tissue_earth_3",
+  "characteristics": [],
+  "source": "Brown adipose tissue",
+  "description": "Library name: Sample 17 | Column name in read_counts.csv: Brown adipose tissue_earth_2"
+ },
+ "GSM8843413": {
+  "title": "",
+  "characteristics": [],
+  "source": "Brown adipose tissue",
+  "description": "Library name: Sample 18 | Column name in read_counts.csv: Brown adipose tissue_earth_3"
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "created": "2026-01-28T14:51:43.071496+00:00",
+ "modified": "2026-04-23T01:32:41.986657+00:00",
+ "id": 18403632,
+ "conceptrecid": "18403631",
+ "doi": "10.5281/zenodo.18403632",
+ "conceptdoi": "10.5281/zenodo.18403631",
+ "doi_url": "https://doi.org/10.5281/zenodo.18403632",
+ "metadata": {
+  "title": "Cellular and molecular landscapes of human tendons across the lifespan revealed by spatial and single-cell transcriptomics",
+  "doi": "10.5281/zenodo.18403632",
+  "publication_date": "2025-06-23",
+  "description": "<p><strong>Abstract</strong></p>\n<p>Tendon injuries are common and often heal poorly. While developing tendons heal without scarring, this capacity declines with age, yet the underlying cellular transitions remain poorly defined. Here, we integrate histological, single-nucleus, single-cell, and spatial transcriptomic profiling of human Achilles and quadriceps tendons across embryonic, foetal, and adult stages, including ruptured adult tendons. We identify seven embryonic progenitor states that give rise to three distinct tendon-associated fibrillar, connective tissue, and chondrogenic lineages. These populations diversify during development and occupy distinct spatial niches, adopting specialised roles in matrix synthesis, tissue remodelling, and mechanical adaptation. While non-fibroblast populations remain transcriptionally stable with age, fibroblasts undergo marked reprogramming, shifting to homeostatic or injury-responsive states. In ruptured adult tendons, a subset of fibroblasts partially reactivates developmental programs but remains transcriptionally distinct from their regenerative counterparts. These findings define the cellular architecture of human tendon development and ageing and reveal lineage-specific targets for therapeutic repair.</p>\n<p><strong>Data description</strong></p>\n<p>This dataset comprises the 10X Visium spatial transcriptomics data from human fetal Achilles (Dev16126_Ach_EnthMB) and Quadriceps (Dev16126_Quad_MB and Dev16126_Quad_MB2) tendons. For each sample this dataset contains:</p>\n<ul>\n<li>cellranger filtered_feature_bc_matrix</li>\n<li>spatial files, including Loupe files</li>\n</ul>\n<p><strong>Methods:</strong></p>\n<p>Foetal Achilles (<em>N=1</em>) and quadriceps tendons (<em>N=2</em>) (Table S1) were dissected from both legs of a single 20 pcw foetus and flash frozen in liquid nitrogen. In preparation for spatial transcriptomics (ST), the samples were cut to &le;0.65 cm&sup2; to fit the 10x Genomics Visium ST slide regions. We were able to retain enthesis-to-MTJ as well as adjacent muscle tissue regions for both types of tendons. The samples were embedded in cold OCT mounting medium (VWR) on dry ice and cut longitudinally into 10 &mu;m sections, which were then fixed and stained with H&amp;E to verify tissue morphology and suitability. The sections were prepared for sequencing according to the 10X Genomics recommended protocols using the Visium Gene Expression Slide and Reagent Kit alongside a Dual Index Kit TT Set A. Libraries were sequenced using Illumina NextSeq500 (paired-end) at a depth of 54,000 (Quad2 tendon), 74,000 (Ach) and 119,000 (Quad1) mean reads per spot. The data and images were processed with SpaceRanger (v1.3.1; 10X Genomics) using default settings and mapped to the GRCh38 reference genome.</p>",
+  "access_right": "open",
+  "creators": [
+   {
+    "name": "Kurjan, Alina",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0002-4503-7865"
+   },
+   {
+    "name": "Snelling, Sarah",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0002-7052-3793"
+   },
+   {
+    "name": "Cohen, Carla",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0002-8398-0010"
+   },
+   {
+    "name": "Mimpen, Jolet Yvette",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0003-4464-242X"
+   },
+   {
+    "name": "Ramos-Mucci, Lorenzo",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0003-4346-8861"
+   },
+   {
+    "name": "Aksu, Ali Cenk",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0002-6525-3602"
+   },
+   {
+    "name": "N\u00e1szai, M\u00e1t\u00e9",
+    "affiliation": "North Bristol NHS Trust",
+    "orcid": "0000-0001-5426-4819"
+   },
+   {
+    "name": "Baldwin, Mathew",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0002-8790-9975"
+   },
+   {
+    "name": "Cribbs, Adam",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0001-5288-3077"
+   },
+   {
+    "name": "Buckley, Christopher Dominic",
+    "affiliation": "University of Oxford",
+    "orcid": "0000-0001-6924-6402"
+   }
+  ],
+  "contributors": [
+   {
+    "name": "Human Developmental Biology Resource",
+    "affiliation": null,
+    "type": "Other"
+   }
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "10.1101/2025.06.19.660575",
+    "relation": "isPublishedIn",
+    "resource_type": "publication-article",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5287/ora-mvnnva1zj",
+    "relation": "isReferencedBy",
+    "resource_type": "publication-dissertation",
+    "scheme": "doi"
+   }
+  ],
+  "custom": {
+   "code:codeRepository": "https://github.com/AlinaKurjan/DPhilCode",
+   "code:programmingLanguage": [
+    {
+     "id": "python",
+     "title": {
+      "en": "Python"
+     }
+    },
+    {
+     "id": "r",
+     "title": {
+      "en": "R"
+     }
+    }
+   ]
+  },
+  "resource_type": {
+   "title": "Dataset",
+   "type": "dataset"
+  },
+  "thesis": {
+   "university": "University of Oxford"
+  },
+  "license": {
+   "id": "cc-by-4.0"
+  },
+  "grants": [
+   {
+    "code": "NIHR203311",
+    "internal_id": "0187kwz08::NIHR203311",
+    "funder": {
+     "name": "National Institute for Health Research"
+    }
+   },
+   {
+    "code": "2019-002426",
+    "internal_id": "02qenvm24::2019-002426",
+    "funder": {
+     "name": "Chan Zuckerberg Initiative (United States)"
+    }
+   }
+  ],
+  "relations": {
+   "version": [
+    {
+     "index": 0,
+     "is_last": true,
+     "parent": {
+      "pid_type": "recid",
+      "pid_value": "18403631"
+     }
+    }
+   ]
+  }
+ },
+ "title": "Cellular and molecular landscapes of human tendons across the lifespan revealed by spatial and single-cell transcriptomics",
+ "links": {
+  "self": "https://zenodo.org/api/records/18403632",
+  "self_html": "https://zenodo.org/records/18403632",
+  "preview_html": "https://zenodo.org/records/18403632?preview=1",
+  "doi": "https://doi.org/10.5281/zenodo.18403632",
+  "self_doi": "https://doi.org/10.5281/zenodo.18403632",
+  "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18403632",
+  "reserve_doi": "https://zenodo.org/api/records/18403632/draft/pids/doi",
+  "parent": "https://zenodo.org/api/records/18403631",
+  "parent_html": "https://zenodo.org/records/18403631",
+  "parent_doi": "https://doi.org/10.5281/zenodo.18403631",
+  "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18403631",
+  "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18403632/manifest",
+  "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18403632/sequence/default",
+  "files": "https://zenodo.org/api/records/18403632/files",
+  "media_files": "https://zenodo.org/api/records/18403632/media-files",
+  "latest": "https://zenodo.org/api/records/18403632/versions/latest",
+  "latest_html": "https://zenodo.org/records/18403632/latest",
+  "versions": "https://zenodo.org/api/records/18403632/versions",
+  "draft": "https://zenodo.org/api/records/18403632/draft",
+  "access_links": "https://zenodo.org/api/records/18403632/access/links",
+  "access_grants": "https://zenodo.org/api/records/18403632/access/grants",
+  "access_users": "https://zenodo.org/api/records/18403632/access/users",
+  "access_request": "https://zenodo.org/api/records/18403632/access/request",
+  "access": "https://zenodo.org/api/records/18403632/access",
+  "communities": "https://zenodo.org/api/records/18403632/communities",
+  "communities-suggestions": "https://zenodo.org/api/records/18403632/communities-suggestions",
+  "request_deletion": "https://zenodo.org/api/records/18403632/request-deletion",
+  "file_modification": "https://zenodo.org/api/records/18403632/file-modification",
+  "quota_increase": "https://zenodo.org/api/records/18403632/quota-increase",
+  "requests": "https://zenodo.org/api/records/18403632/requests"
+ },
+ "updated": "2026-04-23T01:32:41.986657+00:00",
+ "recid": "18403632",
+ "revision": 5,
+ "files": [
+  {
+   "id": "710d0401-d11e-44a7-8a1e-9e91c81e4fbf",
+   "key": "metadata_spatialRNAseq.csv",
+   "size": 543,
+   "checksum": "md5:a00a316bb00cdbac16feaaf1ce98dffb",
+   "links": {
+    "self": "https://zenodo.org/api/records/18403632/files/metadata_spatialRNAseq.csv/content"
+   }
+  },
+  {
+   "id": "2de0ca79-6ee8-418c-9a81-1574ab4c5eea",
+   "key": "spatial_data.zip",
+   "size": 594698235,
+   "checksum": "md5:b8d65ee5ce8198383c0bbc4d2dad05fd",
+   "links": {
+    "self": "https://zenodo.org/api/records/18403632/files/spatial_data.zip/content"
+   }
+  }
+ ],
+ "swh": {},
+ "owners": [
+  {
+   "id": "1527141"
+  }
+ ],
+ "status": "published",
+ "stats": {
+  "downloads": 257,
+  "unique_downloads": 140,
+  "views": 121,
+  "unique_views": 105,
+  "version_downloads": 257,
+  "version_unique_downloads": 140,
+  "version_unique_views": 105,
+  "version_views": 121
+ },
+ "state": "done",
+ "submitted": true
+}

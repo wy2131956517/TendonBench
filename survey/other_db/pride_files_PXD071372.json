@@ -1,0 +1,902 @@
+[
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_164H_S2-C4_1_52865.d.zip",
+  "size_mb": 1307.93,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_164H_S2-C4_1_52865.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_164H_S2-C4_1_52865.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_131H_S2-A2_1_52838.d.zip",
+  "size_mb": 1720.75,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_131H_S2-A2_1_52838.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_131H_S2-A2_1_52838.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_40H_S2-C6_1_52890.d.zip",
+  "size_mb": 1513.25,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_40H_S2-C6_1_52890.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_40H_S2-C6_1_52890.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_123V_S2-D1_1_52830.d.zip",
+  "size_mb": 1523.62,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_123V_S2-D1_1_52830.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_123V_S2-D1_1_52830.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_Peptides.txt",
+  "size_mb": 3.09,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000408",
+   "name": "Search engine output file URI",
+   "value": "SEARCH"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_Peptides.txt",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_Peptides.txt"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_165V_S2-F4_1_52869.d.zip",
+  "size_mb": 1660.49,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_165V_S2-F4_1_52869.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_165V_S2-F4_1_52869.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_151V_S2-F3_1_52857.d.zip",
+  "size_mb": 1602.41,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_151V_S2-F3_1_52857.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_151V_S2-F3_1_52857.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_12V_S2-H1_1_52836.d.zip",
+  "size_mb": 1476.2,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_12V_S2-H1_1_52836.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_12V_S2-H1_1_52836.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_29H_S2-A6_1_52887.d.zip",
+  "size_mb": 1298.18,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_29H_S2-A6_1_52887.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_29H_S2-A6_1_52887.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_139V_S2-F2_1_52845.d.zip",
+  "size_mb": 1870.03,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_139V_S2-F2_1_52845.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_139V_S2-F2_1_52845.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_156H_S2-A4_1_52862.d.zip",
+  "size_mb": 1477.83,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_156H_S2-A4_1_52862.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_156H_S2-A4_1_52862.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_49H_S2-A7_1_52899.d.zip",
+  "size_mb": 1370.92,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_49H_S2-A7_1_52899.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_49H_S2-A7_1_52899.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_141V_S2-B3_1_52851.d.zip",
+  "size_mb": 1253.31,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_141V_S2-B3_1_52851.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_141V_S2-B3_1_52851.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_13H_S2-G2_1_52847.d.zip",
+  "size_mb": 1545.4,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_13H_S2-G2_1_52847.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_13H_S2-G2_1_52847.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_144H_S2-C3_1_52853.d.zip",
+  "size_mb": 1391.41,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_144H_S2-C3_1_52853.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_144H_S2-C3_1_52853.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_26H_S2-E5_1_52880.d.zip",
+  "size_mb": 1048.95,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_26H_S2-E5_1_52880.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_26H_S2-E5_1_52880.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_ProteinGroups.txt",
+  "size_mb": 0.7,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000408",
+   "name": "Search engine output file URI",
+   "value": "SEARCH"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_ProteinGroups.txt",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_ProteinGroups.txt"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_139H_S2-E2_1_52844.d.zip",
+  "size_mb": 1407.81,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_139H_S2-E2_1_52844.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_139H_S2-E2_1_52844.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_129H_S2-E1_1_52832.d.zip",
+  "size_mb": 1742.06,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_129H_S2-E1_1_52832.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_129H_S2-E1_1_52832.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_141H_S2-A3_1_52850.d.zip",
+  "size_mb": 1525.88,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_141H_S2-A3_1_52850.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_141H_S2-A3_1_52850.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_129V_S2-F1_1_52833.d.zip",
+  "size_mb": 1527.01,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_129V_S2-F1_1_52833.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_129V_S2-F1_1_52833.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_164V_S2-D4_1_52866.d.zip",
+  "size_mb": 1596.72,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_164V_S2-D4_1_52866.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_164V_S2-D4_1_52866.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_18V_S2-D5_1_52878.d.zip",
+  "size_mb": 1382.8,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_18V_S2-D5_1_52878.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_18V_S2-D5_1_52878.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_132H_S2-C2_1_52841.d.zip",
+  "size_mb": 1184.79,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_132H_S2-C2_1_52841.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_132H_S2-C2_1_52841.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_78V_S2-B8_1_52912.d.zip",
+  "size_mb": 618.13,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_78V_S2-B8_1_52912.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_78V_S2-B8_1_52912.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_165H_S2-E4_1_52868.d.zip",
+  "size_mb": 1293.51,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_165H_S2-E4_1_52868.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_165H_S2-E4_1_52868.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_12H_S2-G1_1_52835.d.zip",
+  "size_mb": 1291.74,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_12H_S2-G1_1_52835.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_12H_S2-G1_1_52835.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_40V_S2-D6_1_52891.d.zip",
+  "size_mb": 1247.95,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_40V_S2-D6_1_52891.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_40V_S2-D6_1_52891.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_66V_S2-H7_1_52909.d.zip",
+  "size_mb": 2073.37,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_66V_S2-H7_1_52909.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_66V_S2-H7_1_52909.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_178H_S2-A5_1_52874.d.zip",
+  "size_mb": 1579.94,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_178H_S2-A5_1_52874.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_178H_S2-A5_1_52874.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_48H_S2-G6_1_52896.d.zip",
+  "size_mb": 823.35,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_48H_S2-G6_1_52896.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_48H_S2-G6_1_52896.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_61V_S2-D7_1_52903.d.zip",
+  "size_mb": 1389.82,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_61V_S2-D7_1_52903.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_61V_S2-D7_1_52903.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_11V_S2-B1_1_52827.d.zip",
+  "size_mb": 1273.99,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_11V_S2-B1_1_52827.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_11V_S2-B1_1_52827.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_154H_S2-G3_1_52859.d.zip",
+  "size_mb": 1455.19,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_154H_S2-G3_1_52859.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_154H_S2-G3_1_52859.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_49V_S2-B7_1_52900.d.zip",
+  "size_mb": 1432.18,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_49V_S2-B7_1_52900.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_49V_S2-B7_1_52900.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_131V_S2-B2_1_52839.d.zip",
+  "size_mb": 1280.84,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_131V_S2-B2_1_52839.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_131V_S2-B2_1_52839.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_29V_S2-B6_1_52888.d.zip",
+  "size_mb": 1872.42,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_29V_S2-B6_1_52888.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_29V_S2-B6_1_52888.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_170H_S2-G4_1_52871.d.zip",
+  "size_mb": 1112.48,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_170H_S2-G4_1_52871.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_170H_S2-G4_1_52871.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_123H_S2-C1_1_52829.d.zip",
+  "size_mb": 1273.82,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_123H_S2-C1_1_52829.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_123H_S2-C1_1_52829.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_178V_S2-B5_1_52875.d.zip",
+  "size_mb": 1491.71,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_178V_S2-B5_1_52875.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_178V_S2-B5_1_52875.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_48V_S2-H6_1_52897.d.zip",
+  "size_mb": 1505.67,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_48V_S2-H6_1_52897.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_48V_S2-H6_1_52897.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_151H_S2-E3_1_52856.d.zip",
+  "size_mb": 1457.13,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_151H_S2-E3_1_52856.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_151H_S2-E3_1_52856.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_42H_S2-E6_1_52893.d.zip",
+  "size_mb": 1358.31,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_42H_S2-E6_1_52893.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_42H_S2-E6_1_52893.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_144V_S2-D3_1_52854.d.zip",
+  "size_mb": 1794.17,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_144V_S2-D3_1_52854.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_144V_S2-D3_1_52854.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_66H_S2-G7_1_52908.d.zip",
+  "size_mb": 2220.6,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_66H_S2-G7_1_52908.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_66H_S2-G7_1_52908.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_62H_S2-E7_1_52905.d.zip",
+  "size_mb": 2018.06,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_62H_S2-E7_1_52905.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_62H_S2-E7_1_52905.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_26V_S2-F5_1_52881.d.zip",
+  "size_mb": 1429.5,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_26V_S2-F5_1_52881.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_26V_S2-F5_1_52881.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_170V_S2-H4_1_52872.d.zip",
+  "size_mb": 1613.41,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_170V_S2-H4_1_52872.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_170V_S2-H4_1_52872.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_132V_S2-D2_1_52842.d.zip",
+  "size_mb": 1824.49,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_132V_S2-D2_1_52842.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_132V_S2-D2_1_52842.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_27H_S2-G5_1_52883.d.zip",
+  "size_mb": 1651.39,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_27H_S2-G5_1_52883.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_27H_S2-G5_1_52883.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_13V_S2-H2_1_52848.d.zip",
+  "size_mb": 1810.43,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_13V_S2-H2_1_52848.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_13V_S2-H2_1_52848.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_154V_S2-H3_1_52860.d.zip",
+  "size_mb": 1501.16,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_154V_S2-H3_1_52860.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_154V_S2-H3_1_52860.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_62V_S2-F7_1_52906.d.zip",
+  "size_mb": 1885.65,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_62V_S2-F7_1_52906.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_62V_S2-F7_1_52906.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_18H_S2-C5_1_52877.d.zip",
+  "size_mb": 1366.95,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_18H_S2-C5_1_52877.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_18H_S2-C5_1_52877.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_42V_S2-F6_1_52894.d.zip",
+  "size_mb": 1812.56,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_42V_S2-F6_1_52894.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_42V_S2-F6_1_52894.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_156V_S2-B4_1_52863.d.zip",
+  "size_mb": 1311.2,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_156V_S2-B4_1_52863.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_156V_S2-B4_1_52863.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_78H_S2-A8_1_52911.d.zip",
+  "size_mb": 1064.81,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_78H_S2-A8_1_52911.d.zip",
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_78H_S2-A8_1_52911.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_11H_S2-A1_1_52826.d.zip",
+  "size_mb": 1166.88,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_11H_S2-A1_1_52826.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_11H_S2-A1_1_52826.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_61H_S2-C7_1_52902.d.zip",
+  "size_mb": 2210.76,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_61H_S2-C7_1_52902.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_61H_S2-C7_1_52902.d.zip"
+  ]
+ },
+ {
+  "name": "TTP0545_MSQ1858_20231010_Tendon_27V_S2-H5_1_52884.d.zip",
+  "size_mb": 1299.37,
+  "category": {
+   "@type": "CvParam",
+   "cvLabel": "PRIDE",
+   "accession": "PRIDE:0000404",
+   "name": "Associated raw file URI",
+   "value": "RAW"
+  },
+  "urls": [
+   "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_27V_S2-H5_1_52884.d.zip",
+   "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2026/06/PXD071372/TTP0545_MSQ1858_20231010_Tendon_27V_S2-H5_1_52884.d.zip"
+  ]
+ }
+]

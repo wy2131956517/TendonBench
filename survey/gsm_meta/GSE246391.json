@@ -1,0 +1,74 @@
+{
+ "GSM7818903": {
+  "title": "EC_Quad_neg_TGFb1_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818904": {
+  "title": "EC_Quad_neg_TGFb1_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818905": {
+  "title": "EC_Quad_pos_TGFb1_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818906": {
+  "title": "EC_Quad_pos_TGFb1_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818907": {
+  "title": "EC_Quad_pos_TGFb1_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818908": {
+  "title": "Quad_neg_TGFb1_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Vascular monolayer composed of human umbilical endothelial cells (ECs) and circulating Monocytes (cMÉ¸)"
+ },
+ "GSM7818909": {
+  "title": "Quad_neg_TGFb1_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818910": {
+  "title": "Quad_neg_TGFb1_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818911": {
+  "title": "Quad_pos_TGFb1_1",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818912": {
+  "title": "Quad_pos_TGFb1_2",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818913": {
+  "title": "Quad_pos_TGFb1_3",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ },
+ "GSM7818914": {
+  "title": "",
+  "characteristics": [],
+  "source": "Tissue-on-a-Chip platform interfacing a vascular monolayer with a tendon tissue construct.",
+  "description": "Collagen hydrogel model of an injured tendons composed of human primary tenocytes (TCs) and tissue macrophages (tMÉ¸)"
+ }
+}

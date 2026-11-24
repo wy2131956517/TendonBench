@@ -1,0 +1,92 @@
+{
+ "GSM9469373": {
+  "title": "DEV15984 20pcw Achilles tendon (midbody)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 1 (DEV15983-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469374": {
+  "title": "DEV15984 20pcw quadriceps tendon (midbody)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 2 (DEV15984-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469375": {
+  "title": "DEV15985 20pcw Achilles tendon (midbody)",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 3 (DEV15984-QUAD) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469376": {
+  "title": "DEV15985 20pcw quadriceps tendon (midbody)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 4 (DEV15985-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469377": {
+  "title": "DEV16127 17pcw Achilles tendon (whole)",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 5 (DEV15985-QUAD) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469378": {
+  "title": "DEV16127 17pcw quadriceps tendon (whole)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 6 (DEV16127-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469379": {
+  "title": "DEV16134 12pcw Achilles tendon (whole)",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 7 (DEV16127-QUAD) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469380": {
+  "title": "DEV16134 12pcw quadriceps tendon (whole)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 8 (DEV16134-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469381": {
+  "title": "Pooled sample of DEV16135 and DEV16171 12pcw Achilles tendons (whole)",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 9 (DEV16134-QUAD) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469382": {
+  "title": "Pooled sample of DEV16135 and DEV16171 12pcw quadriceps tendons (whole)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 10 (DEV16135DEV16171-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469383": {
+  "title": "DEV16136 12pcw Achilles tendon (whole)",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 11 (DEV16135DEV16171-QUAD) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469384": {
+  "title": "DEV16136 12pcw quadriceps tendon (whole)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 12 (DEV16136-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469385": {
+  "title": "DEV16569 17pcw Achilles tendon (whole)",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 13 (DEV16136-QUAD) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469386": {
+  "title": "DEV16569 17pcw quadriceps tendon (whole)",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 14 (DEV16569-ACH) | 10x Genomics 3' v3.1"
+ },
+ "GSM9469387": {
+  "title": "",
+  "characteristics": [],
+  "source": "quadriceps tendon",
+  "description": "Library name: Sample 15 (DEV16569-QUAD) | 10x Genomics 3' v3.1"
+ }
+}

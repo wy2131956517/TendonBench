@@ -1,0 +1,11 @@
+﻿gse,species,samples,genes,labelled,label_status,scale,tissue,in_scope,contrast
+GSE291860,Mouse,18,54509,18,ok,log2(x+1) from normalised values,tendon,True,hindlimb unloading analogue (lunar) vs normal loading (earth)
+GSE244543,Human,24,61248,24,ok,log2(x+1) from normalised values,tendon,True,tendon-on-a-chip: endothelium / TGFb1 / rapamycin conditions
+GSE246391,Human,4,59428,4,ok,log2(x+1) from normalised values,tendon,True,tendon-on-a-chip II: vascular inflammatory fibrosis
+GSE236746,Human,6,153477,6,ok,log2(x+1) from normalised values,tendon,True,rotator cuff tear in diabetic (DM) vs non-diabetic (N) patients
+GSE173770,Mouse,12,49040,12,ok,log2(x+1) from normalised values,tendon,True,"neonatal vs adult tendon (Treg study), tendon + spleen"
+GSE289694,Human,24,26475,24,ok,log2(x+1) from normalised values,"ligament (ligamentum flavum), NOT tendon",False,hypertrophic (hyp) vs normal (nor) ligamentum flavum
+GSE298211,Human,13,57046,0,partial,log2(x+1) from normalised values,tendon,True,symptomatic vs asymptomatic tendon (labels not in column names)
+GSE293788,Human,13,4021,0,partial,log2(x+1) from normalised values,tendon,True,"tendinopathy AMPK cohort (S/T coded, mapping not in column names)"
+GSE106292,Human,35,20227,32,partial,log2(x+1) from normalised values,tendon,True,"five musculoskeletal tissues (tendon, ligament, cartilage, bone, muscle)"
+GSE273566,Human,43,57169,24,partial,log2(x+1) from normalised values,tendon,True,mechanical loading regimen (static vs MFR25 vs MFR50) in tendon constructs

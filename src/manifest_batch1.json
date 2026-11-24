@@ -1,0 +1,8 @@
+[
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE285nnn/GSE285276/suppl/GSE285276_processed_data_files.tar.gz", "dest": "raw/GSE285276_processed_data_files.tar.gz"},
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213803/suppl/GSE213803_RAW.tar", "dest": "raw/GSE213803_RAW.tar"},
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE209nnn/GSE209948/suppl/GSE209948_RAW.tar", "dest": "raw/GSE209948_RAW.tar"},
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE150nnn/GSE150482/suppl/GSE150482_RAW.tar", "dest": "raw/GSE150482_RAW.tar"},
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286346/suppl/GSE286346_RAW.tar", "dest": "raw/GSE286346_RAW.tar"},
+  {"url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE139nnn/GSE139558/suppl/GSE139558_RAW.tar", "dest": "raw/GSE139558_RAW.tar"}
+]

@@ -1,0 +1,212 @@
+{
+ "GSM2835494": {
+  "title": "Muscle 2",
+  "characteristics": [],
+  "source": "Quadriceps",
+  "description": ""
+ },
+ "GSM2835495": {
+  "title": "Muscle 3",
+  "characteristics": [],
+  "source": "Quadriceps",
+  "description": ""
+ },
+ "GSM2835496": {
+  "title": "Muscle 4",
+  "characteristics": [],
+  "source": "Quadriceps",
+  "description": ""
+ },
+ "GSM2835497": {
+  "title": "Bone 1",
+  "characteristics": [],
+  "source": "Quadriceps",
+  "description": ""
+ },
+ "GSM2871626": {
+  "title": "Bone 2",
+  "characteristics": [],
+  "source": "Femur",
+  "description": ""
+ },
+ "GSM2871627": {
+  "title": "Bone 3",
+  "characteristics": [],
+  "source": "Femur",
+  "description": ""
+ },
+ "GSM2871628": {
+  "title": "Ligament 2",
+  "characteristics": [],
+  "source": "Femur",
+  "description": ""
+ },
+ "GSM2871629": {
+  "title": "Ligament 3",
+  "characteristics": [],
+  "source": "Anterior/Posterior Cruciate Ligament",
+  "description": ""
+ },
+ "GSM2871630": {
+  "title": "Ligament 4",
+  "characteristics": [],
+  "source": "Anterior/Posterior Cruciate Ligament",
+  "description": ""
+ },
+ "GSM2871631": {
+  "title": "Tendon 1",
+  "characteristics": [],
+  "source": "Anterior/Posterior Cruciate Ligament",
+  "description": ""
+ },
+ "GSM2871632": {
+  "title": "Tendon 2",
+  "characteristics": [],
+  "source": "Achilles Tendon",
+  "description": ""
+ },
+ "GSM2871633": {
+  "title": "Tendon 3",
+  "characteristics": [],
+  "source": "Achilles Tendon",
+  "description": ""
+ },
+ "GSM2871634": {
+  "title": "wk 17 cartilage 19",
+  "characteristics": [],
+  "source": "Achilles Tendon",
+  "description": ""
+ },
+ "GSM2871635": {
+  "title": "wk 17 cartilage 11",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871636": {
+  "title": "wk 17 cartilage 23",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871637": {
+  "title": "wk 17 cartilage 15",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871638": {
+  "title": "Embryonic Cartilage 1",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871639": {
+  "title": "Embryonic Cartilage 2",
+  "characteristics": [],
+  "source": "hind limb bud",
+  "description": ""
+ },
+ "GSM2871640": {
+  "title": "Embryonic Cartilage 3",
+  "characteristics": [],
+  "source": "hind limb bud",
+  "description": ""
+ },
+ "GSM2871641": {
+  "title": "Adolescent Cartilage 1",
+  "characteristics": [],
+  "source": "hind limb bud",
+  "description": ""
+ },
+ "GSM2871642": {
+  "title": "Adolescent Cartilage 2",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871643": {
+  "title": "Adolescent Cartilage 3",
+  "characteristics": [],
+  "source": "ankle",
+  "description": ""
+ },
+ "GSM2871644": {
+  "title": "Adult Cartilage 2",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871645": {
+  "title": "Adult Cartilage 3",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871646": {
+  "title": "Adult Cartilage 4",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871647": {
+  "title": "PSC d14 1",
+  "characteristics": [],
+  "source": "Knee",
+  "description": ""
+ },
+ "GSM2871648": {
+  "title": "PSC d14 2",
+  "characteristics": [],
+  "source": "ESC-H9",
+  "description": ""
+ },
+ "GSM2871649": {
+  "title": "PSC d14 3",
+  "characteristics": [],
+  "source": "ESC-H9",
+  "description": ""
+ },
+ "GSM2871650": {
+  "title": "PSC d60 1",
+  "characteristics": [],
+  "source": "ESC-H9",
+  "description": ""
+ },
+ "GSM2871651": {
+  "title": "PSC d60 2",
+  "characteristics": [],
+  "source": "ESC-H9",
+  "description": ""
+ },
+ "GSM2871652": {
+  "title": "PSC d60 3",
+  "characteristics": [],
+  "source": "ESC-H9",
+  "description": ""
+ },
+ "GSM2871653": {
+  "title": "fetal BMPR1B NEG 1",
+  "characteristics": [],
+  "source": "ESC-H9",
+  "description": ""
+ },
+ "GSM3289924": {
+  "title": "fetal BMPR1B NEG 2",
+  "characteristics": [],
+  "source": "fetal BMPR1B NEG",
+  "description": "Fetal_BMPR1B_Neg_cartilage_sample1 | 10_GTTTCG_L001"
+ },
+ "GSM3289925": {
+  "title": "fetal BMPR1B NEG 4",
+  "characteristics": [],
+  "source": "fetal BMPR1B NEG",
+  "description": "Fetal_BMPR1B_Neg_cartilage_sample2 | 14_ATTCCT_L001"
+ },
+ "GSM3289926": {
+  "title": "",
+  "characteristics": [],
+  "source": "fetal BMPR1B NEG",
+  "description": "Fetal_BMPR1B_Neg_cartilage_sample4 | 22_GTTTCG_L002"
+ }
+}

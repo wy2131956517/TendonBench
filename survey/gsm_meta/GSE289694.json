@@ -1,0 +1,344 @@
+{
+ "GSM8796648": {
+  "title": "73T_2",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 1 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796649": {
+  "title": "73T_3",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 2 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796650": {
+  "title": "73T_4",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 3 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796651": {
+  "title": "ST_1",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 4 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796652": {
+  "title": "ST_2",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 5 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796653": {
+  "title": "ST_3",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 6 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796654": {
+  "title": "ST_4",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 7 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796655": {
+  "title": "TLSC_1",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 8 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796656": {
+  "title": "TLSC_2",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 9 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796657": {
+  "title": "TLSC_3",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 10 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796658": {
+  "title": "TLSC_4",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 11 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796659": {
+  "title": "H173T",
+  "characteristics": [],
+  "source": "Achilles tendon",
+  "description": "Library name: Sample 12 | mouse_untreated_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796660": {
+  "title": "H1ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 13 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796661": {
+  "title": "H1TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 14 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796662": {
+  "title": "H273T",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 15 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796663": {
+  "title": "H2ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 16 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796664": {
+  "title": "H2TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 17 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796665": {
+  "title": "H373T",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 18 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796666": {
+  "title": "H3ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 19 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796667": {
+  "title": "H3TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 20 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796668": {
+  "title": "S173T",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 21 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796669": {
+  "title": "S1ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 22 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796670": {
+  "title": "S1TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 23 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796671": {
+  "title": "S273T",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 24 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796672": {
+  "title": "S2ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 25 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796673": {
+  "title": "S2TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 26 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796674": {
+  "title": "S373T",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 27 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796675": {
+  "title": "S3ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 28 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796676": {
+  "title": "S3TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 29 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796677": {
+  "title": "S473T",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 30 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796678": {
+  "title": "S4ST",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 31 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796679": {
+  "title": "S4TLSC",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 32 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796680": {
+  "title": "hyp_117_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 33 | mouse_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796681": {
+  "title": "hyp_117_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 34 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796682": {
+  "title": "hyp_118_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 35 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796683": {
+  "title": "hyp_118_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 36 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796684": {
+  "title": "hyp_119_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 37 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796685": {
+  "title": "hyp_119_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 38 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796686": {
+  "title": "hyp_122_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 39 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796687": {
+  "title": "hyp_122_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 40 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796688": {
+  "title": "hyp_124_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 41 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796689": {
+  "title": "hyp_124_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 42 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796690": {
+  "title": "hyp_126_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 43 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796691": {
+  "title": "hyp_126_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 44 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796692": {
+  "title": "hyp_127_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 45 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796693": {
+  "title": "hyp_127_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 46 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796694": {
+  "title": "nor_120_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 47 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796695": {
+  "title": "nor_120_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 48 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796696": {
+  "title": "nor_121_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 49 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796697": {
+  "title": "nor_121_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 50 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796698": {
+  "title": "nor_123_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 51 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796699": {
+  "title": "nor_123_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 52 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796700": {
+  "title": "nor_125_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 53 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796701": {
+  "title": "nor_125_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 54 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796702": {
+  "title": "nor_128_73",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 55 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796703": {
+  "title": "nor_128_DP",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 56 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ },
+ "GSM8796704": {
+  "title": "",
+  "characteristics": [],
+  "source": "Ligamentum flavum",
+  "description": "Library name: Sample 57 | human_hypertrophic_LF_salmon.merged.gene_counts.tsv"
+ }
+}

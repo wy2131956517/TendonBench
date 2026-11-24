@@ -1,0 +1,416 @@
+{
+ "foetal": [
+  {
+   "mb": 16466.61,
+   "format": "fastq",
+   "name": "DEV16135DEV16171-12w-Quad-Whole-date202301_S8_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 13061.69,
+   "format": "fastq",
+   "name": "DEV15985-QUAD-MB-H-date20220808_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 12196.35,
+   "format": "fastq",
+   "name": "DEV15984-QUAD-MB-H-date20220808_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 11848.03,
+   "format": "fastq",
+   "name": "DEV16135DEV16171-12w-Ach-Whole-date202301_S9_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 11563.21,
+   "format": "fastq",
+   "name": "DEV16127-17w-Quad-WholeHalf-date202301_S3_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 11466.08,
+   "format": "fastq",
+   "name": "DEV16569-17w-Quad-WholeHalf-date202301_S4_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 10777.22,
+   "format": "fastq",
+   "name": "DEV16136-12w-Quad-Whole-date202301_S6_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 10213.96,
+   "format": "fastq",
+   "name": "DEV16127_17w_Ach_WholeHalf_date202301_S1_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 9321.43,
+   "format": "fastq",
+   "name": "DEV16134-12w-Quad-Whole-date202301_S1_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 8353.17,
+   "format": "fastq",
+   "name": "DEV16569-17w-Ach-WholeHalf-date202301_S5_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 7061.51,
+   "format": "fastq",
+   "name": "DEV16135DEV16171-12w-Quad-Whole-date202301_S8_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 6847.6,
+   "format": "fastq",
+   "name": "DEV16135DEV16171-12w-Ach-Whole-date202301_S9_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5649.7,
+   "format": "fastq",
+   "name": "DEV15985-ACH-MB-H-date20211213_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5631.12,
+   "format": "fastq",
+   "name": "DEV15985-QUAD-MB-H-date20220808_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5567.19,
+   "format": "fastq",
+   "name": "DEV16136-12w-Quad-Whole-date202301_S6_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5385.0,
+   "format": "fastq",
+   "name": "DEV15983-ACH-MB-H-date20220325_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5300.45,
+   "format": "fastq",
+   "name": "DEV15984-QUAD-MB-H-date20220808_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5141.26,
+   "format": "fastq",
+   "name": "DEV16134-12w-Ach-Whole-date202301_S2_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5047.46,
+   "format": "fastq",
+   "name": "DEV16127-17w-Quad-WholeHalf-date202301_S3_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4771.2,
+   "format": "fastq",
+   "name": "DEV16569-17w-Quad-WholeHalf-date202301_S4_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4628.67,
+   "format": "fastq",
+   "name": "DEV16127_17w_Ach_WholeHalf_date202301_S1_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4253.85,
+   "format": "fastq",
+   "name": "DEV16569-17w-Ach-WholeHalf-date202301_S5_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4245.99,
+   "format": "fastq",
+   "name": "DEV16134-12w-Quad-Whole-date202301_S1_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 3441.6,
+   "format": "fastq",
+   "name": "DEV15984-ACH-MB-H-date20220325_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 3035.97,
+   "format": "fastq",
+   "name": "DEV16134-12w-Ach-Whole-date202301_S2_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 2484.5,
+   "format": "fastq",
+   "name": "DEV15985-ACH-MB-H-date20211213_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 2209.1,
+   "format": "fastq",
+   "name": "DEV15983-ACH-MB-H-date20220325_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 1494.96,
+   "format": "fastq",
+   "name": "DEV15984-ACH-MB-H-date20220325_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 808.65,
+   "format": "fastq",
+   "name": "DEV16136-12w-Ach-Whole-date202301_S7_L001_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 538.6,
+   "format": "fastq",
+   "name": "DEV16136-12w-Ach-Whole-date202301_S7_L001_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  }
+ ],
+ "hamstring": [
+  {
+   "mb": 18710.82,
+   "format": "fastq",
+   "name": "Ham_D_H_date202105.fastq.1.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 17583.0,
+   "format": "fastq",
+   "name": "Ham_B_H_date202105.fastq.1.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 17446.23,
+   "format": "fastq",
+   "name": "Ham_A_H_date202105.fastq.1.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 14282.94,
+   "format": "fastq",
+   "name": "Ham_D_H_date202105.fastq.2.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 13879.81,
+   "format": "fastq",
+   "name": "Ham_A_H_date202105.fastq.2.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 13520.95,
+   "format": "fastq",
+   "name": "Ham_B_H_date202105.fastq.2.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 9741.79,
+   "format": "fastq",
+   "name": "Ham_C_H_date202105.fastq.1.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 6683.02,
+   "format": "fastq",
+   "name": "Ham_C_H_date202105.fastq.2.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 2128.52,
+   "format": "fastq",
+   "name": "Ham1_S3_L004_R2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 2126.62,
+   "format": "fastq",
+   "name": "Ham1_S3_L003_R2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 2083.96,
+   "format": "fastq",
+   "name": "Ham1_S3_L001_R2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 2083.67,
+   "format": "fastq",
+   "name": "Ham1_S3_L002_R2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 897.75,
+   "format": "fastq",
+   "name": "Ham1_S3_L004_R1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 892.17,
+   "format": "fastq",
+   "name": "Ham1_S3_L003_R1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 880.22,
+   "format": "fastq",
+   "name": "Ham1_S3_L002_R1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 879.19,
+   "format": "fastq",
+   "name": "Ham1_S3_L001_R1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 318.12,
+   "format": "fastq",
+   "name": "Ham1_S3_L004_I2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 317.05,
+   "format": "fastq",
+   "name": "Ham1_S3_L003_I2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 310.89,
+   "format": "fastq",
+   "name": "Ham1_S3_L001_I2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 310.33,
+   "format": "fastq",
+   "name": "Ham1_S3_L002_I2_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 294.56,
+   "format": "fastq",
+   "name": "Ham1_S3_L004_I1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 293.04,
+   "format": "fastq",
+   "name": "Ham1_S3_L003_I1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 288.63,
+   "format": "fastq",
+   "name": "Ham1_S3_L002_I1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  },
+  {
+   "mb": 286.19,
+   "format": "fastq",
+   "name": "Ham1_S3_L001_I1_001.fastq.gz",
+   "library": "Visium 10x GE"
+  }
+ ],
+ "quadriceps": [
+  {
+   "mb": 8343.25,
+   "format": "fastq",
+   "name": "MSK1266-Quad-MB-H-date11102021_S11_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 7020.55,
+   "format": "fastq",
+   "name": "MSK1248-Quad-MB-H-date11102021_S9_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5857.75,
+   "format": "fastq",
+   "name": "MSK779-QUAD-MB-tear-date20211213_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 5171.55,
+   "format": "fastq",
+   "name": "MSK1266-Quad-MB-H-date11102021_S11_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4670.72,
+   "format": "fastq",
+   "name": "MSK0778-Quad-MB-tear-date11102021_S17_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4458.91,
+   "format": "fastq",
+   "name": "MSK1248-Quad-MB-H-date11102021_S9_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 4384.29,
+   "format": "fastq",
+   "name": "MSK779-QUAD-MB-tear-date20211213_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 3085.8,
+   "format": "fastq",
+   "name": "MSK0792-Quad-MB-H-date11102021_S8_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 2753.6,
+   "format": "fastq",
+   "name": "MSK0793-Quad-MB-tear-date11102021_S19_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 2545.96,
+   "format": "fastq",
+   "name": "MSK0779-Quad-MB-tear-date11102021_S18_R2_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 2186.95,
+   "format": "fastq",
+   "name": "MSK0778-Quad-MB-tear-date11102021_S17_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 1832.91,
+   "format": "fastq",
+   "name": "MSK0793-Quad-MB-tear-date11102021_S19_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 1832.76,
+   "format": "fastq",
+   "name": "MSK0779-Quad-MB-tear-date11102021_S18_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  },
+  {
+   "mb": 1515.2,
+   "format": "fastq",
+   "name": "MSK0792-Quad-MB-H-date11102021_S8_R1_001.fastq.gz",
+   "library": "10x 3' v3"
+  }
+ ]
+}

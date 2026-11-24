@@ -1,0 +1,44 @@
+{
+ "GSM8699849": {
+  "title": "007i PS",
+  "characteristics": [],
+  "source": "CS0007iCTR-n5",
+  "description": "Library name: A | A"
+ },
+ "GSM8699850": {
+  "title": "007i SM",
+  "characteristics": [],
+  "source": "CS0007iCTR-n5",
+  "description": "Library name: B | B"
+ },
+ "GSM8699851": {
+  "title": "007i SCL",
+  "characteristics": [],
+  "source": "CS0007iCTR-n5",
+  "description": "Library name: C | C"
+ },
+ "GSM8699852": {
+  "title": "007i SYN",
+  "characteristics": [],
+  "source": "CS0007iCTR-n5",
+  "description": "Library name: D | D"
+ },
+ "GSM8699853": {
+  "title": "83i SYN + WNTi",
+  "characteristics": [],
+  "source": "CS0007iCTR-n5",
+  "description": "Library name: E | E"
+ },
+ "GSM8699854": {
+  "title": "007i SYN + WNTi",
+  "characteristics": [],
+  "source": "CS83iCTR-22n1",
+  "description": "Library name: 83i | 83i"
+ },
+ "GSM8699855": {
+  "title": "",
+  "characteristics": [],
+  "source": "CS0007iCTR-n5",
+  "description": "Library name: 007i | 007i"
+ }
+}
