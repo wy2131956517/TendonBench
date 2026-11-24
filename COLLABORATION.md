@@ -5,6 +5,18 @@
 
 ---
 
+## 0. 仓库地址与当前同步状态（2026-11-24 23:26）
+
+- **远端**：https://github.com/wy2131956517/TendonBench （**私有**，main 分支）
+- 本地 `origin` 已配置；当前 `HEAD = origin/main = 479d597`
+- 已推送 2 个提交：`8cc3fce`（v0.3 冻结）、`479d597`（协作/数据说明）
+- **你和我（AI）怎么协作**：你在这个项目目录继续对话即可。我改文件 → `git add/commit` → `git push`；
+  你随时 `git pull` 就能看到改动。涉及推翻既有结论/删数据的操作，我会先问你。
+- **你和真人协作者怎么协作**：见 §6；在 GitHub Settings → Collaborators 把对方加进来，
+  对方 clone 后开分支、提 PR，你 review 后 merge。
+
+---
+
 ## 1. 仓库里有什么、没有什么
 
 | 内容 | 是否进 git | 说明 |
@@ -29,7 +41,8 @@ Git **不是**"你传一份、别人下载一份、各改各的再也回不来"�
 | 合并到主干 | 提 PR → 评审 → merge 到 `main` | 所有人 `git pull` 后拿到同一版本 |
 
 - **不能"同时改同一行"**：两人同时改同一文件同一处会产生 conflict，需要人工选留；这是所有代码协作的常态，不是 GitHub 的缺陷。
-- **`main` 保护分支**：别人不能直接覆盖主干，必须开分支 + PR；这是防误删、防冲突，不是"不能改"。
+- **`main` 目前未开 GitHub 分支保护**：因为 AI 助手需要直接 commit/push 同步；真人协作者按 §6 走分支 + PR。
+  如果以后只让真人改、禁止直推，可在 GitHub Settings → Branches 里加保护规则。
 - **如果你要的是"看到对方光标在动"那种实时共编**：代码用 VS Code Live Share / JetBrains 协作；文档用腾讯文档、石墨文档；表格用腾讯文档在线表格。但 4GB 的 raw 矩阵/parquet 本身不适合实时共编，**数据靠"共享一份 + 脚本复现"，代码/文档靠 Git + PR**——两者组合才是正解。
 
 ## 3. 新手三步上手
@@ -96,8 +109,38 @@ python src/label_predictability.py # 信号门槛（19/19 通过）
 4. **不跑 LLM 评分**（用户硬约束，除非用户解禁）。
 5. 提交信息用英文或中文均可，说明"改了什么、为什么"。
 
-## 6. 分支与评审
+## 6. 两个人怎么一起做（标准流程）
 
-- `main` 保护分支，直接 push 需评审。
-- 功能分支命名：`feat/<任务名>`、`fix/<问题>`。
-- 提 PR 时附上 `label_predictability.py` 和 `validate_benchmark.py` 的输出。
+**一次性设置（你做）**：GitHub 仓库页 → Settings → Collaborators → Add people → 输入对方 GitHub 用户名。
+对方接受邀请后即可 push 分支（私有仓库不需要 fork）。
+
+**对方（协作者）每次开工**：
+
+```bash
+git clone https://github.com/wy2131956517/TendonBench.git
+cd TendonBench
+git checkout main && git pull
+git checkout -b feat/tb-0022        # 一个任务/一个改动 = 一个分支
+# 改代码或文档……
+python src/validate_benchmark.py    # 必须通过
+python src/label_predictability.py  # 新任务必须过信号门槛
+git add <改过的文件>
+git commit -m "feat: add TB-0022 ..."
+git push -u origin feat/tb-0022
+# 去 GitHub 网页开 Pull Request → 你 review → merge
+```
+
+**你（仓库主人）收活**：
+
+```bash
+git checkout main && git pull        # 拿到别人 merge 的改动
+# review PR 时重点看：是否动 promptfmt/build_v3、是否过信号门槛、是否跑分（禁止）
+```
+
+**约定**：
+
+- **真人协作者**不直接 push `main`，所有改动走 PR；功能分支命名 `feat/<任务名>`、`fix/<问题>`。
+  **我（AI）**经你授权后可直接 commit/push 到 `main`（目前未开分支保护）。
+- 提 PR 时附上 `validate_benchmark.py`（0 hard / 0 soft）和 `label_predictability.py` 输出。
+- 数据文件（raw）不进 git，走网盘；代码/文档/processed 走 Git。
+- 我（AI）在本地直接改并通过 `git push` 同步；你看到新提交后 `git pull` 即可。

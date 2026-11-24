@@ -510,13 +510,14 @@
     "git": "initialized (main branch), first commit 8cc3fce (205 files, .git 58MB)",
     ".gitignore": "raw/ (4.2GB), .workbuddy/ excluded; processed/ (50MB) kept for out-of-box repro",
     "collab_doc": "COLLABORATION.md",
-    "platform": "GitHub (user chose free+private), gh CLI not installed",
+    "platform": "GitHub private: https://github.com/wy2131956517/TendonBench (wy2131956517, main)",
+    "pushed_2026_11_24_2326": "HEAD 479d597, origin/main synced; gh CLI 2.105.0 installed via winget, device-code auth completed",
     "user_question_2026_11_24_2317": "担心 Git 不能同步修改（以为别人只能下载后各改各的）；觉得原始数据少",
     "clarification": "Git 是双向增量同步（clone/push/pull/PR/merge），只是不能两人同时改同一行；实时共编需用 Live Share / 腾讯文档等，raw 矩阵不适合实时共编。raw 实测 4.19GB/132 文件，本地完整；GitHub 看不到是因为 .gitignore:3 的 raw/ 规则，processed/ 44 文件/50MB 已进 git",
     "next_actions": [
-      "user creates private repo on github.com/new or installs gh CLI",
-      "git remote add origin <url> && git push -u origin main",
-      "share raw/ (4.19GB) via cloud drive (recommended) or download scripts; do NOT git add -f raw/"
+      "add human collaborators in GitHub Settings -> Collaborators (if working with another person)",
+      "share raw/ (4.19GB) via cloud drive (recommended) or download scripts; do NOT git add -f raw/",
+      "AI edits locally then git push; user runs git pull to sync; all human changes go through branch + PR"
     ]
   }
 }
