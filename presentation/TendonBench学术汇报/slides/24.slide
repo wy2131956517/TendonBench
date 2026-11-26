@@ -1,0 +1,27 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>未完成事项与展望</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>04 · Outlook</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '100px', left: '60px', width: '1160px', flexDirection: 'column', gap: 14 }}>
+      {[
+        { p: '01', t: '补蛋白组域', d: '下载 PXD029202 的 LFQ intensity 补充表 → 出「跟腱断裂愈合侧 vs 对侧」任务。raw intensity 复现仅 0.44，论文 390 蛋白差异来自 LFQ。', hi: true },
+        { p: '02', t: '重下 PXD018212', d: '人跟腱 IFM vs fascicle，13 个 mztab 均为空文件，需重新获取。', hi: false },
+        { p: '03', t: 'PXD071372 时间轴', d: '症状持续时间（1/2/3 月）有 12 蛋白变化，需 SDRF 文件才能出题。', hi: false },
+        { p: '04', t: '全基因题面变体', d: '当前 53 基因面板比论文短 4.2 倍；做全转录组版本需大量 token 预算与用户确认。', hi: false },
+        { p: '05', t: '评测脚本', d: '解禁后实现：19 任务宏平均，TB-0016 单列 Jaccard；需用户提供 API key。', hi: false },
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 18, alignItems: 'center', padding: '14px 20px', background: it.hi ? '#F7F9FC' : '#FFFFFF', border: it.hi ? '1px solid #1E4FA8' : '1px solid #E5E7EB' }}>
+          <Text style={{ fontSize: 24, color: it.hi ? '#D9534F' : '#8B97A8', fontWeight: 'bold', fontFamily: 'Georgia', width: 40 }}>{it.p}</Text>
+          <Text style={{ fontSize: 21, color: '#1A2230', fontWeight: 'bold', width: 210 }}>{it.t}</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5, flex: 1 }}>{it.d}</Text>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>24 / 26</Text></Box>
+  </Box>
+</Slide>

@@ -1,0 +1,55 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>六种格式覆盖</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Format Coverage</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '100px', left: '60px', width: '740px', height: '470px' }}>
+      <Chart
+        style={{ height: '100%' }}
+        chartType='barChart'
+        barDirection='bar'
+        showLegend={false}
+        showDataLabels={true}
+        dataLabelColor='#1A2230'
+        axisColor='#64748B'
+        colors={['#1E4FA8']}
+        background='#FFFFFF'
+        data={[
+          ['格式', '题数'],
+          ['multiclass', 2413],
+          ['pairwise', 1438],
+          ['binary', 1408],
+          ['regression', 900],
+          ['ternary', 438],
+          ['generation', 10],
+        ]}
+      />
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '100px', right: '60px', width: '390px', height: '470px', flexDirection: 'column', gap: 16 }}>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>与官方逐一对齐</Text>
+      <Box style={{ height: '1px', background: '#E5E7EB' }} />
+      {[
+        { t: 'multiclass', d: '2,413 题 · 36.5%' },
+        { t: 'pairwise', d: '1,438 题 · 21.8%' },
+        { t: 'binary', d: '1,408 题 · 21.3%' },
+        { t: 'regression', d: '900 题 · 13.6% · MAE' },
+        { t: 'ternary', d: '438 题 · 6.6%' },
+        { t: 'generation', d: '10 题 · 0.2% · Jaccard' },
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', justifyContent: 'space-between', paddingBottom: 10, borderBottom: '1px solid #F0F2F5' }}>
+          <Text style={{ fontSize: 18, color: '#1E4FA8', fontFamily: 'Arial', fontWeight: 'bold' }}>{it.t}</Text>
+          <Text style={{ fontSize: 17, color: '#4A5568' }}>{it.d}</Text>
+        </Box>
+      ))}
+      <Box style={{ marginTop: 'auto', padding: '14px 16px', background: '#E8EFF8' }}>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5 }}>除 regression 用 MAE、generation 用 Jaccard，其余均以 accuracy 计分。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>16 / 26</Text></Box>
+  </Box>
+</Slide>

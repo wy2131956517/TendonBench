@@ -1,0 +1,35 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>数据源全景</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>02 · Sources</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '96px', left: '60px', width: '1160px', height: '470px' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 16, textAlign: 'left', color: '#1A2230' }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '任务组', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '核心数据源', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '标签轴', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['肌腱状态', 'GSE26051 · CELLxGENE snRNA', '病变 / 四态 / 同供体配对'],
+          ['肩袖撕裂', 'GSE180836（31 例 27–72 岁）', '退变 vs 创伤 · 年龄'],
+          ['肌腱病', 'GSE293788 · GSE190085', '健康 vs 肌腱病 · 支架'],
+          ['发育 / 负荷 / 组织', 'GSE291185 · GSE273566 · GSE106292', '发育阶段 · 负荷方案 · 组织身份'],
+          ['空间转录组', 'Zenodo Visium（6,273 spot）', '解剖分区 · 止点 · 腱 vs 腱周'],
+          ['肌腱芯片 / 症状', 'GSE244543 · GSE298211', '处理方案 · 共培养 · 症状状态'],
+        ]}
+      />
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>组织原则：</span>一个数据源 → 一组任务 → 同一标签走多种格式。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>09 / 26</Text></Box>
+  </Box>
+</Slide>

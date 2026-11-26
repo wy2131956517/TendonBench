@@ -1,0 +1,15 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '720px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '320px', left: '540px', width: '200px', height: '4px', background: '#FFFFFF' }} />
+    <Box style={{ position: 'absolute', top: '250px', left: '0px', width: '1280px', alignItems: 'center' }}>
+      <Text style={{ fontSize: 76, fontWeight: 'bold', color: '#FFFFFF' }}>谢谢 · 请指正</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: '360px', left: '0px', width: '1280px', alignItems: 'center' }}>
+      <Text style={{ fontSize: 26, color: '#D6E4F7' }}>6,607 道题已就绪，等待评测解禁</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '60px', left: '0px', width: '1280px', alignItems: 'center' }}>
+      <Text style={{ fontSize: 16, color: '#A9C4E8', fontFamily: 'Arial', letterSpacing: 2 }}>TENDONBENCH  ·  V0.3  ·  2026-11-26</Text>
+    </Box>
+  </Box>
+</Slide>

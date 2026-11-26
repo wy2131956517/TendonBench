@@ -1,0 +1,51 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>与论文的量化对标</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>04 · Comparison</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '120px', left: '60px', width: '1160px', flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Box style={{ width: '350px', flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 80, fontWeight: 'bold', color: '#8B97A8', fontFamily: 'Georgia', lineHeight: 1 }}>25,457</Text>
+        <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 10 }}>官方题量</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '140px', background: '#E5E7EB' }} />
+      <Box style={{ width: '350px', flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 80, fontWeight: 'bold', color: '#8B97A8', fontFamily: 'Georgia', lineHeight: 1 }}>19,972</Text>
+        <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 10 }}>NHANES 临床题（78%）</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '140px', background: '#E5E7EB' }} />
+      <Box style={{ width: '350px', flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 80, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>5,485</Text>
+        <Text style={{ fontSize: 22, color: '#1A2230', fontWeight: 'bold', marginTop: 10 }}>非临床题</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '320px', left: '60px', width: '1160px', padding: '28px 34px', background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 19, color: '#C9D9F0' }}>TendonBench 相对论文非临床部分</Text>
+        <Text style={{ fontSize: 30, color: '#FFFFFF', fontWeight: 'bold' }}>6,607 / 5,485</Text>
+      </Box>
+      <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#FFFFFF', fontFamily: 'Georgia' }}>120%</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '470px', left: '60px', width: '1160px', flexDirection: 'row', gap: 20 }}>
+      <Box style={{ flex: 1, padding: '16px 20px', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>格式</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568' }}>6 种全覆盖，与官方一致</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: '16px 20px', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>增量</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568' }}>新增空间转录组维度</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: '16px 20px', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>差距来源</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568' }}>领域数据可得性，不是方法</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>22 / 26</Text></Box>
+  </Box>
+</Slide>

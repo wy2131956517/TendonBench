@@ -1,0 +1,50 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>成果总览</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Results</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '120px', left: '60px', width: '1160px', flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Box style={{ width: '360px', flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>6,607</Text>
+        <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 12 }}>道题目</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '160px', background: '#E5E7EB' }} />
+      <Box style={{ width: '360px', flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>20</Text>
+        <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 12 }}>个任务</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '160px', background: '#E5E7EB' }} />
+      <Box style={{ width: '360px', flexDirection: 'column', alignItems: 'center' }}>
+        <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>12</Text>
+        <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 12 }}>个任务组</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '340px', left: '60px', width: '1160px', padding: '22px 30px', background: '#F7F9FC', border: '1px solid #D6DCE5', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 20, color: '#1A2230' }}>6 格式全覆盖 · 14 数据源</Text>
+      <Text style={{ fontSize: 20, color: '#1A2230' }}>19/19 信号门槛通过</Text>
+      <Text style={{ fontSize: 20, color: '#1A2230' }}>结构校验 0 hard / 0 soft</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '450px', left: '60px', width: '1160px', flexDirection: 'row', gap: 22 }}>
+      <Box style={{ flex: 1, padding: '20px 24px', background: '#FFFFFF', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 18, color: '#8B97A8' }}>题面 token 总量</Text>
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia' }}>4,845,319</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568' }}>平均 733 / 题（cl100k_base）</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: '20px 24px', background: '#FFFFFF', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 18, color: '#8B97A8' }}>确定性</Text>
+        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Arial' }}>b008650d…</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568' }}>两次构建 SHA256 一致</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#D9534F' }}>尚未：</span>从未运行任何 LLM 评分（用户硬约束）——题目就绪，等待评测解禁。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>13 / 26</Text></Box>
+  </Box>
+</Slide>

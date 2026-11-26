@@ -1,0 +1,42 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>任务体系全景（一）</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Task Map</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '96px', left: '60px', width: '1160px', height: '500px' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 16, textAlign: 'left', color: '#1A2230' }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: 'ID', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '任务', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '任务组', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '格式', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '题数', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['TB-0001', '病变状态', '肌腱状态', 'binary', '42'],
+          ['TB-0002', '同供体状态配对', '肌腱状态', 'pairwise', '23'],
+          ['TB-0003', '肩袖撕裂', '肩袖', 'binary', '31'],
+          ['TB-0004', '肌腱病', '肌腱病', 'binary', '20'],
+          ['TB-0005', '症状状态', '症状', 'binary', '13'],
+          ['TB-0006', '年龄差回归', '年龄', 'regression', { text: '900', textStyle: { bold: true, color: '#1E4FA8' } }],
+          ['TB-0007', '年龄三分类', '年龄', 'ternary', '438'],
+          ['TB-0008', '发育阶段', '发育', 'binary', '24'],
+          ['TB-0009', '负荷方案', '负荷', 'multiclass', '18'],
+          ['TB-0010', '支架对齐', '支架', 'binary', '48'],
+          ['TB-0011', '支架孔径', '支架', 'binary', '48'],
+        ]}
+      />
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>看点：</span>年龄标签同时产出 regression / ternary / pairwise 三种格式——同一事实，多种考法。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>14 / 26</Text></Box>
+  </Box>
+</Slide>

@@ -1,0 +1,44 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>编译链六步</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>02 · Pipeline</Text></Box>
+
+    {/* 六步流程：SVG 连线 + 六个节点 */}
+    <Box style={{ position: 'absolute', top: '130px', left: '60px', width: '1160px', height: '330px' }}>
+      <svg width={1160} height={330} viewBox='0 0 1160 330'>
+        <line x1='40' y1='95' x2='1120' y2='95' stroke='#3D7BD9' strokeWidth='2' />
+        {[
+          { x: 40, n: '1', t: '定标签', d: '找客观事实' },
+          { x: 225, n: '2', t: '同表示', d: '53 基因 z-score' },
+          { x: 410, n: '3', t: '定单元', d: '样本 / 配对' },
+          { x: 595, n: '4', t: '多格式', d: '一标签多题型' },
+          { x: 780, n: '5', t: '渲染', d: '问题→Options→特征' },
+          { x: 965, n: '6', t: '校验', d: '查表+强制检查' },
+        ].map((s, i) => (
+          <g key={i}>
+            <circle cx={s.x + 28} cy='95' r='28' fill='#1E4FA8' />
+            <text x={s.x + 28} y='104' fill='#FFFFFF' fontSize='26' fontWeight='bold' textAnchor='middle' fontFamily='Arial'>{s.n}</text>
+            <text x={s.x + 28} y='158' fill='#1A2230' fontSize='18' fontWeight='bold' textAnchor='middle'>{s.t}</text>
+            <text x={s.x + 28} y='186' fill='#4A5568' fontSize='14' textAnchor='middle'>{s.d}</text>
+          </g>
+        ))}
+      </svg>
+    </Box>
+
+    {/* 阶段输出条 */}
+    <Box style={{ position: 'absolute', top: '480px', left: '60px', width: '1160px', padding: '20px 26px', background: '#E8EFF8', borderLeft: '4px solid #1E4FA8', flexDirection: 'row', alignItems: 'center', gap: 26 }}>
+      <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>阶段输出</Text>
+      <Text style={{ fontSize: 20, color: '#1A2230', fontFamily: 'Arial' }}>output/tendonbench_v3.parquet</Text>
+      <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>6,607 行</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568' }}>· 确定性构建，两次 SHA256 一致</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', border: '1px dashed #D6DCE5' }}>
+      <Text style={{ fontSize: 17, color: '#4A5568' }}>核心思想：先定标签、后定题目；压缩到同一表示，让芯片 / bulk / snRNA / Visium 共用一套题面模板。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>10 / 26</Text></Box>
+  </Box>
+</Slide>

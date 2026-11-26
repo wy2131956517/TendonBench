@@ -1,0 +1,65 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>信号门槛：结果</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Signal Gate</Text></Box>
+
+    {/* KPI */}
+    <Box style={{ position: 'absolute', top: '100px', left: '60px', width: '1160px', flexDirection: 'row', alignItems: 'center', gap: 40 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 16 }}>
+        <Text style={{ fontSize: 92, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>19/19</Text>
+        <Text style={{ fontSize: 24, color: '#1A2230', fontWeight: 'bold', paddingBottom: 12 }}>任务通过</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '70px', background: '#E5E7EB' }} />
+      <Box style={{ flexDirection: 'row', gap: 30, alignItems: 'center' }}>
+        <Box style={{ flexDirection: 'column', gap: 4 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia' }}>11</Text><Text style={{ fontSize: 16, color: '#8B97A8' }}>strong</Text></Box>
+        <Box style={{ flexDirection: 'column', gap: 4 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#3D7BD9', fontFamily: 'Georgia' }}>7</Text><Text style={{ fontSize: 16, color: '#8B97A8' }}>moderate</Text></Box>
+        <Box style={{ flexDirection: 'column', gap: 4 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#D9534F', fontFamily: 'Georgia' }}>1</Text><Text style={{ fontSize: 16, color: '#8B97A8' }}>regression</Text></Box>
+        <Text style={{ fontSize: 16, color: '#8B97A8' }}>generation 不适用</Text>
+      </Box>
+    </Box>
+
+    {/* 代表性分数表 */}
+    <Box style={{ position: 'absolute', top: '230px', left: '60px', width: '660px', height: '340px' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'left', color: '#1A2230' }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '代表性任务', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: 'CV 平衡准确率', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '多数类基线', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['TB-0015 腱 vs 腱周', '0.998', '0.501'],
+          ['TB-0014 止点识别', '0.993', '0.500'],
+          ['TB-0013 空间分区', '0.954', '0.258'],
+          ['TB-0017 年龄配对', '0.886', '0.500'],
+          ['TB-0021 四态 snRNA', '0.725', '0.435'],
+          ['TB-0001 病变状态', '0.633', '0.548'],
+        ]}
+      />
+    </Box>
+
+    {/* 回归对照 */}
+    <Box style={{ position: 'absolute', top: '230px', right: '60px', width: '420px', height: '340px', background: '#F7F9FC', border: '1px solid #D6DCE5', padding: '26px 24px', flexDirection: 'column', gap: 16 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230' }}>回归任务 TB-0006</Text>
+      <Box style={{ height: '1px', background: '#E5E7EB' }} />
+      <Box style={{ flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 16, color: '#8B97A8' }}>模型 MAE（年）</Text>
+        <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia' }}>6.92</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 16, color: '#8B97A8' }}>常数预测基线 MAE</Text>
+        <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#8B97A8', fontFamily: 'Georgia' }}>13.98</Text>
+      </Box>
+      <Box style={{ marginTop: 'auto', padding: '12px 14px', background: '#E8EFF8' }}>
+        <Text style={{ fontSize: 17, color: '#1E4FA8', fontWeight: 'bold' }}>误差减半 → 标签确实可学</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>18 / 26</Text></Box>
+  </Box>
+</Slide>

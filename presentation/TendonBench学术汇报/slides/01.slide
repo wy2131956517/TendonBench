@@ -1,0 +1,23 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    {/* 顶部宝蓝块 */}
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '300px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '300px', left: 0, width: '1280px', height: '6px', background: '#D9534F' }} />
+    {/* 主标区 */}
+    <Box style={{ position: 'relative', paddingLeft: '80px', paddingTop: '86px', width: '1120px' }}>
+      <Text style={{ fontSize: 20, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 3, marginBottom: 22 }}>TENDONBENCH  ·  ACADEMIC PRESENTATION</Text>
+      <Text style={{ fontSize: 62, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.15 }}>TendonBench：肌腱领域的可验证 LLM 基准</Text>
+      <Text style={{ fontSize: 26, color: '#D6E4F7', fontFamily: 'Arial', marginTop: 20 }}>A Verifiable LLM Benchmark for Tendon Biology</Text>
+    </Box>
+    {/* 说明层 */}
+    <Box style={{ position: 'relative', paddingLeft: '80px', marginTop: '150px' }}>
+      <Text style={{ fontSize: 24, color: '#1A2230', fontWeight: '600' }}>对标 LongevityBench（Cell 2026）的领域基准构建</Text>
+      <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 14 }}>公开肌腱数据 → 有可验证金标准的自然语言题 → 6 格式 · 20 任务 · 6,607 题</Text>
+    </Box>
+    {/* 信息层 */}
+    <Box style={{ position: 'absolute', left: '80px', bottom: '46px', width: '1120px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+      <Text style={{ fontSize: 16, color: '#8B97A8' }}>学术汇报  ·  v0.3  ·  2026-11-26</Text>
+      <Text style={{ fontSize: 16, color: '#8B97A8', fontFamily: 'Arial' }}>TendonBench / presentation</Text>
+    </Box>
+  </Box>
+</Slide>

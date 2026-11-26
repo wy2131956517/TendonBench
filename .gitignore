@@ -17,6 +17,9 @@ __pycache__/
 venv/
 *.egg-info/
 
+# ---- 演示工具缓存 ----
+presentation/**/.slidep/
+
 # ---- 下载与临时日志 ----
 survey/dl_*.log
 survey/dl_*.err

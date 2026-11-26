@@ -1,0 +1,48 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>协作、复现与交接</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>04 · Handoff</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '110px', left: '60px', width: '560px', flexDirection: 'column', gap: 16 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>工程资产</Text>
+      <Box style={{ height: '1px', background: '#E5E7EB' }} />
+      {[
+        'GitHub 私有仓库已建立，origin/main 已同步',
+        'HANDOFF.md：自包含交接，无需重读聊天',
+        'project_state.json：机器可读状态',
+        'raw 4.19GB 走网盘共享，不进 git',
+        'processed 50MB 已进 git，clone 即可复现',
+      ].map((t, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start', paddingBottom: 8, borderBottom: '1px solid #F0F2F5' }}>
+          <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>✓</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>{t}</Text>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '110px', right: '60px', width: '560px', flexDirection: 'column', gap: 16 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>协作规则</Text>
+      <Box style={{ height: '1px', background: '#E5E7EB' }} />
+      {[
+        '真人协作者走分支 + PR；AI 经授权直推 main',
+        '新任务必须先过信号门槛，weak/none 就改或删',
+        '不运行 LLM 评分（除非明确解禁）',
+        '不新增 build 脚本，题面只改 promptfmt.py',
+        '数字由脚本从 parquet 现算，不手写进文档',
+      ].map((t, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start', paddingBottom: 8, borderBottom: '1px solid #F0F2F5' }}>
+          <Text style={{ fontSize: 18, color: '#D9534F', fontWeight: 'bold' }}>▸</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>{t}</Text>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>现状：</span>题目层已冻结可交接；下一步是补蛋白组域与等待评测解禁。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>25 / 26</Text></Box>
+  </Box>
+</Slide>

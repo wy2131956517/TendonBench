@@ -1,0 +1,31 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>已知局限</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>04 · Limitations</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '100px', left: '60px', width: '1160px', flexDirection: 'column' }}>
+      {[
+        { n: '1', t: '年龄轴人群单一', d: '仅肩袖撕裂人群（GSE180836，31 例 27–72 岁），非健康衰老曲线。' },
+        { n: '2', t: '空间仅单一供体', d: 'Visium 来自 1 个胎儿供体 DEV16126，不能外推成人。' },
+        { n: '3', t: '少量鼠源题', d: 'TB-0008 共 24 题，metadata 已标 species。' },
+        { n: '4', t: '两个小样本任务', d: 'TB-0016 仅 10 题且金标准循环性强；TB-0021 含 pooled 样本。' },
+        { n: '5', t: '甲基化确实无队列', d: '人肌腱 DNAm 无公开数据（11 个候选均为小鼠 / 大鼠 / 跨物种）。' },
+        { n: '6', t: '题面短于论文', d: '53 基因 panel 使题面均 733 token vs 论文 3,075 token，成绩不可直接比。' },
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 20, alignItems: 'center', paddingTop: 14, paddingBottom: 14, borderBottom: '1px solid #E5E7EB' }}>
+          <Text style={{ fontSize: 26, color: '#1E4FA8', fontWeight: 'bold', fontFamily: 'Georgia', width: 34 }}>{it.n}</Text>
+          <Text style={{ fontSize: 21, color: '#1A2230', fontWeight: 'bold', width: 240 }}>{it.t}</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5, flex: 1 }}>{it.d}</Text>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#D9534F' }}>报告要求：</span>以上边界必须与任何评测结果一同呈现，避免被误读为泛化结论。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>23 / 26</Text></Box>
+  </Box>
+</Slide>

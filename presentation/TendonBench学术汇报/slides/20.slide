@@ -1,0 +1,53 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>结构校验与可复现</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Validation</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '110px', left: '60px', width: '560px', flexDirection: 'column', gap: 18 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>结构校验</Text>
+      <Box style={{ height: '1px', background: '#E5E7EB' }} />
+      {[
+        '11 列 schema 逐字段对齐官方 parquet',
+        '答案合法性检查（含非字母的数值答案）',
+        'follow_up 必填 · metadata 溯源三元组',
+        'task == pool 或变体校验',
+      ].map((t, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>✓</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>{t}</Text>
+        </Box>
+      ))}
+      <Box style={{ marginTop: 8, padding: '16px 20px', background: '#E8EFF8' }}>
+        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia' }}>0 hard / 0 soft</Text>
+      </Box>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>来源混淆审计：多来源任务按来源拆开复核，避免"识别平台"伪装成"识别生物学"。</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '110px', right: '60px', width: '560px', flexDirection: 'column', gap: 18 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>可复现：6 条命令</Text>
+      <Box style={{ height: '1px', background: '#E5E7EB' }} />
+      <Box style={{ padding: '18px 20px', background: '#F7F9FC', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 16, color: '#1E4FA8', fontFamily: 'Arial', lineHeight: 1.7 }}>build_v3.py → validate_benchmark.py<br />label_predictability.py → source_confound_check.py<br />make_mini.py → make_table1.py</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 16 }}>
+        <Box style={{ flex: 1, padding: '14px 16px', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 6 }}>
+          <Text style={{ fontSize: 16, color: '#8B97A8' }}>确定性</Text>
+          <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', fontFamily: 'Arial' }}>SHA256 一致</Text>
+        </Box>
+        <Box style={{ flex: 1, padding: '14px 16px', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 6 }}>
+          <Text style={{ fontSize: 16, color: '#8B97A8' }}>mini split</Text>
+          <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold', fontFamily: 'Arial' }}>371 题</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.5 }}>环境：Python 3.13 · pandas / pyarrow / sklearn / anndata / tiktoken。</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>结论：</span>题目从生成到校验全程脚本化，任何人拿到仓库都可重建同一份 parquet。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>20 / 26</Text></Box>
+  </Box>
+</Slide>

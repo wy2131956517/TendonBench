@@ -1,0 +1,41 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>方法学核心：统一渲染 + 单编译</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>02 · Architecture</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '190px', left: '60px', width: '1160px', flexDirection: 'row', gap: 26 }}>
+      <Box style={{ width: '566px', minHeight: '350px', background: '#FFFFFF', border: '1px solid #D6DCE5', padding: '26px 28px', flexDirection: 'column', gap: 14 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold', fontFamily: 'Arial' }}>promptfmt.py</Text>
+          <Text style={{ fontSize: 18, color: '#8B97A8' }}>唯一渲染器</Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E5E7EB' }} />
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65 }}>6 种格式的规则从官方 parquet 量化后写死，不再由各脚本自行拼装。</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65 }}>· choice / pair / regression / generation<br />· Options 单行、answer 裸值、自动 follow_up</Text>
+        <Box style={{ marginTop: 'auto', padding: '10px 14px', background: '#F7F9FC' }}>
+          <Text style={{ fontSize: 16, color: '#1E4FA8' }}>消除「5 个脚本各写一套模板」的历史错误</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: '566px', minHeight: '350px', background: '#FFFFFF', border: '1px solid #D6DCE5', padding: '26px 28px', flexDirection: 'column', gap: 14 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold', fontFamily: 'Arial' }}>build_v3.py</Text>
+          <Text style={{ fontSize: 18, color: '#8B97A8' }}>唯一编译器</Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E5E7EB' }} />
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65 }}>20 个任务统一编译：答案查表得到，字母与样本位置由确定性轮转分配。</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.65 }}>· 任务内基因交集，避免缺失值<br />· 确定性构建 SHA256 = b008650d9684d12e</Text>
+        <Box style={{ marginTop: 'auto', padding: '10px 14px', background: '#F7F9FC' }}>
+          <Text style={{ fontSize: 16, color: '#1E4FA8' }}>任何新题只改这一处，保证全局一致</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>价值：</span>题面与答案单一来源可追溯，杜绝模板漂移与答案错配。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>11 / 26</Text></Box>
+  </Box>
+</Slide>

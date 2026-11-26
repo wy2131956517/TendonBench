@@ -1,0 +1,13 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '460px', height: '720px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '250px', left: '70px' }}>
+      <Text style={{ fontSize: 180, fontWeight: 'bold', color: '#FFFFFF', fontFamily: 'Georgia', lineHeight: 1 }}>02</Text>
+    </Box>
+    <Box style={{ position: 'absolute', top: '270px', left: '540px', width: '660px', flexDirection: 'column', gap: 20 }}>
+      <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#1A2230' }}>数据与方法</Text>
+      <Box style={{ width: '80px', height: '4px', background: '#D9534F', marginTop: 6, marginBottom: 10 }} />
+      <Text style={{ fontSize: 22, color: '#4A5568', lineHeight: 1.6 }}>数据家底 · 编译链六步<br />统一渲染与单编译</Text>
+    </Box>
+  </Box>
+</Slide>

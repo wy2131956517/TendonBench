@@ -1,0 +1,46 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>信号门槛：机制</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Signal Gate</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '96px', left: '60px', width: '1160px', padding: '14px 26px', background: '#E8EFF8', borderLeft: '4px solid #1E4FA8' }}>
+      <Text style={{ fontSize: 19, color: '#1A2230' }}>结构正确不等于题目可做——标签若与题面特征无关，模型再强也只能靠先验猜。</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '170px', left: '60px', width: '1160px', height: '210px' }}>
+      <svg width={1160} height={210} viewBox='0 0 1160 210'>
+        <line x1='55' y1='70' x2='1105' y2='70' stroke='#3D7BD9' strokeWidth='2' />
+        {[
+          { x: 55, t: '已发布题面', d: 'messages[1]' },
+          { x: 330, t: '解析 53 个 z 值', d: '模型实际所见' },
+          { x: 605, t: 'LR / RF·5 折 CV', d: 'N<25 留一' },
+          { x: 880, t: '对比双基线', d: '多数类 / 随机' },
+        ].map((s, i) => (
+          <g key={i}>
+            <rect x={s.x - 20} y='34' width='190' height='72' rx='4' fill='#FFFFFF' stroke='#1E4FA8' strokeWidth='2' />
+            <text x={s.x + 75} y='66' fill='#1A2230' fontSize='19' fontWeight='bold' textAnchor='middle'>{s.t}</text>
+            <text x={s.x + 75} y='90' fill='#4A5568' fontSize='15' textAnchor='middle'>{s.d}</text>
+          </g>
+        ))}
+        <path d='M1070 70 L1110 70 L1110 120' fill='none' stroke='#D9534F' strokeWidth='2' />
+        <text x='1110' y='150' fill='#D9534F' fontSize='18' fontWeight='bold' textAnchor='middle'>判定</text>
+      </svg>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '410px', left: '60px', width: '1160px', flexDirection: 'row', gap: 20 }}>
+      <Box style={{ flex: 1, padding: '20px 22px', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#1E4FA8' }}>判定标准</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.6 }}>平衡准确率须超过 max(多数类, 随机 + 0.10)。配对用 A−B 差向量，回归报 MAE 与常数基线。</Text>
+      </Box>
+      <Box style={{ flex: 1, padding: '20px 22px', background: '#F7F9FC', border: '1px solid #D6DCE5', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#D9534F' }}>重要限定</Text>
+        <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.6 }}>这是传统 ML 质检，不涉及任何 LLM 跑分。它只约束「特征层面可解性」，不代表 LLM 一定答对。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>17 / 26</Text></Box>
+  </Box>
+</Slide>

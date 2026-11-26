@@ -1,0 +1,33 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>研究目标</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>01 · Objectives</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '190px', left: '60px', width: '1160px', flexDirection: 'row', gap: 26 }}>
+      {[
+        { q: 'Q1', t: '覆盖度', d: '能否建成足够规模、多格式、多数据源的题库？', goal: '目标：≥5,000 题 · 6 格式全覆盖 · 14 数据源' },
+        { q: 'Q2', t: '可解性', d: '题面给出的特征，是否真的能推出标签？', goal: '目标：每个任务通过信号门槛' },
+        { q: 'Q3', t: '严谨性', d: '如何避免平台识别、伪重复、位置泄漏？', goal: '目标：来源混淆审计 + 结构校验 0 hard' },
+      ].map((it, i) => (
+        <Box key={i} style={{ width: '368px', minHeight: '366px', background: '#FFFFFF', border: '1px solid #D6DCE5', padding: '26px 24px', flexDirection: 'column', gap: 16 }}>
+          <Text style={{ fontSize: 46, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia' }}>{it.q}</Text>
+          <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230' }}>{it.t}</Text>
+          <Box style={{ height: '1px', background: '#E5E7EB', marginBottom: 4 }} />
+          <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.6 }}>{it.d}</Text>
+          <Box style={{ marginTop: 'auto', padding: '12px 14px', background: '#F7F9FC' }}>
+            <Text style={{ fontSize: 17, color: '#1E4FA8', fontWeight: 'bold' }}>{it.goal}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>三个目标一一对应：</span>规模、可解、可信——缺一不可。</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>06 / 26</Text></Box>
+  </Box>
+</Slide>

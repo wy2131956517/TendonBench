@@ -1,0 +1,41 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>对标 LongevityBench</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>01 · Benchmark Alignment</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '96px', left: '60px', width: '1160px', padding: '14px 26px', background: '#E8EFF8', borderLeft: '4px solid #1E4FA8' }}>
+      <Text style={{ fontSize: 19, color: '#1A2230' }}>逐条对齐官方 parquet 的字段与题面规则；差异只在领域数据本身。</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '168px', left: '60px', width: '1160px', height: '400px' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'left', color: '#1A2230' }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '维度', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: 'LongevityBench（Cell 2026）', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: 'TendonBench v0.3', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['题目规模', '25,457 题', { text: '6,607 题', textStyle: { bold: true, color: '#1E4FA8' } }],
+          ['任务数', '17 任务', { text: '20 任务', textStyle: { bold: true, color: '#1E4FA8' } }],
+          ['领域划分', '5 个域', { text: '12 个任务组', textStyle: { bold: true, color: '#1E4FA8' } }],
+          ['题型格式', '6 种', { text: '6 种（全覆盖）', textStyle: { bold: true, color: '#1E4FA8' } }],
+          ['题目来源', 'NHANES 临床队列占 78%', '公开肌腱多组学（GEO / scRNA / 空间）'],
+          ['题面规则', '官方 parquet 实测量化', '逐字段对齐 + 量化后写死在渲染器'],
+          ['金标准', '结构化标签', '设计事实 / 元数据 / 确定性规则 / 表达推导'],
+        ]}
+      />
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>结论：</span>结构逐字段对齐；规模差距来自领域数据可得性，而非方法。</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>05 / 26</Text></Box>
+  </Box>
+</Slide>

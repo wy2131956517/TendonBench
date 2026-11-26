@@ -1,0 +1,54 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>数据家底</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>02 · Data Inventory</Text></Box>
+
+    {/* 三联巨数 */}
+    <Box style={{ position: 'absolute', top: '110px', left: '60px', width: '1160px', flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Box style={{ width: '366px', flexDirection: 'column', alignItems: 'center', paddingTop: 12 }}>
+        <Text style={{ fontSize: 88, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>4.19</Text>
+        <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 8 }}>GB 原始数据</Text>
+        <Text style={{ fontSize: 17, color: '#8B97A8', marginTop: 4 }}>132 个文件 · raw/</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '150px', background: '#E5E7EB' }} />
+      <Box style={{ width: '366px', flexDirection: 'column', alignItems: 'center', paddingTop: 12 }}>
+        <Text style={{ fontSize: 88, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>50</Text>
+        <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 8 }}>MB 处理矩阵</Text>
+        <Text style={{ fontSize: 17, color: '#8B97A8', marginTop: 4 }}>44 个文件 · processed/</Text>
+      </Box>
+      <Box style={{ width: '2px', height: '150px', background: '#E5E7EB' }} />
+      <Box style={{ width: '366px', flexDirection: 'column', alignItems: 'center', paddingTop: 12 }}>
+        <Text style={{ fontSize: 88, fontWeight: 'bold', color: '#1E4FA8', fontFamily: 'Georgia', lineHeight: 1 }}>14</Text>
+        <Text style={{ fontSize: 26, color: '#1A2230', fontWeight: 'bold', marginTop: 8 }}>个数据源</Text>
+        <Text style={{ fontSize: 17, color: '#8B97A8', marginTop: 4 }}>GEO / scRNA / 空间</Text>
+      </Box>
+    </Box>
+
+    {/* 分层明细 */}
+    <Box style={{ position: 'absolute', top: '320px', left: '60px', width: '1160px' }}>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', marginBottom: 16 }}>原始数据的构成</Text>
+      <Box style={{ flexDirection: 'row', gap: 18 }}>
+        {[
+          { t: '单细胞 snRNA', v: '2,222 MB', d: '4 个图谱 · 180,062 核 · 23 供体', hi: true },
+          { t: '空间 Visium', v: '1,139 MB', d: 'Zenodo · 6,273 spot' },
+          { t: 'GEO 矩阵', v: '161 MB', d: '12+ 系列 · 芯片 / bulk' },
+          { t: '蛋白组 PRIDE', v: '54 MB', d: '4 个数据集' },
+        ].map((it, i) => (
+          <Box key={i} style={{ flex: 1, padding: '18px 16px', background: it.hi ? '#E8EFF8' : '#F7F9FC', border: it.hi ? '1px solid #1E4FA8' : '1px solid #E5E7EB', flexDirection: 'column', gap: 8 }}>
+            <Text style={{ fontSize: 18, color: '#4A5568' }}>{it.t}</Text>
+            <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1E4FA8' }}>{it.v}</Text>
+            <Text style={{ fontSize: 15, color: '#8B97A8', lineHeight: 1.4 }}>{it.d}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '58px', left: '60px', width: '1160px', padding: '12px 22px', background: '#E8EFF8' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}><span style={{ fontWeight: 'bold', color: '#1E4FA8' }}>要点：</span>单细胞占原始数据 53%，是最大的一块；处理层压缩为供体级 pseudobulk，避免伪重复。</Text>
+    </Box>
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>08 / 26</Text></Box>
+  </Box>
+</Slide>

@@ -1,0 +1,45 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>研究背景与核心问题</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>01 · Background</Text></Box>
+
+    {/* 信息横幅 */}
+    <Box style={{ position: 'absolute', top: '96px', left: '60px', width: '1160px', padding: '18px 26px', background: '#1E4FA8', flexDirection: 'row', alignItems: 'center', gap: 22 }}>
+      <Text style={{ fontSize: 17, color: '#FFFFFF', fontWeight: 'bold', padding: '6px 14px', background: '#D9534F' }}>关键问题</Text>
+      <Text style={{ fontSize: 24, color: '#FFFFFF', fontWeight: '600' }}>大模型进入生物医学，但肌腱领域缺少可验证的评测基准</Text>
+    </Box>
+
+    {/* 左：三条痛点 */}
+    <Box style={{ position: 'absolute', top: '190px', left: '60px', width: '680px', flexDirection: 'column', gap: 22 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#1A2230', marginBottom: 4 }}>现状的三个缺口</Text>
+      {[
+        { n: 'Ⅰ', t: '没有领域基准', d: 'LM 评测集中在通用与临床文本，肌腱 / 运动医学无公开基准。' },
+        { n: 'Ⅱ', t: '题面缺乏金标准', d: '生成式提问难以判定对错，无法客观计分与横向比较。' },
+        { n: 'Ⅲ', t: '自建格式无法对照', d: '自定义题面与已发表基准不可比，结论难以被社区复核。' },
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 18, paddingBottom: 18, borderBottom: '1px solid #E5E7EB' }}>
+          <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold', width: 34 }}>{it.n}</Text>
+          <Box style={{ flexDirection: 'column', gap: 8 }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A2230' }}>{it.t}</Text>
+            <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.5 }}>{it.d}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    {/* 右：核心问题卡 */}
+    <Box style={{ position: 'absolute', top: '190px', right: '60px', width: '420px', height: '392px', background: '#F7F9FC', border: '1px solid #D6DCE5', padding: '28px 26px', flexDirection: 'column', gap: 18 }}>
+      <Text style={{ fontSize: 20, color: '#1E4FA8', fontWeight: 'bold' }}>本研究要回答</Text>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.45 }}>能否把公开肌腱数据，编译成「有客观金标准、可跨任务对照」的自然语言题？</Text>
+      <Text style={{ fontSize: 17, color: '#4A5568', lineHeight: 1.6, marginTop: 6 }}>该问题可被质疑、可被验证：题目是否可解、标签是否真实编码在题面、结论是否可复现。</Text>
+      <Box style={{ marginTop: 'auto', padding: '12px 14px', background: '#E8EFF8' }}>
+        <Text style={{ fontSize: 17, color: '#1E4FA8', fontWeight: 'bold' }}>方法学借鉴：LongevityBench（Cell 2026）</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>04 / 26</Text></Box>
+  </Box>
+</Slide>

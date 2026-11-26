@@ -1,0 +1,49 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', padding: '0px' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '720px', flexDirection: 'column' }}>
+    <Box style={{ position: 'absolute', top: 0, left: 0, width: '1280px', height: '70px', background: '#1E4FA8' }} />
+    <Box style={{ position: 'absolute', top: '70px', left: 0, width: '1280px', height: '1px', background: '#D6DCE5' }} />
+    <Box style={{ position: 'absolute', top: '18px', left: '60px' }}><Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF' }}>信号门槛揪出的四个致命问题</Text></Box>
+    <Box style={{ position: 'absolute', top: '28px', right: '60px' }}><Text style={{ fontSize: 16, color: '#C9D9F0', fontFamily: 'Arial', letterSpacing: 2 }}>03 · Pitfalls Fixed</Text></Box>
+
+    <Box style={{ position: 'absolute', top: '96px', left: '60px', width: '1160px', flexDirection: 'row', gap: 24 }}>
+      {[
+        { n: '①', t: '平台混淆', s: 'TB-0001 汇总 0.608，拆源后 GSE26051 仅 0.401（=多数类）', f: '拆为 TB-0001（二分类）+ TB-0021（snRNA 四态）' },
+        { n: '②', t: '绝对年龄不可解', s: 'TB-0006 MAE 9.1 vs 常数 8.0，R²<0', f: '改配对年龄差（r=0.84）——年龄只在相对比较中可解' },
+      ].map((it, i) => (
+        <Box key={i} style={{ width: '568px', minHeight: '240px', border: '1px solid #D6DCE5', padding: '22px 24px', flexDirection: 'column', gap: 12 }}>
+          <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Text style={{ fontSize: 30, color: '#D9534F', fontWeight: 'bold' }}>{it.n}</Text>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>{it.t}</Text>
+          </Box>
+          <Text style={{ fontSize: 17, color: '#8B97A8' }}>症状</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.55 }}>{it.s}</Text>
+          <Box style={{ marginTop: 'auto', padding: '10px 14px', background: '#E8EFF8' }}>
+            <Text style={{ fontSize: 17, color: '#1E4FA8', fontWeight: 'bold' }}>修复：{it.f}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', top: '356px', left: '60px', width: '1160px', flexDirection: 'row', gap: 24 }}>
+      {[
+        { n: '③', t: '伪重复', s: 'TB-0009 的 24 题仅 12 个生物学样本（count/fpkm 双列）', f: '只取 count，改为 5 种负荷方案' },
+        { n: '④', t: '内容位置泄漏', s: '配对题答案恒在 Sample B', f: '按奇偶确定性交替，答案位置 50/50' },
+      ].map((it, i) => (
+        <Box key={i} style={{ width: '568px', minHeight: '240px', border: '1px solid #D6DCE5', padding: '22px 24px', flexDirection: 'column', gap: 12 }}>
+          <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Text style={{ fontSize: 30, color: '#D9534F', fontWeight: 'bold' }}>{it.n}</Text>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1A2230' }}>{it.t}</Text>
+          </Box>
+          <Text style={{ fontSize: 17, color: '#8B97A8' }}>症状</Text>
+          <Text style={{ fontSize: 18, color: '#4A5568', lineHeight: 1.55 }}>{it.s}</Text>
+          <Box style={{ marginTop: 'auto', padding: '10px 14px', background: '#E8EFF8' }}>
+            <Text style={{ fontSize: 17, color: '#1E4FA8', fontWeight: 'bold' }}>修复：{it.f}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: '30px', left: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8' }}>TendonBench v0.3 · 学术汇报</Text></Box>
+    <Box style={{ position: 'absolute', bottom: '30px', right: '60px' }}><Text style={{ fontSize: 14, color: '#8B97A8', fontFamily: 'Arial' }}>19 / 26</Text></Box>
+  </Box>
+</Slide>
