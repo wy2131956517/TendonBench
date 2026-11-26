@@ -1,0 +1,22 @@
+{
+  "n_proteins_raw": 1520,
+  "n_proteins_complete": 254,
+  "n_pairs": 27,
+  "n_strong_consistent_proteins": 0,
+  "best_bacc": 0.426,
+  "majority_baseline": 0.5,
+  "chance": 0.5,
+  "verdict": "weak / none",
+  "models": [
+    {
+      "model": "logreg",
+      "bacc": 0.407,
+      "acc": 0.407
+    },
+    {
+      "model": "rf",
+      "bacc": 0.426,
+      "acc": 0.426
+    }
+  ]
+}
