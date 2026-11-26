@@ -6,6 +6,13 @@
 
 **当前版本：v0.3 —— 20 个任务 / 6,607 题 / 6 种格式。结构校验 0 hard / 0 soft。按用户要求，未跑任何评分。**
 
+> **v0.4 增量（2026-11-26）**：新增蛋白组域 3 任务（TB-0022/0023/0024，168 题），
+> `output/tendonbench_v4.parquet` 共 6,775 题 / 23 任务 / 2 域。v0.3 文件保持冻结未改（哈希
+> `049c15bb...`）。数据源是 PRIDE 独立 LFQ 表 `HF2_Junyu_Dialysates_LFQ_v2.xlsx`（此前的
+> "必须下载论文补充 LFQ"及"用 proteinGroups.txt 的 DX/SN 配对"均为误判，已更正）。
+> v4 结构校验 0 hard / 0 soft，信号门槛 22/22 过（3 个新任务：strong/moderate/moderate），
+> 两次构建哈希一致 `40f7c500...`。仍未跑任何 LLM 评分。详见 `survey/PROTEOMICS_LABELED_GATE.md`。
+
 > v0.2 的 447 题是自创格式，已全部删除。不要引用 `TendonBench_manuscript_v0.2.md` 的题数。
 
 ## 任务矩阵

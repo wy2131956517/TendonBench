@@ -1,0 +1,24 @@
+﻿lb_id,pool,display_name,display_group,format,metric,units,domain,n
+TB-0001,tendon_lesional_status_binary,Tendon Lesional Status / Binary,Tendon State,binary,accuracy,,transcriptomics,42
+TB-0002,tendon_state_within_donor_pairwise,Tendon State / Pairwise (within-donor),Tendon State,pairwise,accuracy,,transcriptomics,23
+TB-0003,rotator_cuff_tear_binary,Rotator Cuff Tear / Binary,Rotator Cuff,binary,accuracy,,transcriptomics,31
+TB-0004,tendinopathy_healthy_binary,Tendinopathy / Binary,Tendinopathy,binary,accuracy,,transcriptomics,20
+TB-0005,tendon_symptom_status_binary,Symptom Status / Binary,Symptom Status,binary,accuracy,,transcriptomics,13
+TB-0006,tendon_age_difference_regression,Tendon Age Difference / Regression,Tendon Age,regression,mae,years,transcriptomics,900
+TB-0007,tendon_age_ternary,Tendon Age / Ternary,Tendon Age,ternary,accuracy,years,transcriptomics,438
+TB-0008,tendon_developmental_stage_binary,Developmental Stage / Binary,Developmental Stage,binary,accuracy,,transcriptomics,24
+TB-0009,tendon_loading_regimen_multiclass,Loading Regimen / Multiclass,Loading Regimen,multiclass,accuracy,,transcriptomics,18
+TB-0010,scaffold_alignment_binary,Scaffold Alignment / Binary,Scaffold,binary,accuracy,,transcriptomics,48
+TB-0011,scaffold_pore_size_binary,Scaffold Pore Size / Binary,Scaffold,binary,accuracy,um,transcriptomics,48
+TB-0012,musculoskeletal_tissue_identity_multiclass,Tissue Identity / Multiclass,Tissue Identity,multiclass,accuracy,,transcriptomics,26
+TB-0013,visium_compartment_multiclass,Spatial Compartment / Multiclass,Spatial,multiclass,accuracy,,transcriptomics,2322
+TB-0014,visium_enthesis_binary,Enthesis / Binary,Spatial,binary,accuracy,,transcriptomics,1158
+TB-0015,visium_tendon_vs_paratenon_pairwise,Tendon vs Paratenon / Pairwise,Spatial,pairwise,accuracy,,transcriptomics,515
+TB-0016,tendon_marker_gene_generation,Marker Gene Generation / Generation,Generation,generation,jaccard,,transcriptomics,10
+TB-0017,tendon_age_pairwise,Tendon Age / Pairwise,Tendon Age,pairwise,accuracy,years,transcriptomics,900
+TB-0018,tendon_chip_treatment_multiclass,Tendon-on-Chip Treatment / Multiclass,Tendon-on-Chip,multiclass,accuracy,,transcriptomics,24
+TB-0019,tendon_chip_endothelium_binary,Endothelial Co-culture / Binary,Tendon-on-Chip,binary,accuracy,,transcriptomics,24
+TB-0021,tendon_state_cellxgene_multiclass,Tendon State (snRNA) / Multiclass,Tendon State,multiclass,accuracy,,transcriptomics,23
+TB-0022,tendon_dialysate_injury_status_binary,Dialysate Injury Status / Binary,Proteomics,binary,accuracy,,proteomics,56
+TB-0023,tendon_dialysate_healing_outcome_binary,Healing Outcome Group / Binary,Proteomics,binary,accuracy,,proteomics,56
+TB-0024,tendon_dialysate_state_multiclass,Dialysate Injury & Outcome / Multiclass,Proteomics,multiclass,accuracy,,proteomics,56

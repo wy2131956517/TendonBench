@@ -1,0 +1,62 @@
+{
+  "source": "HF2_Junyu_Dialysates_LFQ_v2.xlsx",
+  "n_proteins": 1891,
+  "results": [
+    {
+      "label": "Injured vs Healthy (all)",
+      "n_samples": 56,
+      "class_counts": {
+        "0": 28,
+        "1": 28
+      },
+      "majority": 0.5,
+      "chance": 0.5,
+      "logreg_bacc": 0.875,
+      "rf_bacc": 0.821,
+      "best_bacc": 0.875,
+      "verdict": "strong"
+    },
+    {
+      "label": "Outcome >90 vs <70 (all)",
+      "n_samples": 56,
+      "class_counts": {
+        "0": 28,
+        "1": 28
+      },
+      "majority": 0.5,
+      "chance": 0.5,
+      "logreg_bacc": 0.911,
+      "rf_bacc": 0.714,
+      "best_bacc": 0.911,
+      "verdict": "strong"
+    },
+    {
+      "label": "Outcome within Injured",
+      "n_samples": 28,
+      "class_counts": {
+        "0": 14,
+        "1": 14
+      },
+      "majority": 0.5,
+      "chance": 0.5,
+      "logreg_bacc": 0.857,
+      "rf_bacc": 0.75,
+      "best_bacc": 0.857,
+      "verdict": "strong"
+    },
+    {
+      "label": "Outcome within Healthy",
+      "n_samples": 28,
+      "class_counts": {
+        "0": 14,
+        "1": 14
+      },
+      "majority": 0.5,
+      "chance": 0.5,
+      "logreg_bacc": 0.857,
+      "rf_bacc": 0.786,
+      "best_bacc": 0.857,
+      "verdict": "strong"
+    }
+  ]
+}
