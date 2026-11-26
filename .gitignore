@@ -34,3 +34,6 @@ Thumbs.db
 # ---- 编辑器 ----
 .vscode/
 .idea/
+
+# ---- 演示渲染缓存 ----
+presentation/**/.cache/
