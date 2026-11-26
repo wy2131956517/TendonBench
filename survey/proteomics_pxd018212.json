@@ -1,0 +1,49 @@
+{
+  "source": "PXD018212 mzTab (repaired)",
+  "n_proteins": 36,
+  "n_samples": 13,
+  "results": [
+    {
+      "label": "IFM vs FM (all 13)",
+      "n": 13,
+      "counts": {
+        "0": 6,
+        "1": 7
+      },
+      "majority": 0.538,
+      "chance": 0.5,
+      "logreg": 1.0,
+      "rf": 0.929,
+      "best": 1.0,
+      "verdict": "strong"
+    },
+    {
+      "label": "AT vs ATT (all 13)",
+      "n": 13,
+      "counts": {
+        "0": 5,
+        "1": 8
+      },
+      "majority": 0.615,
+      "chance": 0.5,
+      "logreg": 0.412,
+      "rf": 0.475,
+      "best": 0.475,
+      "verdict": "weak / none"
+    },
+    {
+      "label": "IFM vs FM within AT",
+      "n": 8,
+      "counts": {
+        "1": 5,
+        "0": 3
+      },
+      "majority": 0.625,
+      "chance": 0.5,
+      "logreg": 1.0,
+      "rf": 1.0,
+      "best": 1.0,
+      "verdict": "strong"
+    }
+  ]
+}

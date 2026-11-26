@@ -2,16 +2,18 @@
 
 > 本文件是项目的**规格 brief**。**接手第一步请先读 [HANDOFF.md](./HANDOFF.md)**（决策历史+踩坑+下一步），
 > 本文件是项目的**唯一权威交接 brief**。任何接手的 agent 请先完整读完本文件，再动手。
-> 最后更新：**2026-11-24 20:40**｜当前版本：**v0.3**｜维护者：MainAgent
+> 最后更新：**2026-11-26 16:20**｜当前版本：**v0.4**｜维护者：MainAgent
 
 ---
 
 ## 0. 一句话现状
 
-对标英矽智能 **LongevityBench（Cell 2026）** 的肌腱生物学基准 **TendonBench v0.3** 已建成并冻结：
-**20 个任务 / 6,607 题 / 6 种格式 / 14 个数据源**，结构校验 **0 hard / 0 soft**，
-**19 个可检验任务全部通过信号门槛**（11 strong / 7 moderate / 1 regression），构建完全确定性。
+对标英矽智能 **LongevityBench（Cell 2026）** 的肌腱生物学基准 **TendonBench v0.4**：
+**23 个任务 / 6,775 题 / 6 种格式 / 15 个数据源 / 2 个域（转录组+蛋白组）**，
+结构校验 **0 hard / 0 soft**，**22 个可检验任务全部通过信号门槛**，构建完全确定性。
+v0.3（6,607 题）已冻结不改动；v0.4 由 `src/build_v4.py` 在 v0.3 基础上追加蛋白组 3 任务（168 题）。
 **按用户硬约束，尚未运行任何模型评分**，报告中不含任何模型表现数字。
+手稿见 `output/TendonBench_manuscript_v0.4.md`。
 
 ---
 
@@ -26,20 +28,22 @@
 
 ---
 
-## 2. 当前规格（v0.3，已冻结）
+## 2. 当前规格（v0.4；v0.3 已冻结）
 
 ### 2.1 规模
 
-| 指标 | 数值 |
-|---|---|
-| 题数 | **6,607** |
-| 任务数 | **20** |
-| 任务组 | 12 |
-| 格式 | 6（binary / multiclass / ternary / pairwise / regression / generation） |
-| 数据源 | 14 |
-| 物种 | 人 5,766 / 鼠 24 |
-| 全卷 prompt | 4,845,319 cl100k token，平均 733/题 |
-| mini split | 371 题 / 20 任务 |
+| 指标 | v0.3（冻结） | v0.4（当前） |
+|---|---|---|
+| 题数 | 6,607 | **6,775** |
+| 任务数 | 20 | **23** |
+| 任务组 | 12 | 13 |
+| 格式 | 6（binary / multiclass / ternary / pairwise / regression / generation） | 同 |
+| 数据源 | 14 | 15 |
+| 域 | 转录组 1 域 | **转录组 + 蛋白组 2 域** |
+| 物种 | 人 6,583 / 鼠 24 | 人 6,751 / 鼠 24 |
+| 全卷 prompt | 4,845,319 cl100k token，平均 733/题 | v0.4 增量同构（未重算 token） |
+| mini split | 371 题 / 20 任务 | 沿用 v0.3 mini |
+| 构建哈希 | `049c15bb…` | `40f7c500…`（两次一致） |
 
 ### 2.2 任务清单
 
@@ -122,14 +126,17 @@ python src/make_table1.py           # output/Table1_v3.md / table1_v3.csv
 
 | 文件 | 内容 |
 |---|---|
-| `output/tendonbench_v3.parquet` | 6,607 题，11 列 |
+| `output/tendonbench_v3.parquet` | **冻结**：6,607 题，11 列（`049c15bb…`） |
+| `output/tendonbench_v4.parquet` | **当前**：6,775 题 / 23 任务 / 2 域（`40f7c500…`） |
 | `output/tendonbench_v3_mini.parquet` | 371 题，20 任务 |
-| `output/composition_v3.csv` / `composition_v3_mini.csv` | 任务构成 |
-| `output/Table1_v3.md` / `table1_v3.csv` | 每任务 N + token 统计 |
-| `output/TendonBench_manuscript_v0.3.md` | **当前手稿** |
-| `survey/BENCHMARK_QA.md` | 结构校验报告（含标签基线，无模型分数） |
+| `output/composition_v3.csv` / `composition_v4.csv` | 各版任务构成 |
+| `output/Table1_v3.md` / `table1_v3.csv` | 每任务 N + token 统计（v0.3） |
+| `output/TendonBench_manuscript_v0.4.md` | **当前手稿**（v0.3 手稿为历史版本） |
+| `survey/BENCHMARK_QA.md` / `BENCHMARK_QA_v4.md` | 两版结构校验报告（无模型分数） |
 | `survey/EVAL_PROTOCOL.md` | 评测协议（19 任务宏平均、解析规则、泄漏审计） |
-| `survey/LABEL_SIGNAL.md` | 信号门槛结果（每题族能否由 53 基因解出） |
+| `survey/LABEL_SIGNAL.md` / `LABEL_SIGNAL_v4.md` | 两版信号门槛（53 特征能否解题） |
+| `survey/PROTEOMICS_LABELED_GATE.md` | 蛋白组 LFQ 信号门槛（含旧误判更正） |
+| `survey/PROTEOMICS_PXD018212.md` | PXD018212 修复 + IFM/FM 信号门槛 |
 | `survey/SOURCE_CONFOUND.md` | 多来源任务的平台混淆审计 |
 | `survey/DATA_INVENTORY.md` / `NEW_DATA_ROUND2.md` | 数据盘点与新源复核 |
 | `survey/STATUS_VS_PAPER_AND_NEXT.md` | 与论文逐维对比 |
@@ -175,10 +182,14 @@ python src/make_table1.py           # output/Table1_v3.md / table1_v3.csv
 论文 25,457 题中 **19,972（78%）来自 NHANES 一个 4,206 人临床队列**；扣除后生物分子类合计 **5,485 题**。
 本基准 6,607 题 = **论文非临床部分的 120%**，6 格式全覆盖、多出空间维度。差距来自领域数据可得性。
 
-> **领域覆盖更正（2026-11-24）**：此前"肌腱无公开蛋白组"是错误结论——4 个 PRIDE 蛋白组
-> 数据集已下载在 `raw/pride/`（`survey/PROTEOMICS_REVIEW.md`）。但当前尚不能出有信号题：
-> 跟腱断裂"愈合侧 vs 对侧"需论文补充材料 LFQ 表（PRIDE 只有 raw intensity，复现 0.44）；
-> 髌腱病"症状侧 vs 对侧"论文自述无差异。人类肌腱**甲基化**确实无公开队列。
+> **领域覆盖更正（2026-11-26 最终版）**：此前"肌腱无公开蛋白组"及"PRIDE 只有 raw、
+> 需论文补充 LFQ"均为错误结论。PRIDE PXD029202 项目文件列表中本就有独立 LFQ 定量表
+> `HF2_Junyu_Dialysates_LFQ_v2.xlsx`（带 Healthy/Injured × 结局分组标签），用它做信号门槛
+> 四轴全过（bacc 0.79–0.91），据此 v0.4 新增蛋白组 3 任务 168 题。
+> PXD018212 的 13 个 mztab 已从 PRIDE `generated/` 目录全部修复，IFM vs FM 轴 bacc 1.0
+> strong（可出题，待建）；PXD071372 症状侧 vs 对侧 ≈ 随机且无 SDRF 时间标签，不出题。
+> 人类肌腱**甲基化**确实无公开队列，是真正的数据可得性缺口。
+> 详见 `survey/PROTEOMICS_LABELED_GATE.md`、`PROTEOMICS_PXD018212.md`。
 
 ---
 

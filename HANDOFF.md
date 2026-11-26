@@ -10,10 +10,15 @@
 
 ## 0. 一句话现状
 
-**TendonBench v0.3** 已冻结：**6,607 题 / 20 任务 / 12 任务组 / 6 格式 / 14 数据源**。
-结构校验 **0 hard / 0 soft**；**19/19 可检验任务通过信号门槛**（11 strong / 7 moderate / 1 regression）；
-构建完全确定性（两次构建 SHA256 = `b008650d9684d12e`）。
-**从未运行任何 LLM 评分**（用户硬约束）。
+**TendonBench v0.4**（当前）：**6,775 题 / 23 任务 / 13 任务组 / 6 格式 / 15 数据源 / 2 域**。
+= 冻结的 v0.3（6,607 题 / 20 任务，SHA256 `049c15bb…`）+ 蛋白组 3 任务 168 题（TB-0022~0024）。
+结构校验 **0 hard / 0 soft**；**22/22 可检验任务通过信号门槛**；构建确定性（v4 两次 `40f7c500…`）。
+**从未运行任何 LLM 评分**（用户硬约束）。手稿 `output/TendonBench_manuscript_v0.4.md`。
+
+> **2026-11-26 更新**：蛋白组域已上线。早期"PRIDE 只有 raw、需另找论文 LFQ 补充表"是误判——
+> PRIDE PXD029202 项目本就有独立 LFQ 表 `HF2_Junyu_Dialysates_LFQ_v2.xlsx`（带分组标签），
+> 用它信号门槛四轴全过（0.79–0.91），据此出题。PXD018212 的 13 个 mztab 也已从 PRIDE
+> `generated/` 目录全部重下修复，IFM vs FM 轴 strong（可出题，尚未建）。详见 §7。
 
 项目目录：`E:\02_个人文档\Desktop\TendonBench\`（不在 C 盘，符合用户"下载装 E 盘"要求）。
 
@@ -92,22 +97,29 @@ python src/source_confound_check.py # survey/SOURCE_CONFOUND.md         平台�
 python src/make_mini.py             # output/tendonbench_v3_mini.parquet 371 行
 python src/make_table1.py           # output/Table1_v3.md               token 统计
 ```
-环境：`E:\software\anacoda3\envs\tendonbench`（py3.13，pandas/pyarrow/sklearn/anndata/tiktoken）。
+环境：`E:\software\anacoda3\envs\tendonbench\Scripts\python.exe`（venv，py3.13，
+pandas/pyarrow/sklearn/anndata/tiktoken/openpyxl齐全）。**注意**：该 env 的 python.exe 在
+`Scripts\` 子目录下；workbuddy 自带 python 缺 pyarrow，跑 parquet 脚本必须用上面这个。
 
 ## 7. 未完成的事（按优先级）
 
-1. **补蛋白组域（最优先）**：下载 PXD029202 论文的 **LFQ intensity 补充表**（Chen J et al.,
-   Front Immunol 2023:1225957 或 Cell Mol Life Sci 2023:80:128，均为公开）。
-   PRIDE 只给了 raw intensity（复现 0.44），论文 390 蛋白差异来自 LFQ。拿到后出
-   "跟腱断裂愈合侧 vs 对侧"蛋白组任务（domain=proteomics），过信号门槛。
-   详见 `survey/PROTEOMICS_REVIEW.md`。
-2. **重新下载 PXD018212**（人跟腱 IFM vs fascicle，13 个 mztab 全是空文件）。
-3. **PXD071372 时间轴**：症状侧 vs 对侧论文自述无差异，但症状持续时间（1/2/3 月）有
-   12 蛋白变化，需 SDRF 文件才能出题。
-4. **全基因题面变体**（可选）：当前 53 基因 panel 使题面比论文短 4.2 倍（733 vs 3075 token），
+**2026-11-26 已解决**：
+- ✅ **补蛋白组域**：PRIDE 本就有独立 LFQ 表 `HF2_Junyu_Dialysates_LFQ_v2.xlsx`
+  （"PRIDE 只有 raw、需论文补充 LFQ"是误判）。信号门槛四轴全过（0.79–0.91），
+  已在 v0.4 出 3 任务 168 题（TB-0022~0024）。见 `survey/PROTEOMICS_LABELED_GATE.md`。
+- ✅ **PXD018212 重下**：13 个 mztab 从 PRIDE `generated/` 目录全部修复（gzip 校验通过）。
+  IFM vs FM 轴 bacc 1.0 strong、AT 内 IFM vs FM 1.0 strong；**尚未出题**（如需可另开 v0.5）。
+  AT vs ATT weak/none，不出。见 `survey/PROTEOMICS_PXD018212.md`。
+
+**仍阻塞 / 待用户决定**：
+1. **PXD071372 时间轴**：PRIDE 文件列表无 SDRF，样本名数字是供体编号非时间；
+   症状侧 vs 对侧实测 bacc 0.53/0.47 ≈ 随机（与论文一致）。**无时间标签，不出题**。
+2. **全基因题面变体**（可选）：当前 53 特征 panel 使题面比论文短 4.2 倍（733 vs 3075 token），
    成绩不可直接比。要做一版全转录组题面需大量 token 预算 + 用户确认。
-5. **评测脚本**（解禁后）：按 `survey/EVAL_PROTOCOL.md` 实现，19 任务宏平均，TB-0016 单列。
-   需要用户提供 API key。
+3. **评测脚本**（解禁后）：按 `survey/EVAL_PROTOCOL.md` 实现，19 任务宏平均，TB-0016 单列。
+   需要用户提供 API key。**用户当前明确不做**。
+4. **Xenium 多状态空间（GSE315470）**：后台计划任务不存在、23.69GB 未下载；
+   此前调研结论"无候选同时满足多状态+空间"，投入产出比低，暂不推进。
 
 ## 8. 已知限制（结果里必须一起报告）
 
