@@ -1,6 +1,6 @@
 {
   "project": "TendonBench",
-  "updated": "2026-11-24 23:20",
+  "updated": "2026-11-27 15:05",
   "goal": "Publishable tendon-state benchmark mirroring LongevityBench (Cell 2026); target CNS sub-journal / orthopedics",
   "user": {
     "name": "王誉",
@@ -18,7 +18,32 @@
     "多数据库调研优先人源；一个数据库=一个模块",
     "软件装E盘指定目录（本机无D盘），不乱装根目录"
   ],
-  "current_version": "v0.2 (5 modules / 18 tasks / 447 questions)",
+  "current_version": "v0.4 (23 tasks / 6775 questions / 2 domains: transcriptomics 6607 + proteomics 168)",
+  "frozen_baseline": "v0.3 (20 tasks / 6607 questions, sha256 prefix 049c15bb)",
+  "benchmark_v4": {
+    "file": "output/tendonbench_v4.parquet",
+    "rows": 6775,
+    "tasks": 23,
+    "groups": 13,
+    "formats": 6,
+    "domains": {
+      "transcriptomics": 6607,
+      "proteomics": 168
+    },
+    "new_proteomics_tasks": {
+      "TB-0022": "Dialysate Injury Status / binary / 56",
+      "TB-0023": "Healing Outcome Group / binary / 56",
+      "TB-0024": "Dialysate Injury & Outcome / multiclass / 56"
+    },
+    "builder": "src/build_v4.py",
+    "manuscript": "output/TendonBench_manuscript_v0.4.md",
+    "qa": "survey/BENCHMARK_QA_v4.md (0 hard / 0 soft)",
+    "signal": "survey/LABEL_SIGNAL_v4.md (22/22 pass)",
+    "sha256": "40f7c5000c73c35f7e76a66337cae720bae579f7486b84ddfe2edbcc01b710f4",
+    "deterministic": true,
+    "scoring": "NOT RUN (per user instruction)",
+    "missing": "v4 mini split / Table1 not generated yet"
+  },
   "modules_v1": {
     "builder": "src/build_modules.py",
     "output": "output/tendonbench_modules.parquet",
@@ -444,7 +469,7 @@
     "proceed to A: freeze this version and use it (no scoring per user instruction)",
     "optional: full-transcriptome prompt variant to match paper token budget"
   ],
-  "status": "frozen v0.3",
+  "status": "v0.4 current; v0.3 frozen baseline",
   "frozen": {
     "rows": 6607,
     "tasks": 20,
@@ -512,6 +537,9 @@
     "collab_doc": "COLLABORATION.md",
     "platform": "GitHub private: https://github.com/wy2131956517/TendonBench (wy2131956517, main)",
     "pushed_2026_11_24_2326": "HEAD 479d597, origin/main synced; gh CLI 2.105.0 installed via winget, device-code auth completed",
+    "state_2026_11_27": "local main ahead of origin/main by 2 commits (5a09baf resumable downloaders, 625376b E-MTAB-2449 metadata) + new survey docs uncommitted; push pending",
+    "handoff_doc": "HANDOFF.md rewritten 2026-11-27 with folder map, GitHub state, 33-library survey summary",
+    "survey_2026_11_26": "survey/SOURCE_DATABASE_SURVEY.md: 33 libraries, 13 blind spots, 40+ new accessions; downloads blocked by network (EBI 24KB/s+truncation, Zenodo 403, Dryad 401, NCBI reCAPTCHA)",
     "user_question_2026_11_24_2317": "担心 Git 不能同步修改（以为别人只能下载后各改各的）；觉得原始数据少",
     "clarification": "Git 是双向增量同步（clone/push/pull/PR/merge），只是不能两人同时改同一行；实时共编需用 Live Share / 腾讯文档等，raw 矩阵不适合实时共编。raw 实测 4.19GB/132 文件，本地完整；GitHub 看不到是因为 .gitignore:3 的 raw/ 规则，processed/ 44 文件/50MB 已进 git",
     "next_actions": [

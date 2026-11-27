@@ -1,63 +1,75 @@
 # TendonBench 交接文档（HANDOFF）
 
-> **给下一个智能体**：本文件是你接手前的第一份读物。它把数据、代码、决策历史、踩过的坑、
-> 未完成的事一次性讲清楚，你不需要重读聊天记录。读完本文件后，再看 `PROJECT_CONTEXT.md`
-> （详细规格）和 `survey/` 下的各专项文档。
+> **给下一个智能体**：这是你接手前的第一份读物。数据、代码、决策历史、踩过的坑、
+> 未完成的事都在这里，**不需要重读聊天记录**。读完再看 `PROJECT_CONTEXT.md`（详细规格）
+> 和 `survey/` 下的专项文档。
 >
-> 最后更新：2026-11-24 22:30
+> 最后更新：**2026-11-27 15:00**（补 GitHub 状态、文件夹地图、全库调研结论）
 
 ---
 
 ## 0. 一句话现状
 
-**TendonBench v0.4**（当前）：**6,775 题 / 23 任务 / 13 任务组 / 6 格式 / 15 数据源 / 2 域**。
-= 冻结的 v0.3（6,607 题 / 20 任务，SHA256 `049c15bb…`）+ 蛋白组 3 任务 168 题（TB-0022~0024）。
-结构校验 **0 hard / 0 soft**；**22/22 可检验任务通过信号门槛**；构建确定性（v4 两次 `40f7c500…`）。
-**从未运行任何 LLM 评分**（用户硬约束）。手稿 `output/TendonBench_manuscript_v0.4.md`。
+**TendonBench v0.4**：**6,775 题 / 23 任务 / 13 组 / 6 格式 / 15 数据源 / 2 域**
+（转录组 6,607 + 蛋白组 168）。结构校验 **0 hard / 0 soft**；**22/22 可检验任务过信号门槛**；
+构建确定性（v4 两次 SHA256 均为 `40f7c500…`）。**从未运行任何 LLM 评分**（用户硬约束）。
 
-> **2026-11-26 更新**：蛋白组域已上线。早期"PRIDE 只有 raw、需另找论文 LFQ 补充表"是误判——
-> PRIDE PXD029202 项目本就有独立 LFQ 表 `HF2_Junyu_Dialysates_LFQ_v2.xlsx`（带分组标签），
-> 用它信号门槛四轴全过（0.79–0.91），据此出题。PXD018212 的 13 个 mztab 也已从 PRIDE
-> `generated/` 目录全部重下修复，IFM vs FM 轴 strong（可出题，尚未建）。详见 §7。
-
-项目目录：`E:\02_个人文档\Desktop\TendonBench\`（不在 C 盘，符合用户"下载装 E 盘"要求）。
+- 冻结基线 **v0.3**：6,607 题 / 20 任务，`output/tendonbench_v3.parquet`
+- 当前版本 **v0.4**：`output/tendonbench_v4.parquet`，手稿 `output/TendonBench_manuscript_v0.4.md`
+- **GitHub 私有仓库**：https://github.com/wy2131956517/TendonBench
+- 项目目录：`E:\02_个人文档\Desktop\TendonBench\`（E 盘，符合用户"不装 C 盘"要求）
 
 ---
 
 ## 1. 项目是什么
 
-对标英矽智能 **LongevityBench（Cell 2026, 25,457 题/17 任务/5 域）** 的**肌腱领域** LLM 基准：
-把公开肌腱数据（转录组/空间）编译成"有可验证金标准"的自然语言题，schema 与官方 parquet
-逐字段对齐。核心想法 = **一个数据源 → 一组任务 → 同一标签走多种格式（multiclass/pairwise/regression 等）**。
+对标英矽智能 **LongevityBench（Cell 2026，25,457 题 / 17 任务 / 5 域）** 的**肌腱领域** LLM 基准：
+把公开肌腱数据编译成「有可验证金标准」的自然语言题，schema 与官方 parquet 逐字段对齐。
+核心设计 = **一个数据源 → 一组任务 → 同一标签走多种格式**（multiclass / pairwise / regression /
+ternary / binary / generation）。
 
-## 2. 用户是谁、要什么（必须遵守）
+---
 
-- **硬约束 1：不跑分**。用户多次批评"题都没有你跑什么分"。评测脚本可以写，但不能运行模型，除非用户明确解禁。
-- **硬约束 2：题型严格学官方**，不自创格式。官方模板已量化写死在 `src/promptfmt.py`。
+## 2. 用户是谁、硬约束（必须遵守）
+
+用户：王誉，浙大海宁-爱丁堡联培生物医学博二，方向肌腱再生。
+
+- **硬约束 1：不跑分**。用户多次批评"题都没有你跑什么分"。评测脚本可以写，不能运行模型，
+  除非明确解禁。
+- **硬约束 2：题型严格学官方**，不自创格式。模板量化写死在 `src/promptfmt.py`。
 - **硬约束 3：不微调**，用现成 LLM 当主 Agent。
 - **硬约束 4：软件/数据装 E 盘**（本机无 D 盘），不装 C 盘根目录；E 盘也要整洁。
-- **用户风格**：会质疑你的想当然（三次戳穿我：猜错文件名、数据闲置、说"没有蛋白组"其实有）。
-  要**诚实、结构化、先给结论**，不要粉饰。
+- **用户风格**：会质疑想当然（戳穿过：猜错文件名、数据闲置、说"没有蛋白组"其实有、
+  说"库扫全了"其实漏 13 个库）。要**诚实、结构化、先给结论**，不要粉饰。
 
-## 3. 决策历史（为什么是现在这样，按时间）
+---
+
+## 3. 版本演进（为什么是现在这样）
 
 | 时间 | 事件 | 教训 |
 |---|---|---|
-| 早期 | 四态版 115 题 → 多模块 447 题（自创"组织→特征→问题"格式） | — |
-| 11-24 14:40 | 用户令：**按论文方法重新设计，删全部旧题** | 自创格式走不通 |
-| 11-24 17:45 | v0.3 重建：统一渲染器 `promptfmt.py` + 单编译器 `build_v3.py`，16 任务 6 格式，1,059 题 | 5 个脚本各写一套模板是历史错误，已废弃 |
-| 11-24 17:55 | 用户"题太少" → 发现 Visium 6,273 spot 只用 500 → 扩容 5,736 | 数据闲置 = 收集没做透 |
-| 11-24 20:35 | 补腱-芯片 + 糖尿病 → 20 任务 5,790 | — |
-| 11-24 21:10 | **加信号门槛**（见 §5）→ 揪出 4 个致命问题并修复 → 6,607 题 | 结构校验 ≠ 题目可做 |
-| 11-24 21:30 | 全面对标官方 → 修 metadata 3 处 | follow_up 漏了 |
-| 11-24 22:00 | 蛋白组复核 → 纠正"肌腱无蛋白组"错误 | 想当然会反复犯错 |
+| 早期 | 四态版 115 题 → 多模块 447 题（自创格式） | — |
+| 11-24 | 用户令：按论文方法重建，删全部旧题 | 自创格式走不通 |
+| 11-24 | v0.3：统一渲染器 + 单编译器，16 任务 → 1,059 题 | 5 个脚本各写一套模板是历史错误 |
+| 11-24 | 用户"题太少" → Visium 6,273 spot 只用 500 → 扩容 5,736 | 数据闲置 = 收集没做透 |
+| 11-24 | 加信号门槛 → 揪出 4 个致命问题 → 6,607 题冻结 | 结构校验 ≠ 题目可做 |
+| 11-26 | 蛋白组域上线：PRIDE PXD029202 自带 LFQ 表（早期"只有 raw"是误判）→ 3 任务 168 题 → v0.4 | 想当然会反复犯错 |
+| 11-26 | 六步流程按正确顺序重做一遍（先筛源后下载） | 旧错：先下载后筛，代价 27GB 残包 |
+| 11-26 | 全库调研：33 库 / 13 个库层盲区 / 40+ 新编号 | 库确实没扫全 |
+
+---
 
 ## 4. 当前数据家底
 
-- `processed/`：14 个数据源的矩阵 + 元数据（GSE26051/180836/293788/298211/108933/273566/190085/106292/291185/173770/244543/236746、CELLxGENE、Zenodo Visium）
-- `raw/`：原始下载（4.2 GB，131 文件）
-- `raw/pride/`：**4 个蛋白组数据集（55 MB）**——见 §7 未完成事项
-- 空间：Visium 6,273 spot（1 个胎儿供体 DEV16126）
+- `processed/`（约 50MB，**已进 git**）：15 个源的统一矩阵 + 元数据
+  （GSE26051/180836/293788/298211/108933/273566/190085/106292/291185/173770/244543/236746、
+  CELLxGENE ×4、Zenodo Visium、PRIDE LFQ）
+- `raw/`（4.19GB，**不进 git**）：原始下载，含 `raw/pride/` 4 套蛋白组
+- 空间：Visium **6,273 spot**，但只来自 **1 个胎儿供体** DEV16126
+- 蛋白组：PXD029202 的 LFQ 表 `HF2_Junyu_Dialysates_LFQ_v2.xlsx`（27 对，带分组）
+- PXD018212 的 13 个 mztab 已从 PRIDE `generated/` 修复，IFM vs FM 信号 strong（**尚未出题**）
+
+---
 
 ## 5. 信号门槛（本项目最重要的方法论）
 
@@ -69,78 +81,179 @@
 
 | 问题 | 症状 | 修复 |
 |---|---|---|
-| 平台混淆 | TB-0001 汇总 0.608，但按来源拆开 GSE26051 只有 0.401（=多数类） | 拆成 TB-0001（GSE26051 二分类）+ TB-0021（CELLxGENE 四态） |
-| 绝对年龄不可解 | TB-0006 回归 MAE 9.1 vs 常数 8.0，R²<0 | 改配对年龄差（r=0.84）——**年龄只在相对比较里可解** |
-| 伪重复 | TB-0009 的 24 题只有 12 个生物学样本（count/fpkm 双列） | 只取 count，改 5 方案 |
-| 内容位置泄漏 | 配对题答案恒在 Sample B | 奇偶交替 |
+| 平台混淆 | TB-0001 汇总 0.608，按来源拆开 GSE26051 只有 0.401 | 拆成 TB-0001 + TB-0021 |
+| 绝对年龄不可解 | TB-0006 回归 MAE 9.1 vs 常数 8.0 | 改配对年龄差（r=0.84） |
+| 伪重复 | TB-0009 的 24 题只有 12 个生物学样本 | 只取 count，改 5 方案 |
+| 位置泄漏 | 配对题答案恒在 Sample B | 奇偶交替 50/50 |
 
-**铁律：新增任何任务，必须先过信号门槛，判 "weak/none" 就改设计或删除。**
+**铁律：新增任何任务，必须先过信号门槛，判 weak/none 就改设计或删除。**
 
-## 6. 代码结构（不要重复造）
+---
+
+## 6. 代码结构与复现
 
 | 文件 | 职责 |
 |---|---|
 | `src/promptfmt.py` | **唯一**题面渲染器（6 格式，规则从官方 parquet 量化） |
-| `src/build_v3.py` | **唯一**出题编译器（20 任务，答案查表+轮转） |
-| `src/validate_benchmark.py` | 结构校验（11 列/答案合法/follow_up 必填） |
+| `src/build_v3.py` | v0.3 编译器（20 任务，答案查表 + 轮转） |
+| `src/build_v4.py` | **当前**编译器（v3 + 蛋白组 3 任务 = 23 任务） |
+| `src/validate_benchmark.py` | 结构校验（11 列 / 答案合法 / follow_up 必填） |
 | `src/label_predictability.py` | **信号门槛**（传统 ML，非 LLM） |
 | `src/source_confound_check.py` | 多来源任务的平台混淆审计 |
-| `src/make_mini.py` / `make_table1.py` | mini split / Table 1 token 统计 |
+| `src/make_mini.py` / `make_table1.py` | mini split / Table 1 token 统计（仅 v3） |
 | `src/process_*.py` | 各数据源解析 → `processed/*.parquet` |
 
-**复现（6 条命令）**：
+**复现（v0.4）**：
 ```bash
-python src/build_v3.py              # output/tendonbench_v3.parquet      6,607 行
-python src/validate_benchmark.py    # survey/BENCHMARK_QA.md             0 hard/0 soft
-python src/label_predictability.py  # survey/LABEL_SIGNAL.md             信号门槛
-python src/source_confound_check.py # survey/SOURCE_CONFOUND.md         平台混淆
-python src/make_mini.py             # output/tendonbench_v3_mini.parquet 371 行
-python src/make_table1.py           # output/Table1_v3.md               token 统计
+PY=/c/Python314/python.exe                  # 或原 venv
+$PY src/build_v4.py                         # output/tendonbench_v4.parquet  6,775 行
+$PY src/validate_benchmark.py               # survey/BENCHMARK_QA_v4.md      0 hard/0 soft
+$PY src/label_predictability.py             # survey/LABEL_SIGNAL_v4.md      22/22 通过
+$PY src/source_confound_check.py            # survey/SOURCE_CONFOUND.md
 ```
-环境：`E:\software\anacoda3\envs\tendonbench\Scripts\python.exe`（venv，py3.13，
-pandas/pyarrow/sklearn/anndata/tiktoken/openpyxl齐全）。**注意**：该 env 的 python.exe 在
-`Scripts\` 子目录下；workbuddy 自带 python 缺 pyarrow，跑 parquet 脚本必须用上面这个。
 
-## 7. 未完成的事（按优先级）
+**Python 环境（2026-11-27 实测）**：
+- `/c/Python314/python.exe`：pandas 3.0.2、pyarrow 24、**sklearn 1.9.1**（本轮补装）→ 全部脚本可跑
+- `E:\software\anacoda3\envs\tendonbench\Scripts\python.exe`：原 venv，仍在，py3.13
+- 注意：WorkBuddy 自带 python 缺 pyarrow，**不能**跑 parquet 脚本
 
-**2026-11-26 已解决**：
-- ✅ **补蛋白组域**：PRIDE 本就有独立 LFQ 表 `HF2_Junyu_Dialysates_LFQ_v2.xlsx`
-  （"PRIDE 只有 raw、需论文补充 LFQ"是误判）。信号门槛四轴全过（0.79–0.91），
-  已在 v0.4 出 3 任务 168 题（TB-0022~0024）。见 `survey/PROTEOMICS_LABELED_GATE.md`。
-- ✅ **PXD018212 重下**：13 个 mztab 从 PRIDE `generated/` 目录全部修复（gzip 校验通过）。
-  IFM vs FM 轴 bacc 1.0 strong、AT 内 IFM vs FM 1.0 strong；**尚未出题**（如需可另开 v0.5）。
-  AT vs ATT weak/none，不出。见 `survey/PROTEOMICS_PXD018212.md`。
+---
 
-**仍阻塞 / 待用户决定**：
-1. **PXD071372 时间轴**：PRIDE 文件列表无 SDRF，样本名数字是供体编号非时间；
-   症状侧 vs 对侧实测 bacc 0.53/0.47 ≈ 随机（与论文一致）。**无时间标签，不出题**。
-2. **全基因题面变体**（可选）：当前 53 特征 panel 使题面比论文短 4.2 倍（733 vs 3075 token），
-   成绩不可直接比。要做一版全转录组题面需大量 token 预算 + 用户确认。
-3. **评测脚本**（解禁后）：按 `survey/EVAL_PROTOCOL.md` 实现，19 任务宏平均，TB-0016 单列。
-   需要用户提供 API key。**用户当前明确不做**。
-4. **Xenium 多状态空间（GSE315470）**：后台计划任务不存在、23.69GB 未下载；
-   此前调研结论"无候选同时满足多状态+空间"，投入产出比低，暂不推进。
+## 7. 文件夹地图（每个目录是什么）
 
-## 8. 已知限制（结果里必须一起报告）
+```
+TendonBench/
+├── HANDOFF.md              ← 本文件，接手第一读物
+├── PROJECT_CONTEXT.md      ← 项目规格 brief（早期版，部分数字过时，以本文件为准）
+├── README.md               ← 对外简介
+├── COLLABORATION.md         ← Git/多人协作说明（clone/push/PR、raw 共享方式）
+├── .gitignore              ← 排除 raw/（4.19GB）和 .workbuddy/；processed/ 保留
+│
+├── src/                    ← 全部代码（约 50 个脚本）
+│   ├── promptfmt.py        ← 唯一渲染器（不要另写模板）
+│   ├── build_v3.py / build_v4.py  ← 编译器
+│   ├── validate_benchmark.py / label_predictability.py / source_confound_check.py
+│   └── process_*.py / survey_*.py / dl_*.py  ← 处理、调研、下载器
+│
+├── processed/              ← 统一矩阵（50MB，已进 git，clone 即可复现）
+│   └── extra/              ← 补充数据集的矩阵（GSE106292/173770/180836/…）
+│
+├── raw/                    ← 原始数据 4.19GB（不进 git）
+│   ├── cellxgene/ 2222MB   ← 4 个 h5ad
+│   ├── zenodo/ 567MB       ← Visium
+│   ├── geo/ 161MB          ← GSE 原始包
+│   ├── pride/ 55MB         ← 4 套蛋白组
+│   └── *.gz / *.xlsx       ← 根目录 27 个文件 586MB
+│
+├── output/                 ← 交付物
+│   ├── tendonbench_v3.parquet      ← 冻结基线 6,607 题
+│   ├── tendonbench_v4.parquet      ← **当前版本 6,775 题**
+│   ├── tendonbench_v3_mini.parquet ← 371 题 mini
+│   ├── TendonBench_manuscript_v0.4.md ← 当前手稿
+│   ├── composition_v4.csv / Table1_v3.md
+│   └── *.md（旧手稿 v0.2/v0.3，数字已过时，勿引用）
+│
+├── survey/                 ← 所有调研/质检报告（23 份 md）
+│   ├── BENCHMARK_QA_v4.md / LABEL_SIGNAL_v4.md  ← 当前质检结果
+│   ├── SOURCE_DATABASE_SURVEY.md  ← **33 库全库调研 + 漏项分级**（本轮新增）
+│   ├── STEP1_SOURCE_SELECTION.md / STEP2_STEP3_… / STEP4_STEP5_STEP6_…  ← 六步重做记录
+│   ├── PROTEOMICS_*.md     ← 蛋白组复核（含"LFQ 表其实在"的更正）
+│   ├── EVAL_PROTOCOL.md    ← 评测协议（宏平均 19 任务，generation 单列）
+│   └── DATA_TRIAGE.md / CELLXGENE_FULLSCAN.md / ALIGNMENT_AUDIT.md …
+│
+├── official/               ← 官方 LongevityBench 参考（README + 728 题 mini）
+├── presentation/           ← 26 页学术汇报 PPT + DESIGN.md + slides/
+└── .workbuddy/             ← 项目数据，**不要删**
+```
 
-1. 年龄轴只代表肩袖撕裂人群（GSE180836 31 例 27-72 岁），非健康衰老曲线。
+---
+
+## 8. GitHub 与协作
+
+- **仓库**：https://github.com/wy2131956517/TendonBench（**私有**）
+- **分支**：`main`，未开分支保护（AI 可直推；真人建议走分支 + PR）
+- **remote**：`origin` 已配置
+- **当前同步状态（2026-11-27 核对）**：本地 `main` 比 `origin/main` **ahead 2**
+  （`5a09baf` 可续传下载器、`625376b` E-MTAB-2449 元数据），另有未提交的调研文档
+- **协作方式**：Settings → Collaborators 加人（私有仓库不用 fork）；对方
+  `git clone` → `git checkout -b feat/xxx` → PR
+- **raw 不进 git**：4.19GB，用网盘共享；`processed/`（50MB）已在仓库，clone 后可直接复现
+- **`.git` 体积**：约 58MB
+
+---
+
+## 9. 全库调研结论（2026-11-26，详见 `survey/SOURCE_DATABASE_SURVEY.md`）
+
+此前只扫了 9 个库，实际梳理出 **33 个库/门户**，其中 **13 个此前完全没扫、且确有肌腱数据**：
+
+| 盲区 | 关键内容 |
+|---|---|
+| **NGDC GSA-Human / GSA(CRA) / OMIX** | 浙大团队一家 6 个编号（HRA001687/002325/006534/008281/008332、CRA014406） |
+| **HCA Data Portal** | 6 个 tendon 项目（含 iPSC-tenocyte、Tabula Sapiens 30,746 tendon cell） |
+| **dbGaP / EGA** | phs004076（人肌腱瘢痕 scRNA）、EGAS50000001454、EGAS00001003234，均受控 |
+| **ArrayExpress/BioStudies** | 6 个 E-MTAB（此前只知 E-MTAB-2449） |
+| **ENA / BioProject / SRA** | 一批 PRJNA/ERP 编号 |
+| **STOmicsDB** | STDS0000171（小鼠 FDL 肌腱 Visium，8,465 spot） |
+| **iProX（IPX 编号）** | PXD056585/IPX0009851000 等 |
+| **Dryad / Figshare / Dataverse** | 人 LHBT Kallisto 矩阵、力学数据 |
+| **OmicsDI** | 跨库检索层 |
+
+**新发现 ≥40 个独立编号**，已用官方 API 核实 30+（18 个 GSE、5 个 PXD、6 个 E-MTAB、
+dbGaP/NGDC 页面）。旧结论修正：
+- 「PRIDE 仅 4–5 项有定量、无标签」→ 至少 5 个新 PXD 带病例/对照标签；
+  但 PXD006466 实测只有 2 个 `.mzid.gz`、**无 LFQ 矩阵**（仍要从 RAW 重跑）
+- 「人肌腱甲基化完全不存在」→ 有 10v10 候选基因焦磷酸测序，但**无全表观组公共矩阵**
+- 「CELLxGENE 人肌腱 4 个 / spatial 0」→ 官方 API 复核**仍成立**
+
+**本轮下载全部受阻（重要，别重复踩）**：本机稳定能访问 PRIDE API / E-utilities /
+BioStudies 元数据 / NGDC OMIX 页；但 `ftp.ebi.ac.uk` 实测 **24KB/s + 截断**、
+Zenodo API **403**、NCBI 网页 **reCAPTCHA**、Dryad API **401（需浏览器 token）**。
+所以"补全"目前是**发现与核实完成、数据未落地**，raw/ 无残留。
+
+---
+
+## 10. 未完成的事（按优先级）
+
+1. **E-MTAB-15400**（人 8 样本 snRNA，Control vs Exercise 标签干净）：换网络/Aspera 重下，
+   压 53 panel → 供体级 pseudobulk → 过信号门槛 → 可出 8 题补新任务。
+2. **动物空间 3 套**（GSE248646 大鼠髌腱 / GSE245097 鼠跟腱损伤 / GSE216214 鼠 FDL）：
+   走 **E-utilities 拿 GSM 矩阵**，绕开网页 reCAPTCHA；可缓解"空间只有 1 供体"短板。
+3. **Dryad x3ffbg80h**（628MB Kallisto 矩阵）：浏览器登录 Dryad 取 bearer token 后下载。
+4. **NGDC 人源 HRA**（HRA006534 154 人 + 3 亚型、HRA008332 72 人、HRA002325 配对）：
+   走 DAC 申请，短期不可用，写进 limitation。
+5. **PXD018212 出题**（IFM vs FM bacc 1.0 strong）：需新建 build 任务，可作 v0.5。
+6. **全基因题面变体**（可选）：当前 53 panel 使题面比论文短 4.2 倍，成绩不可直接比。
+7. **评测脚本**（解禁后）：按 `survey/EVAL_PROTOCOL.md`，需用户提供 API key。**当前明确不做**。
+8. **v0.4 mini / Table1 缺失**：只有 v3 的，v4 需补跑 `make_mini.py` / `make_table1.py`（要适配）。
+
+---
+
+## 11. 已知限制（结果里必须一起报告）
+
+1. 年龄轴只代表肩袖撕裂人群（GSE180836 31 例 27–72 岁），非健康衰老曲线。
 2. 空间仅一个胎儿供体（DEV16126），不能外推成人。
 3. 鼠源 24 题（TB-0008），metadata 标 species。
-4. TB-0016 仅 10 题且金标准循环性强，TB-0021 四态（CELLxGENE）含 pooled 样本。
-5. 人类肌腱**甲基化确实无公开队列**（11 个候选全是小鼠/大鼠/跨物种）。
-6. 题面比论文短 4.2 倍，成绩不可直接与官方比较。
+4. TB-0016 仅 10 题且金标准循环性强；TB-0021 四态含 pooled 样本。
+5. 人肌腱**甲基化无公开队列**（11 个候选全是鼠/大鼠/跨物种）。
+6. 题面比论文短 4.2 倍（733 vs 3,075 token），成绩不可直接与官方比。
+7. 蛋白组 168 题只来自 PXD029202 一个项目（27 对透析液），非组织蛋白组。
 
-## 9. 关键对照（一句话）
+---
+
+## 12. 关键对照（一句话）
 
 论文 25,457 题中 19,972（78%）来自 NHANES 一个 4,206 人临床队列；扣除后生物分子类 5,485 题。
-我们 6,607 题 = 论文非临床部分的 **120%**，6 格式全覆盖 + 多出空间维度。
+我们 **6,775 题 = 论文非临床部分的 124%**，6 格式全覆盖 + 多出空间维度与蛋白组域。
 **差距只来自领域数据可得性，不是方法。**
 
-## 10. 禁止事项
+---
+
+## 13. 禁止事项
 
 - ❌ 运行任何模型评分（除非用户明确解禁）
-- ❌ 引用旧手稿数字（`TendonBench_manuscript_v0.2.md` 的 447 题、`TendonBench_v0.3_manuscript.md` 已删题）
+- ❌ 引用旧手稿数字（v0.2 的 447 题、`TendonBench_v0.3_manuscript.md` 的旧题）
 - ❌ 恢复"一个模块一个 build 脚本"的分裂结构
 - ❌ 新增任务不过信号门槛
-- ❌ 想当然下结论（猜文件名、猜物种、说"没有"之前先查真实目录）
-- ❌ 删除 `.workbuddy/` 目录（项目数据）
+- ❌ 想当然下结论（猜文件名、猜物种、说"没有"之前先查真实目录/官方 API）
+- ❌ 删除 `.workbuddy/` 目录
+- ❌ `git add -f raw/`（4.19GB，会让仓库爆掉）
