@@ -214,6 +214,11 @@ Zenodo API **403**、NCBI 网页 **reCAPTCHA**、Dryad API **401（需浏览器 
 
 ## 10. 未完成的事（按优先级）
 
+0. **GSE167226（最省力的补数据机会，优先）**：人腘绳肌腱 19 样本，**年轻 vs 老年**，
+   是第二个独立衰老队列。**19 个 CEL + 19 个 rma.chp.gz 已在本地**
+   （`raw/to_download/GSE167226/`，38MB），只卡在 R 的 affy 包。
+   两条绕过路径：① 等 NCBI 恢复后下 `matrix/GSE167226_series_matrix.txt.gz`（几百 KB，含表达值）；
+   ② 用 Python CEL 读取库自己做 RMA。**不需要**像 E-MTAB-2449 那样下 44GB fastq。
 1. **E-MTAB-15400**（人 8 样本 snRNA，Control vs Exercise 标签干净）：换网络/Aspera 重下，
    压 53 panel → 供体级 pseudobulk → 过信号门槛 → 可出 8 题补新任务。
 2. **动物空间 3 套**（GSE248646 大鼠髌腱 / GSE245097 鼠跟腱损伤 / GSE216214 鼠 FDL）：
